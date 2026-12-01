@@ -1,0 +1,4130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>D:\Git\CamperPilot\hardware\core\schematics\CamperPilot Core.kicad_sch</source>
+    <date>2026-11-27T16:13:25</date>
+    <tool>Eeschema 10.0.1</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>CamperPilot Core</title>
+        <company>KNX Helden - Timm Bremus</company>
+        <rev>1.0</rev>
+        <date>2026-11-16</date>
+        <source>CamperPilot Core.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="2" name="/Peripherie/" tstamps="/82a90dd1-49ca-417e-aa9d-14fe07869b9c/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>periphery.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="3" name="/Relais/" tstamps="/392ba35d-7346-4dae-848d-9d265173d5bb/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>relais.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C101">
+      <value>10uF</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <datasheet>https://www.lcsc.com/datasheet/C13585.pdf</datasheet>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Artikelnummer">CL31A106KBHNNNE</field>
+        <field name="Hersteller">Samsung Electro-Mechanics</field>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet">https://www.lcsc.com/datasheet/C13585.pdf</field>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Artikelnummer" value="CL31A106KBHNNNE"/>
+      <property name="Hersteller" value="Samsung Electro-Mechanics"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CamperPilot Core.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ad142356-2606-43bc-9855-5a4a6b54ffbc</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C102">
+      <value>100uF</value>
+      <footprint>Capacitor_THT:CP_Radial_D8.0mm_P3.50mm</footprint>
+      <datasheet>https://industrial.panasonic.com/cdbs/www-data/pdf/RDF0000/ABA0000C1259.pdf</datasheet>
+      <description>Polarized capacitor</description>
+      <fields>
+        <field name="Artikelnummer">EEU-FR1H101</field>
+        <field name="Hersteller">Panasonic Industry</field>
+        <field name="Footprint">Capacitor_THT:CP_Radial_D8.0mm_P3.50mm</field>
+        <field name="Datasheet">https://industrial.panasonic.com/cdbs/www-data/pdf/RDF0000/ABA0000C1259.pdf</field>
+        <field name="Description">Polarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C_Polarized" description="Polarized capacitor"/>
+      <property name="Artikelnummer" value="EEU-FR1H101"/>
+      <property name="Hersteller" value="Panasonic Industry"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CamperPilot Core.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="CP_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cbd38fb4-9847-4003-bce6-13da8819e379</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C103">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <datasheet>https://www.lcsc.com/datasheet/C49678.pdf</datasheet>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Artikelnummer">CC0805KRX7R9BB104</field>
+        <field name="Hersteller">YAGEO</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet">https://www.lcsc.com/datasheet/C49678.pdf</field>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Artikelnummer" value="CC0805KRX7R9BB104"/>
+      <property name="Hersteller" value="YAGEO"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CamperPilot Core.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>deeb9129-3b4d-41e0-bd89-2c4d8051e81f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C104">
+      <value>10uF</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <datasheet>https://www.lcsc.com/datasheet/C13585.pdf</datasheet>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Artikelnummer">CL31A106KBHNNNE</field>
+        <field name="Hersteller">Samsung Electro-Mechanics</field>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet">https://www.lcsc.com/datasheet/C13585.pdf</field>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Artikelnummer" value="CL31A106KBHNNNE"/>
+      <property name="Hersteller" value="Samsung Electro-Mechanics"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CamperPilot Core.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8f2b7c65-6647-45f9-b6d0-6d13087ef7a7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C105">
+      <value>10uF</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <datasheet>https://www.lcsc.com/datasheet/C13585.pdf</datasheet>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Artikelnummer">CL31A106KBHNNNE</field>
+        <field name="Hersteller">Samsung Electro-Mechanics</field>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet">https://www.lcsc.com/datasheet/C13585.pdf</field>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Artikelnummer" value="CL31A106KBHNNNE"/>
+      <property name="Hersteller" value="Samsung Electro-Mechanics"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CamperPilot Core.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e7f89225-9f9b-405c-9e2c-f3484cf11a6e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C106">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <datasheet>https://www.lcsc.com/datasheet/C49678.pdf</datasheet>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Artikelnummer">CC0805KRX7R9BB104</field>
+        <field name="Hersteller">YAGEO</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet">https://www.lcsc.com/datasheet/C49678.pdf</field>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Artikelnummer" value="CC0805KRX7R9BB104"/>
+      <property name="Hersteller" value="YAGEO"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CamperPilot Core.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>dadf59b0-983b-4617-af23-df6fde3f5fe3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C107">
+      <value>C</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CamperPilot Core.kicad_sch"/>
+      <property name="dnp"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3da95e5a-4518-42f5-b252-4e3de033b979</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C108">
+      <value>22uF</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <datasheet>https://www.lcsc.com/datasheet/C12891.pdf</datasheet>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Artikelnummer">CL31A226KAHNNNE</field>
+        <field name="Hersteller">Samsung Electro-Mechanics</field>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet">https://www.lcsc.com/datasheet/C12891.pdf</field>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Artikelnummer" value="CL31A226KAHNNNE"/>
+      <property name="Hersteller" value="Samsung Electro-Mechanics"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CamperPilot Core.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a8610025-6634-4ce2-90e3-4c606a082b54</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C109">
+      <value>22uF</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <datasheet>https://www.lcsc.com/datasheet/C12891.pdf</datasheet>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Artikelnummer">CL31A226KAHNNNE</field>
+        <field name="Hersteller">Samsung Electro-Mechanics</field>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet">https://www.lcsc.com/datasheet/C12891.pdf</field>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Artikelnummer" value="CL31A226KAHNNNE"/>
+      <property name="Hersteller" value="Samsung Electro-Mechanics"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CamperPilot Core.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ead9a590-6a4b-4441-8b47-8be32c336339</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C110">
+      <value>22uF</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <datasheet>https://www.lcsc.com/datasheet/C12891.pdf</datasheet>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Artikelnummer">CL31A226KAHNNNE</field>
+        <field name="Hersteller">Samsung Electro-Mechanics</field>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet">https://www.lcsc.com/datasheet/C12891.pdf</field>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Artikelnummer" value="CL31A226KAHNNNE"/>
+      <property name="Hersteller" value="Samsung Electro-Mechanics"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CamperPilot Core.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b8c3f59e-1a04-4b73-9b4f-4c86d0b7657b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C111">
+      <value>10nF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <datasheet>https://www.lcsc.com/datasheet/C1710.pdf</datasheet>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Artikelnummer">CL21B103KBANNNC</field>
+        <field name="Hersteller">Samsung Electro-Mechanics</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet">https://www.lcsc.com/datasheet/C1710.pdf</field>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Artikelnummer" value="CL21B103KBANNNC"/>
+      <property name="Hersteller" value="Samsung Electro-Mechanics"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CamperPilot Core.kicad_sch"/>
+      <property name="dnp"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7b1347f4-8cee-4f4c-8848-76a368d3626e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C112">
+      <value>33pF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <datasheet>https://www.lcsc.com/datasheet/C1562.pdf</datasheet>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Artikelnummer">0402CG330J500NT</field>
+        <field name="Hersteller">FH</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet">https://www.lcsc.com/datasheet/C1562.pdf</field>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Artikelnummer" value="0402CG330J500NT"/>
+      <property name="Hersteller" value="FH"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CamperPilot Core.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c9db9cb9-69aa-4012-b118-e4264c6d1001</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C113">
+      <value>2.7nF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <datasheet>https://www.lcsc.com/datasheet/C1609.pdf</datasheet>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Artikelnummer">0603B272K500NT</field>
+        <field name="Hersteller">FH</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet">https://www.lcsc.com/datasheet/C1609.pdf</field>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Artikelnummer" value="0603B272K500NT"/>
+      <property name="Hersteller" value="FH"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CamperPilot Core.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>751da1f4-2952-443f-8c84-f6c5c3daa577</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D101">
+      <value>BZT52C12</value>
+      <footprint>Diode_SMD:D_SOD-123</footprint>
+      <datasheet>https://www.lcsc.com/datasheet/C19077410.pdf</datasheet>
+      <description>Zener diode</description>
+      <fields>
+        <field name="Artikelnummer">BZT52C12</field>
+        <field name="Hersteller">R+O</field>
+        <field name="Footprint">Diode_SMD:D_SOD-123</field>
+        <field name="Datasheet">https://www.lcsc.com/datasheet/C19077410.pdf</field>
+        <field name="Description">Zener diode</field>
+      </fields>
+      <libsource lib="Device" part="D_Zener" description="Zener diode"/>
+      <property name="Artikelnummer" value="BZT52C12"/>
+      <property name="Hersteller" value="R+O"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CamperPilot Core.kicad_sch"/>
+      <property name="ki_keywords" value="diode"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>217ff1b2-e7c3-479f-b7a3-f25cdf22fa5c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D102">
+      <value>CUHZ30V,H3F</value>
+      <footprint>KNX_Helden:D_Toshiba_US2H_CUHZ30V</footprint>
+      <datasheet>https://www.lcsc.com/datasheet/C6493455.pdf</datasheet>
+      <description>Zener diode</description>
+      <fields>
+        <field name="Artikelnummer">CUHZ30V,H3F</field>
+        <field name="Hersteller">Toshiba</field>
+        <field name="Footprint">KNX_Helden:D_Toshiba_US2H_CUHZ30V</field>
+        <field name="Datasheet">https://www.lcsc.com/datasheet/C6493455.pdf</field>
+        <field name="Description">Zener diode</field>
+      </fields>
+      <libsource lib="Device" part="D_Zener" description="Zener diode"/>
+      <property name="Artikelnummer" value="CUHZ30V,H3F"/>
+      <property name="Hersteller" value="Toshiba"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CamperPilot Core.kicad_sch"/>
+      <property name="ki_keywords" value="diode"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>97e65dc3-92e6-4b7f-9c4f-a5ce597be479</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D103">
+      <value>TPSMC18CA-VR</value>
+      <footprint>Diode_SMD:D_SMC</footprint>
+      <datasheet>https://www.littelfuse.com/assetdocs/tvs-diode-tpsmc-vr-datasheet?assetguid=F50658D8-3FD5-48E5-A565-847AAFB70550</datasheet>
+      <description>Bidirectional transient-voltage-suppression diode</description>
+      <fields>
+        <field name="Artikelnummer">TPSMC18CA-VR</field>
+        <field name="Hersteller">Littelfuse</field>
+        <field name="Footprint">Diode_SMD:D_SMC</field>
+        <field name="Datasheet">https://www.littelfuse.com/assetdocs/tvs-diode-tpsmc-vr-datasheet?assetguid=F50658D8-3FD5-48E5-A565-847AAFB70550</field>
+        <field name="Description">Bidirectional transient-voltage-suppression diode</field>
+      </fields>
+      <libsource lib="Device" part="D_TVS" description="Bidirectional transient-voltage-suppression diode"/>
+      <property name="Artikelnummer" value="TPSMC18CA-VR"/>
+      <property name="Hersteller" value="Littelfuse"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CamperPilot Core.kicad_sch"/>
+      <property name="ki_keywords" value="diode TVS thyrector"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>038664bb-d08e-44db-83e1-35271154cb24</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D104">
+      <value>POWER</value>
+      <footprint>LED_THT:LED_D3.0mm</footprint>
+      <description>Light emitting diode</description>
+      <fields>
+        <field name="Footprint">LED_THT:LED_D3.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Light emitting diode</field>
+      </fields>
+      <libsource lib="Device" part="LED" description="Light emitting diode"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CamperPilot Core.kicad_sch"/>
+      <property name="ki_keywords" value="LED diode"/>
+      <property name="ki_fp_filters" value="LED* LED_SMD:* LED_THT:*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>dc63c73f-5de9-4712-bef7-f68a9d4df1dd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D105">
+      <value>RUN</value>
+      <footprint>LED_THT:LED_D3.0mm</footprint>
+      <description>Light emitting diode</description>
+      <fields>
+        <field name="Footprint">LED_THT:LED_D3.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Light emitting diode</field>
+      </fields>
+      <libsource lib="Device" part="LED" description="Light emitting diode"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CamperPilot Core.kicad_sch"/>
+      <property name="ki_keywords" value="LED diode"/>
+      <property name="ki_fp_filters" value="LED* LED_SMD:* LED_THT:*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>316a2ebc-cc67-4e95-a6f8-d9e600f57915</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D106">
+      <value>ALARM</value>
+      <footprint>LED_THT:LED_D3.0mm</footprint>
+      <description>Light emitting diode</description>
+      <fields>
+        <field name="Footprint">LED_THT:LED_D3.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Light emitting diode</field>
+      </fields>
+      <libsource lib="Device" part="LED" description="Light emitting diode"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CamperPilot Core.kicad_sch"/>
+      <property name="ki_keywords" value="LED diode"/>
+      <property name="ki_fp_filters" value="LED* LED_SMD:* LED_THT:*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e59690d9-8232-48af-9a10-64b172e7446c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D107">
+      <value>ERROR</value>
+      <footprint>LED_THT:LED_D3.0mm</footprint>
+      <description>Light emitting diode</description>
+      <fields>
+        <field name="Footprint">LED_THT:LED_D3.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Light emitting diode</field>
+      </fields>
+      <libsource lib="Device" part="LED" description="Light emitting diode"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CamperPilot Core.kicad_sch"/>
+      <property name="ki_keywords" value="LED diode"/>
+      <property name="ki_fp_filters" value="LED* LED_SMD:* LED_THT:*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3d03540d-ddbd-475c-9d9d-70ba15f9dac5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="F101">
+      <value>3A</value>
+      <footprint>Fuse:Fuseholder_Cylinder-5x20mm_Stelvio-Kontek_PTF78_Horizontal_Open</footprint>
+      <description>Fuse</description>
+      <fields>
+        <field name="Footprint">Fuse:Fuseholder_Cylinder-5x20mm_Stelvio-Kontek_PTF78_Horizontal_Open</field>
+        <field name="Datasheet"/>
+        <field name="Description">Fuse</field>
+      </fields>
+      <libsource lib="Device" part="Fuse" description="Fuse"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CamperPilot Core.kicad_sch"/>
+      <property name="ki_keywords" value="fuse"/>
+      <property name="ki_fp_filters" value="*Fuse*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2178a718-918d-4a1c-9321-e1d9a49ae941</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="FB101">
+      <value>MPZ2012S300AT000</value>
+      <footprint>Inductor_SMD:L_0805_2012Metric</footprint>
+      <datasheet>https://product.tdk.com/system/files/dam/doc/product/emc/emc/beads/catalog/beads_commercial_power_mpz2012_en.pdf</datasheet>
+      <description>Ferrite bead</description>
+      <fields>
+        <field name="Artikelnummer">MPZ2012S300AT000</field>
+        <field name="Hersteller">TDK</field>
+        <field name="Footprint">Inductor_SMD:L_0805_2012Metric</field>
+        <field name="Datasheet">https://product.tdk.com/system/files/dam/doc/product/emc/emc/beads/catalog/beads_commercial_power_mpz2012_en.pdf</field>
+        <field name="Description">Ferrite bead</field>
+      </fields>
+      <libsource lib="Device" part="FerriteBead" description="Ferrite bead"/>
+      <property name="Artikelnummer" value="MPZ2012S300AT000"/>
+      <property name="Hersteller" value="TDK"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CamperPilot Core.kicad_sch"/>
+      <property name="ki_keywords" value="L ferrite bead inductor filter"/>
+      <property name="ki_fp_filters" value="Inductor_* L_* *Ferrite*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1150f469-2a7c-4273-8b77-e8dea7acc196</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="FL101">
+      <value>DLW5BTM501SQ2L</value>
+      <footprint>Inductor_SMD:L_CommonModeChoke_Murata_DLW5BTMxxxSQ2x_5x5mm</footprint>
+      <datasheet>https://pim.murata.com/asset/pim4/commonModeChokeCoilCommonModeNoiseFilter/EFLC0020_PDF_COMMONMODECHOKECOILCOMMONMODENOISEFILTER?lastModifiedDatetime=20250707191135</datasheet>
+      <description>EMI 2-inductor common mode filter</description>
+      <fields>
+        <field name="Artikelnummer">DLW5BTM501SQ2L</field>
+        <field name="Hersteller">Murata Electronics</field>
+        <field name="Footprint">Inductor_SMD:L_CommonModeChoke_Murata_DLW5BTMxxxSQ2x_5x5mm</field>
+        <field name="Datasheet">https://pim.murata.com/asset/pim4/commonModeChokeCoilCommonModeNoiseFilter/EFLC0020_PDF_COMMONMODECHOKECOILCOMMONMODENOISEFILTER?lastModifiedDatetime=20250707191135</field>
+        <field name="Description">EMI 2-inductor common mode filter</field>
+      </fields>
+      <libsource lib="Device" part="Filter_EMI_CommonMode" description="EMI 2-inductor common mode filter"/>
+      <property name="Artikelnummer" value="DLW5BTM501SQ2L"/>
+      <property name="Hersteller" value="Murata Electronics"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CamperPilot Core.kicad_sch"/>
+      <property name="ki_keywords" value="EMI common mode filter"/>
+      <property name="ki_fp_filters" value="L_* L_CommonMode*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>28df9e43-0665-4024-9fee-e89f8a11a319</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="4"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="H101">
+      <value>M3</value>
+      <footprint>MountingHole:MountingHole_3.2mm_M3</footprint>
+      <description>Mounting Hole without connection</description>
+      <fields>
+        <field name="Footprint">MountingHole:MountingHole_3.2mm_M3</field>
+        <field name="Datasheet"/>
+        <field name="Description">Mounting Hole without connection</field>
+      </fields>
+      <libsource lib="Mechanical" part="MountingHole" description="Mounting Hole without connection"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CamperPilot Core.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="ki_keywords" value="mounting hole"/>
+      <property name="ki_fp_filters" value="MountingHole*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7d03a416-5185-4334-b590-fba9024584f7</tstamps>
+      <units>
+        <unit name="A">
+          <pins/>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="H102">
+      <value>M3</value>
+      <footprint>MountingHole:MountingHole_3.2mm_M3</footprint>
+      <description>Mounting Hole without connection</description>
+      <fields>
+        <field name="Footprint">MountingHole:MountingHole_3.2mm_M3</field>
+        <field name="Datasheet"/>
+        <field name="Description">Mounting Hole without connection</field>
+      </fields>
+      <libsource lib="Mechanical" part="MountingHole" description="Mounting Hole without connection"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CamperPilot Core.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="ki_keywords" value="mounting hole"/>
+      <property name="ki_fp_filters" value="MountingHole*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8d0f33e5-ee69-4430-8d28-088c2f164b1d</tstamps>
+      <units>
+        <unit name="A">
+          <pins/>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="H103">
+      <value>M3</value>
+      <footprint>MountingHole:MountingHole_3.2mm_M3</footprint>
+      <description>Mounting Hole without connection</description>
+      <fields>
+        <field name="Footprint">MountingHole:MountingHole_3.2mm_M3</field>
+        <field name="Datasheet"/>
+        <field name="Description">Mounting Hole without connection</field>
+      </fields>
+      <libsource lib="Mechanical" part="MountingHole" description="Mounting Hole without connection"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CamperPilot Core.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="ki_keywords" value="mounting hole"/>
+      <property name="ki_fp_filters" value="MountingHole*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>828d9841-bdf3-4399-9aaf-10369863d0b3</tstamps>
+      <units>
+        <unit name="A">
+          <pins/>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="H104">
+      <value>M3</value>
+      <footprint>MountingHole:MountingHole_3.2mm_M3</footprint>
+      <description>Mounting Hole without connection</description>
+      <fields>
+        <field name="Footprint">MountingHole:MountingHole_3.2mm_M3</field>
+        <field name="Datasheet"/>
+        <field name="Description">Mounting Hole without connection</field>
+      </fields>
+      <libsource lib="Mechanical" part="MountingHole" description="Mounting Hole without connection"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CamperPilot Core.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="ki_keywords" value="mounting hole"/>
+      <property name="ki_fp_filters" value="MountingHole*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5c2aec5f-211a-4fe2-8d47-177a3031b80f</tstamps>
+      <units>
+        <unit name="A">
+          <pins/>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J101">
+      <value>Battery</value>
+      <footprint>Connector_Phoenix_MSTB:PhoenixContact_MSTBA_2,5_2-G-5,08_1x02_P5.08mm_Horizontal</footprint>
+      <datasheet>https://cdn-reichelt.de/documents/datenblatt/C100/MSTBA_2-G_5-08_DB-DE.pdf</datasheet>
+      <description>Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <fields>
+        <field name="Artikelnummer">1757242</field>
+        <field name="Hersteller">Phoenix Contact</field>
+        <field name="Footprint">Connector_Phoenix_MSTB:PhoenixContact_MSTBA_2,5_2-G-5,08_1x02_P5.08mm_Horizontal</field>
+        <field name="Datasheet">https://cdn-reichelt.de/documents/datenblatt/C100/MSTBA_2-G_5-08_DB-DE.pdf</field>
+        <field name="Description">Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <libsource lib="Connector_Generic" part="Conn_01x02" description="Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="Artikelnummer" value="1757242"/>
+      <property name="Hersteller" value="Phoenix Contact"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CamperPilot Core.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>08bbb42a-074c-41eb-8c56-eb4656809ed9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J102">
+      <value>Raspberry Pi 4 Model B</value>
+      <footprint>KNX_Helden:Raspberry Pi 4</footprint>
+      <datasheet>https://pip-assets.raspberrypi.com/categories/545-raspberry-pi-4-model-b/documents/RP-008344-DS-7-raspberry-pi-4-product-brief.pdf</datasheet>
+      <description>Raspberry Pi 4 Model B</description>
+      <fields>
+        <field name="Artikelnummer">Rasberry Pi 4 Model B</field>
+        <field name="Footprint">KNX_Helden:Raspberry Pi 4</field>
+        <field name="Datasheet">https://pip-assets.raspberrypi.com/categories/545-raspberry-pi-4-model-b/documents/RP-008344-DS-7-raspberry-pi-4-product-brief.pdf</field>
+        <field name="Description">Raspberry Pi 4 Model B</field>
+      </fields>
+      <libsource lib="Connector" part="Raspberry_Pi_4" description="Raspberry Pi 4 Model B"/>
+      <property name="Artikelnummer" value="Rasberry Pi 4 Model B"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CamperPilot Core.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="ki_keywords" value="SBC RPi"/>
+      <property name="ki_fp_filters" value="PinHeader*2x20*P2.54mm*Vertical* PinSocket*2x20*P2.54mm*Vertical*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0eabc2f6-23f0-4f66-9fed-695f70bee67c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="32"/>
+            <pin num="33"/>
+            <pin num="8"/>
+            <pin num="10"/>
+            <pin num="36"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="35"/>
+            <pin num="38"/>
+            <pin num="40"/>
+            <pin num="15"/>
+            <pin num="16"/>
+            <pin num="18"/>
+            <pin num="22"/>
+            <pin num="37"/>
+            <pin num="13"/>
+            <pin num="30"/>
+            <pin num="6"/>
+            <pin num="25"/>
+            <pin num="9"/>
+            <pin num="14"/>
+            <pin num="20"/>
+            <pin num="34"/>
+            <pin num="39"/>
+            <pin num="2"/>
+            <pin num="4"/>
+            <pin num="1"/>
+            <pin num="17"/>
+            <pin num="27"/>
+            <pin num="28"/>
+            <pin num="3"/>
+            <pin num="5"/>
+            <pin num="7"/>
+            <pin num="29"/>
+            <pin num="31"/>
+            <pin num="26"/>
+            <pin num="24"/>
+            <pin num="21"/>
+            <pin num="19"/>
+            <pin num="23"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="L101">
+      <value>4,7uH</value>
+      <footprint>CamperPilot:INDPM108102X400N</footprint>
+      <datasheet>https://www.lcsc.com/datasheet/C845077.pdf</datasheet>
+      <description>Inductor</description>
+      <fields>
+        <field name="Artikelnummer">IHLP4040DZER4R7M01</field>
+        <field name="Hersteller">VISHAY</field>
+        <field name="Footprint">CamperPilot:INDPM108102X400N</field>
+        <field name="Datasheet">https://www.lcsc.com/datasheet/C845077.pdf</field>
+        <field name="Description">Inductor</field>
+      </fields>
+      <libsource lib="Device" part="L" description="Inductor"/>
+      <property name="Artikelnummer" value="IHLP4040DZER4R7M01"/>
+      <property name="Hersteller" value="VISHAY"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CamperPilot Core.kicad_sch"/>
+      <property name="ki_keywords" value="inductor choke coil reactor magnetic"/>
+      <property name="ki_fp_filters" value="Choke_* *Coil* Inductor_* L_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f32c6993-4305-48c4-8eb4-80ec56b67616</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q101">
+      <value>DMP4051LK3Q-13</value>
+      <footprint>Package_TO_SOT_SMD:TO-252-2</footprint>
+      <datasheet>https://4donline.ihs.com/images/VipMasterIC/IC/DIOD/DIOD-S-A0007713693/DIOD-S-A0007713693-1.pdf?hkey=CECEF36DEECDED6468708AAF2E19C0C6</datasheet>
+      <description>P-MOSFET transistor, gate/drain/source</description>
+      <fields>
+        <field name="Artikelnummer">DMP4051LK3Q-13</field>
+        <field name="Hersteller">Diodes Incorporated</field>
+        <field name="Footprint">Package_TO_SOT_SMD:TO-252-2</field>
+        <field name="Datasheet">https://4donline.ihs.com/images/VipMasterIC/IC/DIOD/DIOD-S-A0007713693/DIOD-S-A0007713693-1.pdf?hkey=CECEF36DEECDED6468708AAF2E19C0C6</field>
+        <field name="Description">P-MOSFET transistor, gate/drain/source</field>
+      </fields>
+      <libsource lib="Transistor_FET" part="Q_PMOS_GDS" description="P-MOSFET transistor, gate/drain/source"/>
+      <property name="Artikelnummer" value="DMP4051LK3Q-13"/>
+      <property name="Hersteller" value="Diodes Incorporated"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CamperPilot Core.kicad_sch"/>
+      <property name="ki_keywords" value="transistor PMOS P-MOS P-MOSFET"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>12d7baff-d3d3-49f2-b553-c94accec88b0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R101">
+      <value>2.2k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <datasheet>https://www.lcsc.com/datasheet/C17520.pdf</datasheet>
+      <description>Resistor</description>
+      <fields>
+        <field name="Artikelnummer">0805W8F2201T5E</field>
+        <field name="Hersteller">UNI-ROYAL</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet">https://www.lcsc.com/datasheet/C17520.pdf</field>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Artikelnummer" value="0805W8F2201T5E"/>
+      <property name="Hersteller" value="UNI-ROYAL"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CamperPilot Core.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>887db5fe-962c-4856-8be1-b2b9a2dee073</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R102">
+      <value>51k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <datasheet>https://www.lcsc.com/datasheet/C17737.pdf</datasheet>
+      <description>Resistor</description>
+      <fields>
+        <field name="Artikelnummer">0805W8F5102T5E</field>
+        <field name="Hersteller">UNI-ROYAL</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet">https://www.lcsc.com/datasheet/C17737.pdf</field>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Artikelnummer" value="0805W8F5102T5E"/>
+      <property name="Hersteller" value="UNI-ROYAL"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CamperPilot Core.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>79de7374-be7c-49da-b906-e21db04c7011</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R103">
+      <value>15k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <datasheet>https://www.lcsc.com/datasheet/C17475.pdf</datasheet>
+      <description>Resistor</description>
+      <fields>
+        <field name="Artikelnummer">0805W8F1502T5E</field>
+        <field name="Hersteller">UNI-ROYAL</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet">https://www.lcsc.com/datasheet/C17475.pdf</field>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Artikelnummer" value="0805W8F1502T5E"/>
+      <property name="Hersteller" value="UNI-ROYAL"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CamperPilot Core.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f8d22662-afae-48c9-a2ee-e57f560adaa2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R104">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <datasheet>https://www.lcsc.com/datasheet/C17414.pdf</datasheet>
+      <description>Resistor</description>
+      <fields>
+        <field name="Artikelnummer">0805W8F1002T5E</field>
+        <field name="Hersteller">UNI-ROYAL</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet">https://www.lcsc.com/datasheet/C17414.pdf</field>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Artikelnummer" value="0805W8F1002T5E"/>
+      <property name="Hersteller" value="UNI-ROYAL"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CamperPilot Core.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>84906be5-63de-4c2e-bf99-eab3ef960a20</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R105">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <datasheet>https://www.lcsc.com/datasheet/C17414.pdf</datasheet>
+      <description>Resistor</description>
+      <fields>
+        <field name="Hersteller">UNI-ROYAL</field>
+        <field name="Artikelnummer">0805W8F1002T5E</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet">https://www.lcsc.com/datasheet/C17414.pdf</field>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Hersteller" value="UNI-ROYAL"/>
+      <property name="Artikelnummer" value="0805W8F1002T5E"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CamperPilot Core.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a83c8b22-4dba-4133-90e7-d7a213ffa85d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R106">
+      <value>470Ω</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <datasheet>https://www.lcsc.com/datasheet/C17710.pdf</datasheet>
+      <description>Resistor</description>
+      <fields>
+        <field name="Artikelnummer">0805W8F4700T5E</field>
+        <field name="Hersteller">UNI-ROYAL</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet">https://www.lcsc.com/datasheet/C17710.pdf</field>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Artikelnummer" value="0805W8F4700T5E"/>
+      <property name="Hersteller" value="UNI-ROYAL"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CamperPilot Core.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b8c2dd13-2002-4319-992f-d2300f3c8d52</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R107">
+      <value>470</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <datasheet>https://www.lcsc.com/datasheet/C17710.pdf</datasheet>
+      <description>Resistor</description>
+      <fields>
+        <field name="Artikelnummer">0805W8F4700T5E</field>
+        <field name="Hersteller">UNI-ROYAL</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet">https://www.lcsc.com/datasheet/C17710.pdf</field>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Artikelnummer" value="0805W8F4700T5E"/>
+      <property name="Hersteller" value="UNI-ROYAL"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CamperPilot Core.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>dc5f3c2c-2ace-4266-bdca-5ae0ca5783d1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R108">
+      <value>470</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <datasheet>https://www.lcsc.com/datasheet/C17710.pdf</datasheet>
+      <description>Resistor</description>
+      <fields>
+        <field name="Artikelnummer">0805W8F4700T5E</field>
+        <field name="Hersteller">UNI-ROYAL</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet">https://www.lcsc.com/datasheet/C17710.pdf</field>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Artikelnummer" value="0805W8F4700T5E"/>
+      <property name="Hersteller" value="UNI-ROYAL"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CamperPilot Core.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e7b05ffb-ffd2-4e51-9c6d-85b71b819775</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R109">
+      <value>470</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <datasheet>https://www.lcsc.com/datasheet/C17710.pdf</datasheet>
+      <description>Resistor</description>
+      <fields>
+        <field name="Artikelnummer">0805W8F4700T5E</field>
+        <field name="Hersteller">UNI-ROYAL</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet">https://www.lcsc.com/datasheet/C17710.pdf</field>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Artikelnummer" value="0805W8F4700T5E"/>
+      <property name="Hersteller" value="UNI-ROYAL"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CamperPilot Core.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ab3f3f38-a677-4425-b8bb-cbcb46e740ff</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R110">
+      <value>2.7k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <datasheet>https://www.lcsc.com/datasheet/C17530.pdf</datasheet>
+      <description>Resistor</description>
+      <fields>
+        <field name="Artikelnummer">0805W8F2701T5E</field>
+        <field name="Hersteller">UNI-ROYAL</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet">https://www.lcsc.com/datasheet/C17530.pdf</field>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Artikelnummer" value="0805W8F2701T5E"/>
+      <property name="Hersteller" value="UNI-ROYAL"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CamperPilot Core.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2ad28a45-be93-4c5c-bf17-060e00a796d9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP101">
+      <value>VPP</value>
+      <footprint>TestPoint:TestPoint_Pad_2.0x2.0mm</footprint>
+      <description>test point</description>
+      <fields>
+        <field name="Footprint">TestPoint:TestPoint_Pad_2.0x2.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">test point</field>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CamperPilot Core.kicad_sch"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>144bc473-539b-43e3-bf38-7a246b26da2b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP102">
+      <value>GND</value>
+      <footprint>TestPoint:TestPoint_Pad_2.0x2.0mm</footprint>
+      <description>test point</description>
+      <fields>
+        <field name="Footprint">TestPoint:TestPoint_Pad_2.0x2.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">test point</field>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CamperPilot Core.kicad_sch"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b9aad5f4-e22a-4716-92f5-af8a62ad4d63</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP103">
+      <value>+5V</value>
+      <footprint>TestPoint:TestPoint_Pad_2.0x2.0mm</footprint>
+      <description>test point</description>
+      <fields>
+        <field name="Footprint">TestPoint:TestPoint_Pad_2.0x2.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">test point</field>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CamperPilot Core.kicad_sch"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2af98726-b5af-437f-9d88-c67a9b732428</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP104">
+      <value>+3.3V</value>
+      <footprint>TestPoint:TestPoint_Pad_2.0x2.0mm</footprint>
+      <description>test point</description>
+      <fields>
+        <field name="Footprint">TestPoint:TestPoint_Pad_2.0x2.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">test point</field>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CamperPilot Core.kicad_sch"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>94bedd20-de4d-49d6-93ce-412de83ab534</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U101">
+      <value>AP64501QSP-13</value>
+      <footprint>CamperPilot:AP64501QSP-13</footprint>
+      <datasheet>https://www.lcsc.com/datasheet/C5248549.pdf</datasheet>
+      <description>Diodes Incorporated automotive 3.8-40V, 5A synchronous buck regulator, 570kHz, programmable soft-start, SO-8EP. Exposed pad 9 must connect to GND.</description>
+      <fields>
+        <field name="Artikelnummer">AP64501QSP-13</field>
+        <field name="Hersteller">DIODES</field>
+        <field name="Footprint">CamperPilot:AP64501QSP-13</field>
+        <field name="Datasheet">https://www.lcsc.com/datasheet/C5248549.pdf</field>
+        <field name="Description">Diodes Incorporated automotive 3.8-40V, 5A synchronous buck regulator, 570kHz, programmable soft-start, SO-8EP. Exposed pad 9 must connect to GND.</field>
+      </fields>
+      <libsource lib="CamperPilot" part="AP64501QSP-13" description="Diodes Incorporated automotive 3.8-40V, 5A synchronous buck regulator, 570kHz, programmable soft-start, SO-8EP. Exposed pad 9 must connect to GND."/>
+      <property name="Artikelnummer" value="AP64501QSP-13"/>
+      <property name="Hersteller" value="DIODES"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="CamperPilot Core.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b70ba02b-dd6e-49d0-8ea0-eb8d2e174e2a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="7"/>
+            <pin num="9"/>
+            <pin num="1"/>
+            <pin num="8"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C201">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <datasheet>https://www.lcsc.com/datasheet/C49678.pdf</datasheet>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Hersteller">YAGEO</field>
+        <field name="Artikelnummer">CC0805KRX7R9BB104</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet">https://www.lcsc.com/datasheet/C49678.pdf</field>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Hersteller" value="YAGEO"/>
+      <property name="Artikelnummer" value="CC0805KRX7R9BB104"/>
+      <property name="Sheetname" value="Peripherie"/>
+      <property name="Sheetfile" value="periphery.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Peripherie/" tstamps="/82a90dd1-49ca-417e-aa9d-14fe07869b9c/"/>
+      <tstamps>bc718e1d-cf75-45e8-8b02-17bda7e6abe5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C202">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <datasheet>https://www.lcsc.com/datasheet/C49678.pdf</datasheet>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Artikelnummer">CC0805KRX7R9BB104</field>
+        <field name="Hersteller">YAGEO</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet">https://www.lcsc.com/datasheet/C49678.pdf</field>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Artikelnummer" value="CC0805KRX7R9BB104"/>
+      <property name="Hersteller" value="YAGEO"/>
+      <property name="Sheetname" value="Peripherie"/>
+      <property name="Sheetfile" value="periphery.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Peripherie/" tstamps="/82a90dd1-49ca-417e-aa9d-14fe07869b9c/"/>
+      <tstamps>b8e20eee-73ee-42a8-b3b3-abb6640c63ef</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C203">
+      <value>2.2uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <datasheet>https://www.lcsc.com/datasheet/C23630.pdf</datasheet>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Artikelnummer">CL10A225KO8NNNC</field>
+        <field name="Hersteller">Samsung Electro-Mechanics</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet">https://www.lcsc.com/datasheet/C23630.pdf</field>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Artikelnummer" value="CL10A225KO8NNNC"/>
+      <property name="Hersteller" value="Samsung Electro-Mechanics"/>
+      <property name="Sheetname" value="Peripherie"/>
+      <property name="Sheetfile" value="periphery.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Peripherie/" tstamps="/82a90dd1-49ca-417e-aa9d-14fe07869b9c/"/>
+      <tstamps>33cd5506-3991-4c61-9515-ce010c954084</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C204">
+      <value>10nF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <datasheet>https://www.lcsc.com/datasheet/C57112.pdf</datasheet>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Artikelnummer">0603B103K500NT</field>
+        <field name="Hersteller">FH</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet">https://www.lcsc.com/datasheet/C57112.pdf</field>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Artikelnummer" value="0603B103K500NT"/>
+      <property name="Hersteller" value="FH"/>
+      <property name="Sheetname" value="Peripherie"/>
+      <property name="Sheetfile" value="periphery.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Peripherie/" tstamps="/82a90dd1-49ca-417e-aa9d-14fe07869b9c/"/>
+      <tstamps>d4eb845d-8496-4edf-a3dd-82c4f8d48db1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C205">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <datasheet>https://www.lcsc.com/datasheet/C49678.pdf</datasheet>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Artikelnummer">CC0805KRX7R9BB104</field>
+        <field name="Hersteller">YAGEO</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet">https://www.lcsc.com/datasheet/C49678.pdf</field>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Artikelnummer" value="CC0805KRX7R9BB104"/>
+      <property name="Hersteller" value="YAGEO"/>
+      <property name="Sheetname" value="Peripherie"/>
+      <property name="Sheetfile" value="periphery.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Peripherie/" tstamps="/82a90dd1-49ca-417e-aa9d-14fe07869b9c/"/>
+      <tstamps>671b2e9d-a9c9-402d-9762-34c1f021284a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D201">
+      <value>CDSOT23-SM712</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <description>TVS Diode Dual Bi-Dir 7/12V 30KV SOT23 Bourns CDSOT23-SM712 Dual Bi-Directional TVS Diode, 400W peak, 3-Pin SOT-23</description>
+      <fields>
+        <field name="Artikelnummer">CDSOT23-SM712</field>
+        <field name="Hersteller">Bourns</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description">TVS Diode Dual Bi-Dir 7/12V 30KV SOT23 Bourns CDSOT23-SM712 Dual Bi-Directional TVS Diode, 400W peak, 3-Pin SOT-23</field>
+      </fields>
+      <libsource lib="CamperPilot" part="CDSOT23-SM712" description="TVS Diode Dual Bi-Dir 7/12V 30KV SOT23 Bourns CDSOT23-SM712 Dual Bi-Directional TVS Diode, 400W peak, 3-Pin SOT-23"/>
+      <property name="Artikelnummer" value="CDSOT23-SM712"/>
+      <property name="Hersteller" value="Bourns"/>
+      <property name="Sheetname" value="Peripherie"/>
+      <property name="Sheetfile" value="periphery.kicad_sch"/>
+      <sheetpath names="/Peripherie/" tstamps="/82a90dd1-49ca-417e-aa9d-14fe07869b9c/"/>
+      <tstamps>056eeaec-b975-430f-87b9-ed249b074df2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="F201">
+      <value>500mA</value>
+      <footprint>Fuse:Fuseholder_Cylinder-5x20mm_Stelvio-Kontek_PTF78_Horizontal_Open</footprint>
+      <description>Fuse</description>
+      <fields>
+        <field name="Footprint">Fuse:Fuseholder_Cylinder-5x20mm_Stelvio-Kontek_PTF78_Horizontal_Open</field>
+        <field name="Datasheet"/>
+        <field name="Description">Fuse</field>
+      </fields>
+      <libsource lib="Device" part="Fuse" description="Fuse"/>
+      <property name="Sheetname" value="Peripherie"/>
+      <property name="Sheetfile" value="periphery.kicad_sch"/>
+      <property name="ki_keywords" value="fuse"/>
+      <property name="ki_fp_filters" value="*Fuse*"/>
+      <sheetpath names="/Peripherie/" tstamps="/82a90dd1-49ca-417e-aa9d-14fe07869b9c/"/>
+      <tstamps>f56882f3-06f2-4a27-a852-b0b0a72c9eec</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="F202">
+      <value>500mA</value>
+      <footprint>Fuse:Fuseholder_Cylinder-5x20mm_Stelvio-Kontek_PTF78_Horizontal_Open</footprint>
+      <description>Fuse</description>
+      <fields>
+        <field name="Footprint">Fuse:Fuseholder_Cylinder-5x20mm_Stelvio-Kontek_PTF78_Horizontal_Open</field>
+        <field name="Datasheet"/>
+        <field name="Description">Fuse</field>
+      </fields>
+      <libsource lib="Device" part="Fuse" description="Fuse"/>
+      <property name="Sheetname" value="Peripherie"/>
+      <property name="Sheetfile" value="periphery.kicad_sch"/>
+      <property name="ki_keywords" value="fuse"/>
+      <property name="ki_fp_filters" value="*Fuse*"/>
+      <sheetpath names="/Peripherie/" tstamps="/82a90dd1-49ca-417e-aa9d-14fe07869b9c/"/>
+      <tstamps>db7f6054-345d-45c1-a2e5-53a872029764</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="IC201">
+      <value>THVD1410DR</value>
+      <footprint>Package_SO:SOIC-8_3.9x4.9mm_P1.27mm</footprint>
+      <datasheet>https://www.lcsc.com/datasheet/C2671345.pdf</datasheet>
+      <description>3.3-V to 5-V RS-485 transceiver with +/-18-kV IEC ESD protection</description>
+      <fields>
+        <field name="Artikelnummer">THVD1410DR</field>
+        <field name="Hersteller">TI</field>
+        <field name="Footprint">Package_SO:SOIC-8_3.9x4.9mm_P1.27mm</field>
+        <field name="Datasheet">https://www.lcsc.com/datasheet/C2671345.pdf</field>
+        <field name="Description">3.3-V to 5-V RS-485 transceiver with +/-18-kV IEC ESD protection</field>
+      </fields>
+      <libsource lib="CamperPilot" part="THVD1410DR" description="3.3-V to 5-V RS-485 transceiver with +/-18-kV IEC ESD protection"/>
+      <property name="Artikelnummer" value="THVD1410DR"/>
+      <property name="Hersteller" value="TI"/>
+      <property name="Sheetname" value="Peripherie"/>
+      <property name="Sheetfile" value="periphery.kicad_sch"/>
+      <sheetpath names="/Peripherie/" tstamps="/82a90dd1-49ca-417e-aa9d-14fe07869b9c/"/>
+      <tstamps>9fdd7812-44b3-4636-aa12-b69b4caa6ee2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="8"/>
+            <pin num="7"/>
+            <pin num="6"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="IC202">
+      <value>ICM-42670-P</value>
+      <footprint>Package_LGA:LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y</footprint>
+      <datasheet>https://www.lcsc.com/datasheet/C3288646.pdf</datasheet>
+      <description>IMUs - Inertial Measurement Units Low-Power, Premium Performance 6-Axis MotionTrackingTM IMU with I3C, I2C and SPI interface in 2.5mm x 3mm Package</description>
+      <fields>
+        <field name="Artikelnummer">ICM-42670-P</field>
+        <field name="Hersteller">TDK InvenSense</field>
+        <field name="Footprint">Package_LGA:LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y</field>
+        <field name="Datasheet">https://www.lcsc.com/datasheet/C3288646.pdf</field>
+        <field name="Description">IMUs - Inertial Measurement Units Low-Power, Premium Performance 6-Axis MotionTrackingTM IMU with I3C, I2C and SPI interface in 2.5mm x 3mm Package</field>
+      </fields>
+      <libsource lib="CamperPilot" part="ICM-42670-P" description="IMUs - Inertial Measurement Units Low-Power, Premium Performance 6-Axis MotionTrackingTM IMU with I3C, I2C and SPI interface in 2.5mm x 3mm Package"/>
+      <property name="Artikelnummer" value="ICM-42670-P"/>
+      <property name="Hersteller" value="TDK InvenSense"/>
+      <property name="Sheetname" value="Peripherie"/>
+      <property name="Sheetfile" value="periphery.kicad_sch"/>
+      <sheetpath names="/Peripherie/" tstamps="/82a90dd1-49ca-417e-aa9d-14fe07869b9c/"/>
+      <tstamps>534590e7-c559-4a86-aa02-e95864c41ad4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="14"/>
+            <pin num="5"/>
+            <pin num="13"/>
+            <pin num="6"/>
+            <pin num="12"/>
+            <pin num="7"/>
+            <pin num="11"/>
+            <pin num="10"/>
+            <pin num="9"/>
+            <pin num="8"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J201">
+      <value>Endpoint Jumper</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</footprint>
+      <datasheet>https://www.lcsc.com/datasheet/C53055672.pdf</datasheet>
+      <description>Generic connector, single row, 01x02, script generated</description>
+      <fields>
+        <field name="Artikelnummer">254PZ-1x2P-V</field>
+        <field name="Hersteller">LXWCONN</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</field>
+        <field name="Datasheet">https://www.lcsc.com/datasheet/C53055672.pdf</field>
+        <field name="Description">Generic connector, single row, 01x02, script generated</field>
+      </fields>
+      <libsource lib="Connector" part="Conn_01x02_Pin" description="Generic connector, single row, 01x02, script generated"/>
+      <property name="Artikelnummer" value="254PZ-1x2P-V"/>
+      <property name="Hersteller" value="LXWCONN"/>
+      <property name="Sheetname" value="Peripherie"/>
+      <property name="Sheetfile" value="periphery.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/Peripherie/" tstamps="/82a90dd1-49ca-417e-aa9d-14fe07869b9c/"/>
+      <tstamps>75ba7a66-a9ea-4ec8-8a1e-24cf495ccb31</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J202">
+      <value>External Connector</value>
+      <footprint>Connector_Phoenix_MSTB:PhoenixContact_MSTBA_2,5_4-G_1x04_P5.00mm_Horizontal</footprint>
+      <datasheet>https://www.mouser.de/datasheet/3/507/10/phoenix_contact_1757491_en.pdf</datasheet>
+      <description>Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <fields>
+        <field name="Artikelnummer">1757491</field>
+        <field name="Hersteller">Phoenix Contact</field>
+        <field name="Footprint">Connector_Phoenix_MSTB:PhoenixContact_MSTBA_2,5_4-G_1x04_P5.00mm_Horizontal</field>
+        <field name="Datasheet">https://www.mouser.de/datasheet/3/507/10/phoenix_contact_1757491_en.pdf</field>
+        <field name="Description">Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <libsource lib="Connector_Generic" part="Conn_01x04" description="Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="Artikelnummer" value="1757491"/>
+      <property name="Hersteller" value="Phoenix Contact"/>
+      <property name="Sheetname" value="Peripherie"/>
+      <property name="Sheetfile" value="periphery.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/Peripherie/" tstamps="/82a90dd1-49ca-417e-aa9d-14fe07869b9c/"/>
+      <tstamps>a5e70cc9-a818-4ab5-a34e-54bb907d15c0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J203">
+      <value>Internal Connector</value>
+      <footprint>Connector_PinSocket_2.54mm:PinSocket_2x05_P2.54mm_Vertical</footprint>
+      <datasheet>https://www.lcsc.com/datasheet/C53202172.pdf</datasheet>
+      <description>Generic connector, double row, 02x05, top/bottom pin numbering scheme (row 1: 1...pins_per_row, row2: pins_per_row+1 ... num_pins), script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <fields>
+        <field name="Artikelnummer">254PM-2x5P-V</field>
+        <field name="Hersteller">LXWCONN</field>
+        <field name="Footprint">Connector_PinSocket_2.54mm:PinSocket_2x05_P2.54mm_Vertical</field>
+        <field name="Datasheet">https://www.lcsc.com/datasheet/C53202172.pdf</field>
+        <field name="Description">Generic connector, double row, 02x05, top/bottom pin numbering scheme (row 1: 1...pins_per_row, row2: pins_per_row+1 ... num_pins), script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <libsource lib="Connector_Generic" part="Conn_02x05_Top_Bottom" description="Generic connector, double row, 02x05, top/bottom pin numbering scheme (row 1: 1...pins_per_row, row2: pins_per_row+1 ... num_pins), script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="Artikelnummer" value="254PM-2x5P-V"/>
+      <property name="Hersteller" value="LXWCONN"/>
+      <property name="Sheetname" value="Peripherie"/>
+      <property name="Sheetfile" value="periphery.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_2x??_*"/>
+      <sheetpath names="/Peripherie/" tstamps="/82a90dd1-49ca-417e-aa9d-14fe07869b9c/"/>
+      <tstamps>3ad6a9d5-4500-4de0-89fa-815aebb99adf</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+            <pin num="4"/>
+            <pin num="3"/>
+            <pin num="6"/>
+            <pin num="5"/>
+            <pin num="8"/>
+            <pin num="7"/>
+            <pin num="10"/>
+            <pin num="9"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J204">
+      <value>I2C Extension</value>
+      <footprint>Connector_JST:JST_XH_S4B-XH-A-1_1x04_P2.50mm_Horizontal</footprint>
+      <description>Generic connector, single row, 01x04, script generated</description>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_XH_S4B-XH-A-1_1x04_P2.50mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x04, script generated</field>
+      </fields>
+      <libsource lib="Connector" part="Conn_01x04_Pin" description="Generic connector, single row, 01x04, script generated"/>
+      <property name="Sheetname" value="Peripherie"/>
+      <property name="Sheetfile" value="periphery.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/Peripherie/" tstamps="/82a90dd1-49ca-417e-aa9d-14fe07869b9c/"/>
+      <tstamps>13b2dcad-86db-45ee-aab1-9899ca2c9608</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J205">
+      <value>AM2301</value>
+      <footprint>Connector_Phoenix_MSTB:PhoenixContact_MSTBA_2,5_3-G-5,08_1x03_P5.08mm_Horizontal</footprint>
+      <datasheet>https://www.mouser.de/datasheet/3/507/9/phoenix_contact_1757255_en.pdf</datasheet>
+      <description>Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <fields>
+        <field name="Artikelnummer">1757255</field>
+        <field name="Hersteller">Phoenix Contact</field>
+        <field name="Footprint">Connector_Phoenix_MSTB:PhoenixContact_MSTBA_2,5_3-G-5,08_1x03_P5.08mm_Horizontal</field>
+        <field name="Datasheet">https://www.mouser.de/datasheet/3/507/9/phoenix_contact_1757255_en.pdf</field>
+        <field name="Description">Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <libsource lib="Connector_Generic" part="Conn_01x03" description="Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="Artikelnummer" value="1757255"/>
+      <property name="Hersteller" value="Phoenix Contact"/>
+      <property name="Sheetname" value="Peripherie"/>
+      <property name="Sheetfile" value="periphery.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/Peripherie/" tstamps="/82a90dd1-49ca-417e-aa9d-14fe07869b9c/"/>
+      <tstamps>94405d11-f895-4f6a-9198-8d6fef0f9551</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R201">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <datasheet>https://www.lcsc.com/datasheet/C17414.pdf</datasheet>
+      <description>Resistor</description>
+      <fields>
+        <field name="Hersteller">UNI-ROYAL</field>
+        <field name="Artikelnummer">0805W8F1002T5E</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet">https://www.lcsc.com/datasheet/C17414.pdf</field>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Hersteller" value="UNI-ROYAL"/>
+      <property name="Artikelnummer" value="0805W8F1002T5E"/>
+      <property name="Sheetname" value="Peripherie"/>
+      <property name="Sheetfile" value="periphery.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Peripherie/" tstamps="/82a90dd1-49ca-417e-aa9d-14fe07869b9c/"/>
+      <tstamps>175c5d38-c150-4900-8c5c-ae26d733ad6f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R202">
+      <value>120</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <datasheet>https://www.lcsc.com/datasheet/C17437.pdf</datasheet>
+      <description>Resistor</description>
+      <fields>
+        <field name="Hersteller">UNI-ROYAL</field>
+        <field name="Artikelnummer">0805W8F1200T5E</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet">https://www.lcsc.com/datasheet/C17437.pdf</field>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Hersteller" value="UNI-ROYAL"/>
+      <property name="Artikelnummer" value="0805W8F1200T5E"/>
+      <property name="Sheetname" value="Peripherie"/>
+      <property name="Sheetfile" value="periphery.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Peripherie/" tstamps="/82a90dd1-49ca-417e-aa9d-14fe07869b9c/"/>
+      <tstamps>ed6cd75b-440c-4d11-a5de-ebad0039d036</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R203">
+      <value>4.7k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <datasheet>https://www.lcsc.com/datasheet/C17673.pdf</datasheet>
+      <description>Resistor</description>
+      <fields>
+        <field name="Artikelnummer">0805W8F4701T5E</field>
+        <field name="Hersteller">UNI-ROYAL</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet">https://www.lcsc.com/datasheet/C17673.pdf</field>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Artikelnummer" value="0805W8F4701T5E"/>
+      <property name="Hersteller" value="UNI-ROYAL"/>
+      <property name="Sheetname" value="Peripherie"/>
+      <property name="Sheetfile" value="periphery.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Peripherie/" tstamps="/82a90dd1-49ca-417e-aa9d-14fe07869b9c/"/>
+      <tstamps>b3d28472-0ba7-44fb-944b-61243f364bf8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R204">
+      <value>220</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <datasheet>https://www.lcsc.com/datasheet/C17557.pdf</datasheet>
+      <description>Resistor</description>
+      <fields>
+        <field name="Artikelnummer">0805W8F2200T5E</field>
+        <field name="Hersteller">UNI-ROYAL</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet">https://www.lcsc.com/datasheet/C17557.pdf</field>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Artikelnummer" value="0805W8F2200T5E"/>
+      <property name="Hersteller" value="UNI-ROYAL"/>
+      <property name="Sheetname" value="Peripherie"/>
+      <property name="Sheetfile" value="periphery.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Peripherie/" tstamps="/82a90dd1-49ca-417e-aa9d-14fe07869b9c/"/>
+      <tstamps>b0b805fd-081e-44b6-97e7-5c7a38024ab4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C301">
+      <value>1uF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <datasheet>https://www.lcsc.com/datasheet/C28323.pdf</datasheet>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Hersteller">Samsung Electro-Mechanics</field>
+        <field name="Artikelnummer">CL21B105KBFNNNE</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet">https://www.lcsc.com/datasheet/C28323.pdf</field>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Hersteller" value="Samsung Electro-Mechanics"/>
+      <property name="Artikelnummer" value="CL21B105KBFNNNE"/>
+      <property name="Sheetname" value="Relais"/>
+      <property name="Sheetfile" value="relais.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Relais/" tstamps="/392ba35d-7346-4dae-848d-9d265173d5bb/"/>
+      <tstamps>f49bf91d-8632-43b2-af9d-265d323053ad</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C302">
+      <value>1uF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <datasheet>https://www.lcsc.com/datasheet/C28323.pdf</datasheet>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Hersteller">Samsung Electro-Mechanics</field>
+        <field name="Artikelnummer">CL21B105KBFNNNE</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet">https://www.lcsc.com/datasheet/C28323.pdf</field>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Hersteller" value="Samsung Electro-Mechanics"/>
+      <property name="Artikelnummer" value="CL21B105KBFNNNE"/>
+      <property name="Sheetname" value="Relais"/>
+      <property name="Sheetfile" value="relais.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Relais/" tstamps="/392ba35d-7346-4dae-848d-9d265173d5bb/"/>
+      <tstamps>160f4413-075f-4a4a-84f2-afab8906832d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C303">
+      <value>1uF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <datasheet>https://www.lcsc.com/datasheet/C28323.pdf</datasheet>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Hersteller">Samsung Electro-Mechanics</field>
+        <field name="Artikelnummer">CL21B105KBFNNNE</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet">https://www.lcsc.com/datasheet/C28323.pdf</field>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Hersteller" value="Samsung Electro-Mechanics"/>
+      <property name="Artikelnummer" value="CL21B105KBFNNNE"/>
+      <property name="Sheetname" value="Relais"/>
+      <property name="Sheetfile" value="relais.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Relais/" tstamps="/392ba35d-7346-4dae-848d-9d265173d5bb/"/>
+      <tstamps>c090f644-082a-47cc-9733-9b5d47141916</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C304">
+      <value>1uF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <datasheet>https://www.lcsc.com/datasheet/C28323.pdf</datasheet>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Hersteller">Samsung Electro-Mechanics</field>
+        <field name="Artikelnummer">CL21B105KBFNNNE</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet">https://www.lcsc.com/datasheet/C28323.pdf</field>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Hersteller" value="Samsung Electro-Mechanics"/>
+      <property name="Artikelnummer" value="CL21B105KBFNNNE"/>
+      <property name="Sheetname" value="Relais"/>
+      <property name="Sheetfile" value="relais.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Relais/" tstamps="/392ba35d-7346-4dae-848d-9d265173d5bb/"/>
+      <tstamps>e95b0f28-19c3-402e-ac0a-c532f3c2e0eb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D301">
+      <value>1N4148W</value>
+      <footprint>Diode_SMD:D_SOD-123</footprint>
+      <datasheet>https://www.lcsc.com/datasheet/C81598.pdf</datasheet>
+      <description>75V 0.15A Fast Switching Diode, SOD-123</description>
+      <fields>
+        <field name="Artikelnummer">1N4148W</field>
+        <field name="Hersteller">ST(Semtech)</field>
+        <field name="Footprint">Diode_SMD:D_SOD-123</field>
+        <field name="Datasheet">https://www.lcsc.com/datasheet/C81598.pdf</field>
+        <field name="Description">75V 0.15A Fast Switching Diode, SOD-123</field>
+      </fields>
+      <libsource lib="Diode" part="1N4148W" description="75V 0.15A Fast Switching Diode, SOD-123"/>
+      <property name="Artikelnummer" value="1N4148W"/>
+      <property name="Hersteller" value="ST(Semtech)"/>
+      <property name="Sheetname" value="Relais"/>
+      <property name="Sheetfile" value="relais.kicad_sch"/>
+      <property name="ki_keywords" value="diode"/>
+      <property name="ki_fp_filters" value="D*SOD?123*"/>
+      <sheetpath names="/Relais/" tstamps="/392ba35d-7346-4dae-848d-9d265173d5bb/"/>
+      <tstamps>a969ec5a-e5e3-42fd-8136-96a6003ef78b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D302">
+      <value>1N4148W</value>
+      <footprint>Diode_SMD:D_SOD-123</footprint>
+      <datasheet>https://www.lcsc.com/datasheet/C81598.pdf</datasheet>
+      <description>75V 0.15A Fast Switching Diode, SOD-123</description>
+      <fields>
+        <field name="Artikelnummer">1N4148W</field>
+        <field name="Hersteller">ST(Semtech)</field>
+        <field name="Footprint">Diode_SMD:D_SOD-123</field>
+        <field name="Datasheet">https://www.lcsc.com/datasheet/C81598.pdf</field>
+        <field name="Description">75V 0.15A Fast Switching Diode, SOD-123</field>
+      </fields>
+      <libsource lib="Diode" part="1N4148W" description="75V 0.15A Fast Switching Diode, SOD-123"/>
+      <property name="Artikelnummer" value="1N4148W"/>
+      <property name="Hersteller" value="ST(Semtech)"/>
+      <property name="Sheetname" value="Relais"/>
+      <property name="Sheetfile" value="relais.kicad_sch"/>
+      <property name="ki_keywords" value="diode"/>
+      <property name="ki_fp_filters" value="D*SOD?123*"/>
+      <sheetpath names="/Relais/" tstamps="/392ba35d-7346-4dae-848d-9d265173d5bb/"/>
+      <tstamps>a1a05fa2-294e-4989-9f1c-b9f6b8de0f2e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D303">
+      <value>Green LED</value>
+      <footprint>LED_THT:LED_D3.0mm</footprint>
+      <description>Light emitting diode</description>
+      <fields>
+        <field name="Footprint">LED_THT:LED_D3.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Light emitting diode</field>
+      </fields>
+      <libsource lib="Device" part="LED" description="Light emitting diode"/>
+      <property name="Sheetname" value="Relais"/>
+      <property name="Sheetfile" value="relais.kicad_sch"/>
+      <property name="ki_keywords" value="LED diode"/>
+      <property name="ki_fp_filters" value="LED* LED_SMD:* LED_THT:*"/>
+      <sheetpath names="/Relais/" tstamps="/392ba35d-7346-4dae-848d-9d265173d5bb/"/>
+      <tstamps>6568ae36-bcb2-43d7-860a-3e2de30a0b8c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D304">
+      <value>Green LED</value>
+      <footprint>LED_THT:LED_D3.0mm</footprint>
+      <description>Light emitting diode</description>
+      <fields>
+        <field name="Footprint">LED_THT:LED_D3.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Light emitting diode</field>
+      </fields>
+      <libsource lib="Device" part="LED" description="Light emitting diode"/>
+      <property name="Sheetname" value="Relais"/>
+      <property name="Sheetfile" value="relais.kicad_sch"/>
+      <property name="ki_keywords" value="LED diode"/>
+      <property name="ki_fp_filters" value="LED* LED_SMD:* LED_THT:*"/>
+      <sheetpath names="/Relais/" tstamps="/392ba35d-7346-4dae-848d-9d265173d5bb/"/>
+      <tstamps>11b1f0b1-946f-41be-b263-9b83df61fbe5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D305">
+      <value>1N4148W</value>
+      <footprint>Diode_SMD:D_SOD-123</footprint>
+      <datasheet>https://www.lcsc.com/datasheet/C81598.pdf</datasheet>
+      <description>75V 0.15A Fast Switching Diode, SOD-123</description>
+      <fields>
+        <field name="Artikelnummer">1N4148W</field>
+        <field name="Hersteller">ST(Semtech)</field>
+        <field name="Footprint">Diode_SMD:D_SOD-123</field>
+        <field name="Datasheet">https://www.lcsc.com/datasheet/C81598.pdf</field>
+        <field name="Description">75V 0.15A Fast Switching Diode, SOD-123</field>
+      </fields>
+      <libsource lib="Diode" part="1N4148W" description="75V 0.15A Fast Switching Diode, SOD-123"/>
+      <property name="Artikelnummer" value="1N4148W"/>
+      <property name="Hersteller" value="ST(Semtech)"/>
+      <property name="Sheetname" value="Relais"/>
+      <property name="Sheetfile" value="relais.kicad_sch"/>
+      <property name="ki_keywords" value="diode"/>
+      <property name="ki_fp_filters" value="D*SOD?123*"/>
+      <sheetpath names="/Relais/" tstamps="/392ba35d-7346-4dae-848d-9d265173d5bb/"/>
+      <tstamps>143c6d3a-988b-469d-ab29-4af8e7691f96</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D306">
+      <value>1N4148W</value>
+      <footprint>Diode_SMD:D_SOD-123</footprint>
+      <datasheet>https://www.lcsc.com/datasheet/C81598.pdf</datasheet>
+      <description>75V 0.15A Fast Switching Diode, SOD-123</description>
+      <fields>
+        <field name="Artikelnummer">1N4148W</field>
+        <field name="Hersteller">ST(Semtech)</field>
+        <field name="Footprint">Diode_SMD:D_SOD-123</field>
+        <field name="Datasheet">https://www.lcsc.com/datasheet/C81598.pdf</field>
+        <field name="Description">75V 0.15A Fast Switching Diode, SOD-123</field>
+      </fields>
+      <libsource lib="Diode" part="1N4148W" description="75V 0.15A Fast Switching Diode, SOD-123"/>
+      <property name="Artikelnummer" value="1N4148W"/>
+      <property name="Hersteller" value="ST(Semtech)"/>
+      <property name="Sheetname" value="Relais"/>
+      <property name="Sheetfile" value="relais.kicad_sch"/>
+      <property name="ki_keywords" value="diode"/>
+      <property name="ki_fp_filters" value="D*SOD?123*"/>
+      <sheetpath names="/Relais/" tstamps="/392ba35d-7346-4dae-848d-9d265173d5bb/"/>
+      <tstamps>daea1a55-ca25-4b52-b7d5-ebb51ed79727</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D307">
+      <value>Green LED</value>
+      <footprint>LED_THT:LED_D3.0mm</footprint>
+      <description>Light emitting diode</description>
+      <fields>
+        <field name="Footprint">LED_THT:LED_D3.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Light emitting diode</field>
+      </fields>
+      <libsource lib="Device" part="LED" description="Light emitting diode"/>
+      <property name="Sheetname" value="Relais"/>
+      <property name="Sheetfile" value="relais.kicad_sch"/>
+      <property name="ki_keywords" value="LED diode"/>
+      <property name="ki_fp_filters" value="LED* LED_SMD:* LED_THT:*"/>
+      <sheetpath names="/Relais/" tstamps="/392ba35d-7346-4dae-848d-9d265173d5bb/"/>
+      <tstamps>081caafa-ec3f-478a-8103-3f76b084c814</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D308">
+      <value>Green LED</value>
+      <footprint>LED_THT:LED_D3.0mm</footprint>
+      <description>Light emitting diode</description>
+      <fields>
+        <field name="Footprint">LED_THT:LED_D3.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Light emitting diode</field>
+      </fields>
+      <libsource lib="Device" part="LED" description="Light emitting diode"/>
+      <property name="Sheetname" value="Relais"/>
+      <property name="Sheetfile" value="relais.kicad_sch"/>
+      <property name="ki_keywords" value="LED diode"/>
+      <property name="ki_fp_filters" value="LED* LED_SMD:* LED_THT:*"/>
+      <sheetpath names="/Relais/" tstamps="/392ba35d-7346-4dae-848d-9d265173d5bb/"/>
+      <tstamps>54ee157a-3b5c-42c6-9c05-e2cf48737a41</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J301">
+      <value>Sirene</value>
+      <footprint>Connector_Phoenix_MSTB:PhoenixContact_MSTBA_2,5_2-G-5,08_1x02_P5.08mm_Horizontal</footprint>
+      <datasheet>https://cdn-reichelt.de/documents/datenblatt/C100/MSTBA_2-G_5-08_DB-DE.pdf</datasheet>
+      <description>Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <fields>
+        <field name="Artikelnummer">1757242</field>
+        <field name="Hersteller">Phoenix Contact</field>
+        <field name="Footprint">Connector_Phoenix_MSTB:PhoenixContact_MSTBA_2,5_2-G-5,08_1x02_P5.08mm_Horizontal</field>
+        <field name="Datasheet">https://cdn-reichelt.de/documents/datenblatt/C100/MSTBA_2-G_5-08_DB-DE.pdf</field>
+        <field name="Description">Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <libsource lib="Connector_Generic" part="Conn_01x02" description="Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="Artikelnummer" value="1757242"/>
+      <property name="Hersteller" value="Phoenix Contact"/>
+      <property name="Sheetname" value="Relais"/>
+      <property name="Sheetfile" value="relais.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/Relais/" tstamps="/392ba35d-7346-4dae-848d-9d265173d5bb/"/>
+      <tstamps>33a3c54d-4396-4dd9-8fcd-33328505b7ff</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J302">
+      <value>Consumer 1</value>
+      <footprint>Connector_Phoenix_MSTB:PhoenixContact_MSTBA_2,5_3-G-5,08_1x03_P5.08mm_Horizontal</footprint>
+      <datasheet>https://www.mouser.de/datasheet/3/507/9/phoenix_contact_1757255_en.pdf</datasheet>
+      <description>Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <fields>
+        <field name="Artikelnummer">1757255</field>
+        <field name="Hersteller">Phoenix Contact</field>
+        <field name="Footprint">Connector_Phoenix_MSTB:PhoenixContact_MSTBA_2,5_3-G-5,08_1x03_P5.08mm_Horizontal</field>
+        <field name="Datasheet">https://www.mouser.de/datasheet/3/507/9/phoenix_contact_1757255_en.pdf</field>
+        <field name="Description">Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <libsource lib="Connector_Generic" part="Conn_01x03" description="Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="Artikelnummer" value="1757255"/>
+      <property name="Hersteller" value="Phoenix Contact"/>
+      <property name="Sheetname" value="Relais"/>
+      <property name="Sheetfile" value="relais.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/Relais/" tstamps="/392ba35d-7346-4dae-848d-9d265173d5bb/"/>
+      <tstamps>54f7fdda-6e2f-40d1-8760-fea6958771f6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J303">
+      <value>Consumer 2</value>
+      <footprint>Connector_Phoenix_MSTB:PhoenixContact_MSTBA_2,5_3-G-5,08_1x03_P5.08mm_Horizontal</footprint>
+      <datasheet>https://www.mouser.de/datasheet/3/507/9/phoenix_contact_1757255_en.pdf</datasheet>
+      <description>Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <fields>
+        <field name="Artikelnummer">1757255</field>
+        <field name="Hersteller">Phoenix Contact</field>
+        <field name="Footprint">Connector_Phoenix_MSTB:PhoenixContact_MSTBA_2,5_3-G-5,08_1x03_P5.08mm_Horizontal</field>
+        <field name="Datasheet">https://www.mouser.de/datasheet/3/507/9/phoenix_contact_1757255_en.pdf</field>
+        <field name="Description">Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <libsource lib="Connector_Generic" part="Conn_01x03" description="Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="Artikelnummer" value="1757255"/>
+      <property name="Hersteller" value="Phoenix Contact"/>
+      <property name="Sheetname" value="Relais"/>
+      <property name="Sheetfile" value="relais.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/Relais/" tstamps="/392ba35d-7346-4dae-848d-9d265173d5bb/"/>
+      <tstamps>0e16f4c1-8cee-4d9b-9759-b06bdf982896</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J304">
+      <value>Consumer 3</value>
+      <footprint>Connector_Phoenix_MSTB:PhoenixContact_MSTBA_2,5_3-G-5,08_1x03_P5.08mm_Horizontal</footprint>
+      <datasheet>https://www.mouser.de/datasheet/3/507/9/phoenix_contact_1757255_en.pdf</datasheet>
+      <description>Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <fields>
+        <field name="Artikelnummer">1757255</field>
+        <field name="Hersteller">Phoenix Contact</field>
+        <field name="Footprint">Connector_Phoenix_MSTB:PhoenixContact_MSTBA_2,5_3-G-5,08_1x03_P5.08mm_Horizontal</field>
+        <field name="Datasheet">https://www.mouser.de/datasheet/3/507/9/phoenix_contact_1757255_en.pdf</field>
+        <field name="Description">Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <libsource lib="Connector_Generic" part="Conn_01x03" description="Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="Artikelnummer" value="1757255"/>
+      <property name="Hersteller" value="Phoenix Contact"/>
+      <property name="Sheetname" value="Relais"/>
+      <property name="Sheetfile" value="relais.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/Relais/" tstamps="/392ba35d-7346-4dae-848d-9d265173d5bb/"/>
+      <tstamps>d1ece1c6-548a-49ac-a1c6-016c2ace957f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="K301">
+      <value>G5LE-14-DC5</value>
+      <footprint>Relay_THT:Relay_SPDT_Omron-G5LE-1</footprint>
+      <datasheet>http://www.omron.com/ecb/products/pdf/en-g5le.pdf</datasheet>
+      <description>Omron G5LE relay, Miniature Single Pole, SPDT, 10A</description>
+      <fields>
+        <field name="Artikelnummer">G5LE-14-DC5</field>
+        <field name="Hersteller">Aratas</field>
+        <field name="Footprint">Relay_THT:Relay_SPDT_Omron-G5LE-1</field>
+        <field name="Datasheet">http://www.omron.com/ecb/products/pdf/en-g5le.pdf</field>
+        <field name="Description">Omron G5LE relay, Miniature Single Pole, SPDT, 10A</field>
+      </fields>
+      <libsource lib="Relay" part="G5LE-1" description="Omron G5LE relay, Miniature Single Pole, SPDT, 10A"/>
+      <property name="Artikelnummer" value="G5LE-14-DC5"/>
+      <property name="Hersteller" value="Aratas"/>
+      <property name="Sheetname" value="Relais"/>
+      <property name="Sheetfile" value="relais.kicad_sch"/>
+      <property name="ki_keywords" value="Miniature Single Pole Relay"/>
+      <property name="ki_fp_filters" value="Relay*SPDT*Omron*G5LE?1*"/>
+      <sheetpath names="/Relais/" tstamps="/392ba35d-7346-4dae-848d-9d265173d5bb/"/>
+      <tstamps>631cdc7b-ff28-4046-9046-9b14785626a7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="5"/>
+            <pin num="2"/>
+            <pin num="4"/>
+            <pin num="1"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="K302">
+      <value>G5LE-14-DC5</value>
+      <footprint>Relay_THT:Relay_SPDT_Omron-G5LE-1</footprint>
+      <datasheet>http://www.omron.com/ecb/products/pdf/en-g5le.pdf</datasheet>
+      <description>Omron G5LE relay, Miniature Single Pole, SPDT, 10A</description>
+      <fields>
+        <field name="Artikelnummer">G5LE-14-DC5</field>
+        <field name="Hersteller">Aratas</field>
+        <field name="Footprint">Relay_THT:Relay_SPDT_Omron-G5LE-1</field>
+        <field name="Datasheet">http://www.omron.com/ecb/products/pdf/en-g5le.pdf</field>
+        <field name="Description">Omron G5LE relay, Miniature Single Pole, SPDT, 10A</field>
+      </fields>
+      <libsource lib="Relay" part="G5LE-1" description="Omron G5LE relay, Miniature Single Pole, SPDT, 10A"/>
+      <property name="Artikelnummer" value="G5LE-14-DC5"/>
+      <property name="Hersteller" value="Aratas"/>
+      <property name="Sheetname" value="Relais"/>
+      <property name="Sheetfile" value="relais.kicad_sch"/>
+      <property name="ki_keywords" value="Miniature Single Pole Relay"/>
+      <property name="ki_fp_filters" value="Relay*SPDT*Omron*G5LE?1*"/>
+      <sheetpath names="/Relais/" tstamps="/392ba35d-7346-4dae-848d-9d265173d5bb/"/>
+      <tstamps>0d960571-028e-4a8d-9266-389c7247c5d2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="5"/>
+            <pin num="2"/>
+            <pin num="4"/>
+            <pin num="1"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="K303">
+      <value>G5LE-14-DC5</value>
+      <footprint>Relay_THT:Relay_SPDT_Omron-G5LE-1</footprint>
+      <datasheet>http://www.omron.com/ecb/products/pdf/en-g5le.pdf</datasheet>
+      <description>Omron G5LE relay, Miniature Single Pole, SPDT, 10A</description>
+      <fields>
+        <field name="Artikelnummer">G5LE-14-DC5</field>
+        <field name="Hersteller">Aratas</field>
+        <field name="Footprint">Relay_THT:Relay_SPDT_Omron-G5LE-1</field>
+        <field name="Datasheet">http://www.omron.com/ecb/products/pdf/en-g5le.pdf</field>
+        <field name="Description">Omron G5LE relay, Miniature Single Pole, SPDT, 10A</field>
+      </fields>
+      <libsource lib="Relay" part="G5LE-1" description="Omron G5LE relay, Miniature Single Pole, SPDT, 10A"/>
+      <property name="Artikelnummer" value="G5LE-14-DC5"/>
+      <property name="Hersteller" value="Aratas"/>
+      <property name="Sheetname" value="Relais"/>
+      <property name="Sheetfile" value="relais.kicad_sch"/>
+      <property name="ki_keywords" value="Miniature Single Pole Relay"/>
+      <property name="ki_fp_filters" value="Relay*SPDT*Omron*G5LE?1*"/>
+      <sheetpath names="/Relais/" tstamps="/392ba35d-7346-4dae-848d-9d265173d5bb/"/>
+      <tstamps>1dd64276-d0df-47bf-be6a-c40e143f3876</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="5"/>
+            <pin num="2"/>
+            <pin num="4"/>
+            <pin num="1"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="K304">
+      <value>G5LE-14-DC5</value>
+      <footprint>Relay_THT:Relay_SPDT_Omron-G5LE-1</footprint>
+      <datasheet>http://www.omron.com/ecb/products/pdf/en-g5le.pdf</datasheet>
+      <description>Omron G5LE relay, Miniature Single Pole, SPDT, 10A</description>
+      <fields>
+        <field name="Artikelnummer">G5LE-14-DC5</field>
+        <field name="Hersteller">Aratas</field>
+        <field name="Footprint">Relay_THT:Relay_SPDT_Omron-G5LE-1</field>
+        <field name="Datasheet">http://www.omron.com/ecb/products/pdf/en-g5le.pdf</field>
+        <field name="Description">Omron G5LE relay, Miniature Single Pole, SPDT, 10A</field>
+      </fields>
+      <libsource lib="Relay" part="G5LE-1" description="Omron G5LE relay, Miniature Single Pole, SPDT, 10A"/>
+      <property name="Artikelnummer" value="G5LE-14-DC5"/>
+      <property name="Hersteller" value="Aratas"/>
+      <property name="Sheetname" value="Relais"/>
+      <property name="Sheetfile" value="relais.kicad_sch"/>
+      <property name="ki_keywords" value="Miniature Single Pole Relay"/>
+      <property name="ki_fp_filters" value="Relay*SPDT*Omron*G5LE?1*"/>
+      <sheetpath names="/Relais/" tstamps="/392ba35d-7346-4dae-848d-9d265173d5bb/"/>
+      <tstamps>0ed901e5-44e9-4c53-b879-bcb3f6d672b8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="5"/>
+            <pin num="2"/>
+            <pin num="4"/>
+            <pin num="1"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q301">
+      <value>AO3400A</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <datasheet>https://www.lcsc.com/datasheet/C20917.pdf</datasheet>
+      <description>30V Vds, 5.7A Id, N-Channel MOSFET, SOT-23</description>
+      <fields>
+        <field name="Artikelnummer">AO3400A</field>
+        <field name="Hersteller">AOS</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet">https://www.lcsc.com/datasheet/C20917.pdf</field>
+        <field name="Description">30V Vds, 5.7A Id, N-Channel MOSFET, SOT-23</field>
+      </fields>
+      <libsource lib="Transistor_FET" part="AO3400A" description="30V Vds, 5.7A Id, N-Channel MOSFET, SOT-23"/>
+      <property name="Artikelnummer" value="AO3400A"/>
+      <property name="Hersteller" value="AOS"/>
+      <property name="Sheetname" value="Relais"/>
+      <property name="Sheetfile" value="relais.kicad_sch"/>
+      <property name="ki_keywords" value="N-Channel MOSFET"/>
+      <property name="ki_fp_filters" value="SOT?23*"/>
+      <sheetpath names="/Relais/" tstamps="/392ba35d-7346-4dae-848d-9d265173d5bb/"/>
+      <tstamps>cd23763f-ab63-46e4-a46b-3bad202fa647</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q302">
+      <value>AO3400A</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <datasheet>https://www.lcsc.com/datasheet/C20917.pdf</datasheet>
+      <description>30V Vds, 5.7A Id, N-Channel MOSFET, SOT-23</description>
+      <fields>
+        <field name="Artikelnummer">AO3400A</field>
+        <field name="Hersteller">AOS</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet">https://www.lcsc.com/datasheet/C20917.pdf</field>
+        <field name="Description">30V Vds, 5.7A Id, N-Channel MOSFET, SOT-23</field>
+      </fields>
+      <libsource lib="Transistor_FET" part="AO3400A" description="30V Vds, 5.7A Id, N-Channel MOSFET, SOT-23"/>
+      <property name="Artikelnummer" value="AO3400A"/>
+      <property name="Hersteller" value="AOS"/>
+      <property name="Sheetname" value="Relais"/>
+      <property name="Sheetfile" value="relais.kicad_sch"/>
+      <property name="ki_keywords" value="N-Channel MOSFET"/>
+      <property name="ki_fp_filters" value="SOT?23*"/>
+      <sheetpath names="/Relais/" tstamps="/392ba35d-7346-4dae-848d-9d265173d5bb/"/>
+      <tstamps>b6e8c637-4cd7-40a6-95bf-496011f9ec86</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q303">
+      <value>AO3400A</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <datasheet>https://www.lcsc.com/datasheet/C20917.pdf</datasheet>
+      <description>30V Vds, 5.7A Id, N-Channel MOSFET, SOT-23</description>
+      <fields>
+        <field name="Artikelnummer">AO3400A</field>
+        <field name="Hersteller">AOS</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet">https://www.lcsc.com/datasheet/C20917.pdf</field>
+        <field name="Description">30V Vds, 5.7A Id, N-Channel MOSFET, SOT-23</field>
+      </fields>
+      <libsource lib="Transistor_FET" part="AO3400A" description="30V Vds, 5.7A Id, N-Channel MOSFET, SOT-23"/>
+      <property name="Artikelnummer" value="AO3400A"/>
+      <property name="Hersteller" value="AOS"/>
+      <property name="Sheetname" value="Relais"/>
+      <property name="Sheetfile" value="relais.kicad_sch"/>
+      <property name="ki_keywords" value="N-Channel MOSFET"/>
+      <property name="ki_fp_filters" value="SOT?23*"/>
+      <sheetpath names="/Relais/" tstamps="/392ba35d-7346-4dae-848d-9d265173d5bb/"/>
+      <tstamps>fe44c5fe-45a3-40d2-a3cd-a384f219bd96</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q304">
+      <value>AO3400A</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <datasheet>https://www.lcsc.com/datasheet/C20917.pdf</datasheet>
+      <description>30V Vds, 5.7A Id, N-Channel MOSFET, SOT-23</description>
+      <fields>
+        <field name="Artikelnummer">AO3400A</field>
+        <field name="Hersteller">AOS</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet">https://www.lcsc.com/datasheet/C20917.pdf</field>
+        <field name="Description">30V Vds, 5.7A Id, N-Channel MOSFET, SOT-23</field>
+      </fields>
+      <libsource lib="Transistor_FET" part="AO3400A" description="30V Vds, 5.7A Id, N-Channel MOSFET, SOT-23"/>
+      <property name="Artikelnummer" value="AO3400A"/>
+      <property name="Hersteller" value="AOS"/>
+      <property name="Sheetname" value="Relais"/>
+      <property name="Sheetfile" value="relais.kicad_sch"/>
+      <property name="ki_keywords" value="N-Channel MOSFET"/>
+      <property name="ki_fp_filters" value="SOT?23*"/>
+      <sheetpath names="/Relais/" tstamps="/392ba35d-7346-4dae-848d-9d265173d5bb/"/>
+      <tstamps>873f028e-688f-48ae-acbc-c0c64787886c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R301">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <datasheet>https://www.lcsc.com/datasheet/C17513.pdf</datasheet>
+      <description>Resistor</description>
+      <fields>
+        <field name="Artikelnummer">0805W8F1001T5E</field>
+        <field name="Hersteller">UNI-ROYAL</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet">https://www.lcsc.com/datasheet/C17513.pdf</field>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Artikelnummer" value="0805W8F1001T5E"/>
+      <property name="Hersteller" value="UNI-ROYAL"/>
+      <property name="Sheetname" value="Relais"/>
+      <property name="Sheetfile" value="relais.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Relais/" tstamps="/392ba35d-7346-4dae-848d-9d265173d5bb/"/>
+      <tstamps>c295ea8c-2df5-4d4d-9845-d4689471d817</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R302">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <datasheet>https://www.lcsc.com/datasheet/C17513.pdf</datasheet>
+      <description>Resistor</description>
+      <fields>
+        <field name="Artikelnummer">0805W8F1001T5E</field>
+        <field name="Hersteller">UNI-ROYAL</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet">https://www.lcsc.com/datasheet/C17513.pdf</field>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Artikelnummer" value="0805W8F1001T5E"/>
+      <property name="Hersteller" value="UNI-ROYAL"/>
+      <property name="Sheetname" value="Relais"/>
+      <property name="Sheetfile" value="relais.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Relais/" tstamps="/392ba35d-7346-4dae-848d-9d265173d5bb/"/>
+      <tstamps>6e490ce5-f563-4dc3-bb9f-8eec85f39db6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R303">
+      <value>470</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <datasheet>https://www.lcsc.com/datasheet/C17710.pdf</datasheet>
+      <description>Resistor</description>
+      <fields>
+        <field name="Hersteller">UNI-ROYAL</field>
+        <field name="Artikelnummer">0805W8F4700T5E</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet">https://www.lcsc.com/datasheet/C17710.pdf</field>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Hersteller" value="UNI-ROYAL"/>
+      <property name="Artikelnummer" value="0805W8F4700T5E"/>
+      <property name="Sheetname" value="Relais"/>
+      <property name="Sheetfile" value="relais.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Relais/" tstamps="/392ba35d-7346-4dae-848d-9d265173d5bb/"/>
+      <tstamps>98cd63e3-28e4-4f8b-a21f-28f9c8e92179</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R304">
+      <value>470</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <datasheet>https://www.lcsc.com/datasheet/C17710.pdf</datasheet>
+      <description>Resistor</description>
+      <fields>
+        <field name="Hersteller">UNI-ROYAL</field>
+        <field name="Artikelnummer">0805W8F4700T5E</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet">https://www.lcsc.com/datasheet/C17710.pdf</field>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Hersteller" value="UNI-ROYAL"/>
+      <property name="Artikelnummer" value="0805W8F4700T5E"/>
+      <property name="Sheetname" value="Relais"/>
+      <property name="Sheetfile" value="relais.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Relais/" tstamps="/392ba35d-7346-4dae-848d-9d265173d5bb/"/>
+      <tstamps>c185051c-26d4-40a4-adc6-0052f08d4a23</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R305">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <datasheet>https://www.lcsc.com/datasheet/C17414.pdf</datasheet>
+      <description>Resistor</description>
+      <fields>
+        <field name="Hersteller">UNI-ROYAL</field>
+        <field name="Artikelnummer">0805W8F1002T5E</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet">https://www.lcsc.com/datasheet/C17414.pdf</field>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Hersteller" value="UNI-ROYAL"/>
+      <property name="Artikelnummer" value="0805W8F1002T5E"/>
+      <property name="Sheetname" value="Relais"/>
+      <property name="Sheetfile" value="relais.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Relais/" tstamps="/392ba35d-7346-4dae-848d-9d265173d5bb/"/>
+      <tstamps>0bf2e5f7-92cf-4f10-a294-f6eec3286f3e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R306">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <datasheet>https://www.lcsc.com/datasheet/C17414.pdf</datasheet>
+      <description>Resistor</description>
+      <fields>
+        <field name="Hersteller">UNI-ROYAL</field>
+        <field name="Artikelnummer">0805W8F1002T5E</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet">https://www.lcsc.com/datasheet/C17414.pdf</field>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Hersteller" value="UNI-ROYAL"/>
+      <property name="Artikelnummer" value="0805W8F1002T5E"/>
+      <property name="Sheetname" value="Relais"/>
+      <property name="Sheetfile" value="relais.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Relais/" tstamps="/392ba35d-7346-4dae-848d-9d265173d5bb/"/>
+      <tstamps>9abe6e67-6461-4fcf-9083-e12890c29d6c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R307">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <datasheet>https://www.lcsc.com/datasheet/C17513.pdf</datasheet>
+      <description>Resistor</description>
+      <fields>
+        <field name="Artikelnummer">0805W8F1001T5E</field>
+        <field name="Hersteller">UNI-ROYAL</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet">https://www.lcsc.com/datasheet/C17513.pdf</field>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Artikelnummer" value="0805W8F1001T5E"/>
+      <property name="Hersteller" value="UNI-ROYAL"/>
+      <property name="Sheetname" value="Relais"/>
+      <property name="Sheetfile" value="relais.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Relais/" tstamps="/392ba35d-7346-4dae-848d-9d265173d5bb/"/>
+      <tstamps>171b46a5-e8e5-4d5d-8333-7fbb3695badd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R308">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <datasheet>https://www.lcsc.com/datasheet/C17513.pdf</datasheet>
+      <description>Resistor</description>
+      <fields>
+        <field name="Artikelnummer">0805W8F1001T5E</field>
+        <field name="Hersteller">UNI-ROYAL</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet">https://www.lcsc.com/datasheet/C17513.pdf</field>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Artikelnummer" value="0805W8F1001T5E"/>
+      <property name="Hersteller" value="UNI-ROYAL"/>
+      <property name="Sheetname" value="Relais"/>
+      <property name="Sheetfile" value="relais.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Relais/" tstamps="/392ba35d-7346-4dae-848d-9d265173d5bb/"/>
+      <tstamps>feade73d-a45b-439d-92fa-686c8b646ba4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R309">
+      <value>470</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <datasheet>https://www.lcsc.com/datasheet/C17710.pdf</datasheet>
+      <description>Resistor</description>
+      <fields>
+        <field name="Hersteller">UNI-ROYAL</field>
+        <field name="Artikelnummer">0805W8F4700T5E</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet">https://www.lcsc.com/datasheet/C17710.pdf</field>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Hersteller" value="UNI-ROYAL"/>
+      <property name="Artikelnummer" value="0805W8F4700T5E"/>
+      <property name="Sheetname" value="Relais"/>
+      <property name="Sheetfile" value="relais.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Relais/" tstamps="/392ba35d-7346-4dae-848d-9d265173d5bb/"/>
+      <tstamps>a5ae3f8b-9fbe-4f45-bb9b-204b8ad214fc</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R310">
+      <value>470</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <datasheet>https://www.lcsc.com/datasheet/C17710.pdf</datasheet>
+      <description>Resistor</description>
+      <fields>
+        <field name="Hersteller">UNI-ROYAL</field>
+        <field name="Artikelnummer">0805W8F4700T5E</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet">https://www.lcsc.com/datasheet/C17710.pdf</field>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Hersteller" value="UNI-ROYAL"/>
+      <property name="Artikelnummer" value="0805W8F4700T5E"/>
+      <property name="Sheetname" value="Relais"/>
+      <property name="Sheetfile" value="relais.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Relais/" tstamps="/392ba35d-7346-4dae-848d-9d265173d5bb/"/>
+      <tstamps>f70a5b90-6880-4bfb-9f32-44c95b966971</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R311">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <datasheet>https://www.lcsc.com/datasheet/C17414.pdf</datasheet>
+      <description>Resistor</description>
+      <fields>
+        <field name="Hersteller">UNI-ROYAL</field>
+        <field name="Artikelnummer">0805W8F1002T5E</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet">https://www.lcsc.com/datasheet/C17414.pdf</field>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Hersteller" value="UNI-ROYAL"/>
+      <property name="Artikelnummer" value="0805W8F1002T5E"/>
+      <property name="Sheetname" value="Relais"/>
+      <property name="Sheetfile" value="relais.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Relais/" tstamps="/392ba35d-7346-4dae-848d-9d265173d5bb/"/>
+      <tstamps>6f987a36-2210-4734-b816-401dee062020</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R312">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <datasheet>https://www.lcsc.com/datasheet/C17414.pdf</datasheet>
+      <description>Resistor</description>
+      <fields>
+        <field name="Hersteller">UNI-ROYAL</field>
+        <field name="Artikelnummer">0805W8F1002T5E</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet">https://www.lcsc.com/datasheet/C17414.pdf</field>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Hersteller" value="UNI-ROYAL"/>
+      <property name="Artikelnummer" value="0805W8F1002T5E"/>
+      <property name="Sheetname" value="Relais"/>
+      <property name="Sheetfile" value="relais.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Relais/" tstamps="/392ba35d-7346-4dae-848d-9d265173d5bb/"/>
+      <tstamps>d0bf399d-9ea9-4d48-8654-33721b2889a3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="CamperPilot" part="AP64501QSP-13">
+      <description>Diodes Incorporated automotive 3.8-40V, 5A synchronous buck regulator, 570kHz, programmable soft-start, SO-8EP. Exposed pad 9 must connect to GND.</description>
+      <docs>https://www.diodes.com/datasheet/download/AP64501Q.pdf</docs>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">AP64501QSP-13</field>
+        <field name="Footprint">CamperPilot:AP64501QSP-13</field>
+        <field name="Datasheet">https://www.diodes.com/datasheet/download/AP64501Q.pdf</field>
+        <field name="Description">Diodes Incorporated automotive 3.8-40V, 5A synchronous buck regulator, 570kHz, programmable soft-start, SO-8EP. Exposed pad 9 must connect to GND.</field>
+      </fields>
+      <pins>
+        <pin num="1" name="BST" type="passive"/>
+        <pin num="2" name="VIN" type="power_in"/>
+        <pin num="3" name="EN" type="input"/>
+        <pin num="4" name="SS" type="passive"/>
+        <pin num="5" name="FB" type="input"/>
+        <pin num="6" name="COMP" type="passive"/>
+        <pin num="7" name="GND" type="power_in"/>
+        <pin num="8" name="SW" type="power_out"/>
+        <pin num="9" name="EP" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="CamperPilot" part="CDSOT23-SM712">
+      <description>TVS Diode Dual Bi-Dir 7/12V 30KV SOT23 Bourns CDSOT23-SM712 Dual Bi-Directional TVS Diode, 400W peak, 3-Pin SOT-23</description>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">CDSOT23-SM712</field>
+        <field name="Footprint">CamperPilot:SOT95P230X117-3N</field>
+        <field name="Datasheet"/>
+        <field name="Description">TVS Diode Dual Bi-Dir 7/12V 30KV SOT23 Bourns CDSOT23-SM712 Dual Bi-Directional TVS Diode, 400W peak, 3-Pin SOT-23</field>
+        <field name="Height">1.17</field>
+        <field name="Mouser Part Number">652-CDSOT23-SM712</field>
+        <field name="Mouser Price/Stock">https://www.mouser.co.uk/ProductDetail/Bourns/CDSOT23-SM712?qs=FuI%252BOVLl4%2FLTY%2FGQ265RLA%3D%3D</field>
+        <field name="Manufacturer_Name">Bourns</field>
+        <field name="Manufacturer_Part_Number">CDSOT23-SM712</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+        <pin num="3" name="3" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="CamperPilot" part="ICM-42670-P">
+      <description>IMUs - Inertial Measurement Units Low-Power, Premium Performance 6-Axis MotionTrackingTM IMU with I3C, I2C and SPI interface in 2.5mm x 3mm Package</description>
+      <docs>https://3cfeqx1hf82y3xcoull08ihx-wpengine.netdna-ssl.com/wp-content/uploads/2021/07/DS-000451-ICM-42670-P-v1.0.pdf</docs>
+      <fields>
+        <field name="Reference">IC</field>
+        <field name="Value">ICM-42670-P</field>
+        <field name="Footprint">ICM42670P</field>
+        <field name="Datasheet">https://3cfeqx1hf82y3xcoull08ihx-wpengine.netdna-ssl.com/wp-content/uploads/2021/07/DS-000451-ICM-42670-P-v1.0.pdf</field>
+        <field name="Description">IMUs - Inertial Measurement Units Low-Power, Premium Performance 6-Axis MotionTrackingTM IMU with I3C, I2C and SPI interface in 2.5mm x 3mm Package</field>
+        <field name="Height"/>
+        <field name="Mouser Part Number">410-ICM-42670-P</field>
+        <field name="Mouser Price/Stock">https://www.mouser.co.uk/ProductDetail/TDK-InvenSense/ICM-42670-P?qs=iLbezkQI%252BsgK8sMF5V7fQQ%3D%3D</field>
+        <field name="Manufacturer_Name">TDK</field>
+        <field name="Manufacturer_Part_Number">ICM-42670-P</field>
+      </fields>
+      <pins>
+        <pin num="1" name="AP_SDO_/_AP_AD0" type="input"/>
+        <pin num="2" name="RESV_1" type="passive"/>
+        <pin num="3" name="RESV_2" type="passive"/>
+        <pin num="4" name="INT1_/_INT" type="output"/>
+        <pin num="5" name="VDDIO" type="power_in"/>
+        <pin num="6" name="GND" type="power_in"/>
+        <pin num="7" name="FSYNC" type="input"/>
+        <pin num="8" name="VDD" type="power_in"/>
+        <pin num="9" name="INT2" type="output"/>
+        <pin num="10" name="RESV_3" type="passive"/>
+        <pin num="11" name="RESV_4" type="passive"/>
+        <pin num="12" name="AP_CS" type="input"/>
+        <pin num="13" name="AP_SCL_/_AP_SCLK" type="input"/>
+        <pin num="14" name="AP_SDA_/_AP_SDIO_/_AP_SDI" type="bidirectional"/>
+      </pins>
+    </libpart>
+    <libpart lib="CamperPilot" part="THVD1410DR">
+      <description>3.3-V to 5-V RS-485 transceiver with +/-18-kV IEC ESD protection</description>
+      <docs>http://www.ti.com/lit/gpn/THVD1410</docs>
+      <fields>
+        <field name="Reference">IC</field>
+        <field name="Value">THVD1410DR</field>
+        <field name="Footprint">CamperPilot:SOIC127P600X175-8N</field>
+        <field name="Datasheet">http://www.ti.com/lit/gpn/THVD1410</field>
+        <field name="Description">3.3-V to 5-V RS-485 transceiver with +/-18-kV IEC ESD protection</field>
+        <field name="Height">1.75</field>
+        <field name="Mouser Part Number">595-THVD1410DR</field>
+        <field name="Mouser Price/Stock">https://www.mouser.co.uk/ProductDetail/Texas-Instruments/THVD1410DR?qs=chTDxNqvsylen%252BY7bN3dRQ%3D%3D</field>
+        <field name="Manufacturer_Name">Texas Instruments</field>
+        <field name="Manufacturer_Part_Number">THVD1410DR</field>
+      </fields>
+      <pins>
+        <pin num="1" name="R" type="passive"/>
+        <pin num="2" name="~{RE}" type="passive"/>
+        <pin num="3" name="DE" type="passive"/>
+        <pin num="4" name="D" type="passive"/>
+        <pin num="5" name="GND" type="passive"/>
+        <pin num="6" name="A" type="passive"/>
+        <pin num="7" name="B" type="passive"/>
+        <pin num="8" name="VCC" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector" part="Conn_01x02_Pin">
+      <description>Generic connector, single row, 01x02, script generated</description>
+      <footprints>
+        <fp>Connector*:*_1x??_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_01x02_Pin</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x02, script generated</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector" part="Conn_01x04_Pin">
+      <description>Generic connector, single row, 01x04, script generated</description>
+      <footprints>
+        <fp>Connector*:*_1x??_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_01x04_Pin</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x04, script generated</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+        <pin num="3" name="Pin_3" type="passive"/>
+        <pin num="4" name="Pin_4" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector" part="Raspberry_Pi_4">
+      <description>Raspberry Pi 4 Model B</description>
+      <docs>https://datasheets.raspberrypi.com/rpi4/raspberry-pi-4-datasheet.pdf</docs>
+      <footprints>
+        <fp>PinHeader*2x20*P2.54mm*Vertical*</fp>
+        <fp>PinSocket*2x20*P2.54mm*Vertical*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Raspberry_Pi_4</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">https://datasheets.raspberrypi.com/rpi4/raspberry-pi-4-datasheet.pdf</field>
+        <field name="Description">Raspberry Pi 4 Model B</field>
+      </fields>
+      <pins>
+        <pin num="1" name="3V3" type="power_out"/>
+        <pin num="2" name="5V" type="power_out"/>
+        <pin num="3" name="SDA_I2C1/GPIO02" type="bidirectional"/>
+        <pin num="4" name="5V" type="passive"/>
+        <pin num="5" name="SCL_I2C1/GPIO03" type="bidirectional"/>
+        <pin num="6" name="GND" type="power_out"/>
+        <pin num="7" name="GPCLK0/GPIO04" type="bidirectional"/>
+        <pin num="8" name="GPIO14/UART_TXD" type="bidirectional"/>
+        <pin num="9" name="GND" type="passive"/>
+        <pin num="10" name="GPIO15/UART_RXD" type="bidirectional"/>
+        <pin num="11" name="GPIO17/SPI1_~{CE1}" type="bidirectional"/>
+        <pin num="12" name="GPIO18/SPI1_~{CE0}/PCM_CLK/PWM0" type="bidirectional"/>
+        <pin num="13" name="GPIO27/SDIO_DAT3" type="bidirectional"/>
+        <pin num="14" name="GND" type="passive"/>
+        <pin num="15" name="GPIO22/SDIO_CLK" type="bidirectional"/>
+        <pin num="16" name="GPIO23/SDIO_CMD" type="bidirectional"/>
+        <pin num="17" name="3V3" type="passive"/>
+        <pin num="18" name="GPIO24/SDIO_DAT0" type="bidirectional"/>
+        <pin num="19" name="MOSI_SPI0/GPIO10" type="bidirectional"/>
+        <pin num="20" name="GND" type="passive"/>
+        <pin num="21" name="MISO_SPI0/GPIO09" type="bidirectional"/>
+        <pin num="22" name="GPIO25/SDIO_DAT1" type="bidirectional"/>
+        <pin num="23" name="SCLK_SPI0/GPIO11" type="bidirectional"/>
+        <pin num="24" name="~{CE0}_SPI0/GPIO08" type="bidirectional"/>
+        <pin num="25" name="GND" type="passive"/>
+        <pin num="26" name="~{CE1}_SPI0/GPIO07" type="bidirectional"/>
+        <pin num="27" name="ID_SD_I2C0/GPIO00" type="bidirectional"/>
+        <pin num="28" name="ID_SC_I2C0/GPIO01" type="bidirectional"/>
+        <pin num="29" name="GPCLK1/GPIO05" type="bidirectional"/>
+        <pin num="30" name="GND" type="passive"/>
+        <pin num="31" name="GPCLK2/GPIO06" type="bidirectional"/>
+        <pin num="32" name="GPIO12/PWM0" type="bidirectional"/>
+        <pin num="33" name="GPIO13/PWM1" type="bidirectional"/>
+        <pin num="34" name="GND" type="passive"/>
+        <pin num="35" name="GPIO19/SPI1_MISO/PCM_FS" type="bidirectional"/>
+        <pin num="36" name="GPIO16/SPI1_~{CE2}" type="bidirectional"/>
+        <pin num="37" name="GPIO26/SDIO_DAT2" type="bidirectional"/>
+        <pin num="38" name="GPIO20/SPI1_MOSI/PCM_DIN/PWM1" type="bidirectional"/>
+        <pin num="39" name="GND" type="passive"/>
+        <pin num="40" name="GPIO21/SPI1_SCLK/PCM_DOUT" type="bidirectional"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector" part="TestPoint">
+      <description>test point</description>
+      <footprints>
+        <fp>Pin*</fp>
+        <fp>Test*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">TP</field>
+        <field name="Value">TestPoint</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">test point</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector_Generic" part="Conn_01x02">
+      <description>Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <docs>https://cdn-reichelt.de/documents/datenblatt/C100/MSTBA_2-G_5-08_DB-DE.pdf</docs>
+      <footprints>
+        <fp>Connector*:*_1x??_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J101</field>
+        <field name="Value">Battery</field>
+        <field name="Footprint">Connector_Phoenix_MSTB:PhoenixContact_MSTBA_2,5_2-G-5,08_1x02_P5.08mm_Horizontal</field>
+        <field name="Datasheet">https://cdn-reichelt.de/documents/datenblatt/C100/MSTBA_2-G_5-08_DB-DE.pdf</field>
+        <field name="Description">Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+        <field name="Artikelnummer">1757242</field>
+        <field name="Hersteller">Phoenix Contact</field>
+        <field name="Sim.Device"/>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="power_out"/>
+        <pin num="2" name="Pin_2" type="power_out"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector_Generic" part="Conn_01x03">
+      <description>Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <footprints>
+        <fp>Connector*:*_1x??_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_01x03</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+        <pin num="3" name="Pin_3" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector_Generic" part="Conn_01x04">
+      <description>Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <footprints>
+        <fp>Connector*:*_1x??_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_01x04</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+        <pin num="3" name="Pin_3" type="passive"/>
+        <pin num="4" name="Pin_4" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector_Generic" part="Conn_02x05_Top_Bottom">
+      <description>Generic connector, double row, 02x05, top/bottom pin numbering scheme (row 1: 1...pins_per_row, row2: pins_per_row+1 ... num_pins), script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <footprints>
+        <fp>Connector*:*_2x??_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J203</field>
+        <field name="Value">Internal Connector</field>
+        <field name="Footprint">Connector_PinSocket_2.54mm:PinSocket_2x05_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, double row, 02x05, top/bottom pin numbering scheme (row 1: 1...pins_per_row, row2: pins_per_row+1 ... num_pins), script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+        <field name="Sim.Device"/>
+        <field name="Manufacturer_Name"/>
+        <field name="Manufacturer_Part_Number"/>
+        <field name="Mouser Part Number"/>
+        <field name="Mouser Price/Stock"/>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+        <pin num="3" name="Pin_3" type="passive"/>
+        <pin num="4" name="Pin_4" type="passive"/>
+        <pin num="5" name="Pin_5" type="passive"/>
+        <pin num="6" name="Pin_6" type="passive"/>
+        <pin num="7" name="Pin_7" type="passive"/>
+        <pin num="8" name="Pin_8" type="passive"/>
+        <pin num="9" name="Pin_9" type="passive"/>
+        <pin num="10" name="Pin_10" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="C">
+      <description>Unpolarized capacitor</description>
+      <footprints>
+        <fp>C_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="C_Polarized">
+      <description>Polarized capacitor</description>
+      <footprints>
+        <fp>CP_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C_Polarized</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Polarized capacitor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="D_TVS">
+      <description>Bidirectional transient-voltage-suppression diode</description>
+      <footprints>
+        <fp>TO-???*</fp>
+        <fp>*_Diode_*</fp>
+        <fp>*SingleDiode*</fp>
+        <fp>D_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">D_TVS</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Bidirectional transient-voltage-suppression diode</field>
+      </fields>
+      <pins>
+        <pin num="1" name="A1" type="passive"/>
+        <pin num="2" name="A2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="D_Zener">
+      <description>Zener diode</description>
+      <footprints>
+        <fp>TO-???*</fp>
+        <fp>*_Diode_*</fp>
+        <fp>*SingleDiode*</fp>
+        <fp>D_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">D_Zener</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Zener diode</field>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="FerriteBead">
+      <description>Ferrite bead</description>
+      <footprints>
+        <fp>Inductor_*</fp>
+        <fp>L_*</fp>
+        <fp>*Ferrite*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">FB</field>
+        <field name="Value">FerriteBead</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Ferrite bead</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="Filter_EMI_CommonMode">
+      <description>EMI 2-inductor common mode filter</description>
+      <footprints>
+        <fp>L_*</fp>
+        <fp>L_CommonMode*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">FL1</field>
+        <field name="Value">DLW5BTM501SQ2L</field>
+        <field name="Footprint">Inductor_SMD:L_CommonModeChoke_Murata_DLW5BTMxxxSQ2x_5x5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">EMI 2-inductor common mode filter</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+        <pin num="3" name="3" type="passive"/>
+        <pin num="4" name="4" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="Fuse">
+      <description>Fuse</description>
+      <footprints>
+        <fp>*Fuse*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">F</field>
+        <field name="Value">Fuse</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Fuse</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="L">
+      <description>Inductor</description>
+      <footprints>
+        <fp>Choke_*</fp>
+        <fp>*Coil*</fp>
+        <fp>Inductor_*</fp>
+        <fp>L_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">L</field>
+        <field name="Value">L</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Inductor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="LED">
+      <description>Light emitting diode</description>
+      <footprints>
+        <fp>LED*</fp>
+        <fp>LED_SMD:*</fp>
+        <fp>LED_THT:*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">LED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Light emitting diode</field>
+        <field name="Sim.Pins">1=K 2=A</field>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="R">
+      <description>Resistor</description>
+      <footprints>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Diode" part="1N4148W">
+      <description>75V 0.15A Fast Switching Diode, SOD-123</description>
+      <docs>https://www.vishay.com/docs/85748/1n4148w.pdf</docs>
+      <footprints>
+        <fp>D*SOD?123*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">1N4148W</field>
+        <field name="Footprint">Diode_SMD:D_SOD-123</field>
+        <field name="Datasheet">https://www.vishay.com/docs/85748/1n4148w.pdf</field>
+        <field name="Description">75V 0.15A Fast Switching Diode, SOD-123</field>
+        <field name="Sim.Device">D</field>
+        <field name="Sim.Pins">1=K 2=A</field>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mechanical" part="MountingHole">
+      <description>Mounting Hole without connection</description>
+      <footprints>
+        <fp>MountingHole*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">H</field>
+        <field name="Value">MountingHole</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Mounting Hole without connection</field>
+      </fields>
+    </libpart>
+    <libpart lib="Relay" part="G5LE-1">
+      <description>Omron G5LE relay, Miniature Single Pole, SPDT, 10A</description>
+      <docs>http://www.omron.com/ecb/products/pdf/en-g5le.pdf</docs>
+      <footprints>
+        <fp>Relay*SPDT*Omron*G5LE?1*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">K</field>
+        <field name="Value">G5LE-1</field>
+        <field name="Footprint">Relay_THT:Relay_SPDT_Omron-G5LE-1</field>
+        <field name="Datasheet">http://www.omron.com/ecb/products/pdf/en-g5le.pdf</field>
+        <field name="Description">Omron G5LE relay, Miniature Single Pole, SPDT, 10A</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+        <pin num="3" name="" type="passive"/>
+        <pin num="4" name="" type="passive"/>
+        <pin num="5" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Transistor_FET" part="AO3400A">
+      <description>30V Vds, 5.7A Id, N-Channel MOSFET, SOT-23</description>
+      <docs>http://www.aosmd.com/pdfs/datasheet/AO3400A.pdf</docs>
+      <footprints>
+        <fp>SOT?23*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">Q</field>
+        <field name="Value">AO3400A</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet">http://www.aosmd.com/pdfs/datasheet/AO3400A.pdf</field>
+        <field name="Description">30V Vds, 5.7A Id, N-Channel MOSFET, SOT-23</field>
+      </fields>
+      <pins>
+        <pin num="1" name="G" type="input"/>
+        <pin num="2" name="S" type="passive"/>
+        <pin num="3" name="D" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Transistor_FET" part="Q_PMOS_GDS">
+      <description>P-MOSFET transistor, gate/drain/source</description>
+      <fields>
+        <field name="Reference">Q</field>
+        <field name="Value">Q_PMOS_GDS</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">P-MOSFET transistor, gate/drain/source</field>
+      </fields>
+      <pins>
+        <pin num="1" name="G" type="input"/>
+        <pin num="2" name="D" type="passive"/>
+        <pin num="3" name="S" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="CamperPilot">
+      <uri>${KIPRJMOD}/../../lib/CamperPilot.kicad_sym</uri>
+    </library>
+    <library logical="Connector">
+      <uri>${KICAD10_SYMBOL_DIR}/Connector.kicad_sym</uri>
+    </library>
+    <library logical="Connector_Generic">
+      <uri>${KICAD10_SYMBOL_DIR}/Connector_Generic.kicad_sym</uri>
+    </library>
+    <library logical="Device">
+      <uri>${KICAD10_SYMBOL_DIR}/Device.kicad_sym</uri>
+    </library>
+    <library logical="Diode">
+      <uri>${KICAD10_SYMBOL_DIR}/Diode.kicad_sym</uri>
+    </library>
+    <library logical="Mechanical">
+      <uri>${KICAD10_SYMBOL_DIR}/Mechanical.kicad_sym</uri>
+    </library>
+    <library logical="Relay">
+      <uri>${KICAD10_SYMBOL_DIR}/Relay.kicad_sym</uri>
+    </library>
+    <library logical="Transistor_FET">
+      <uri>${KICAD10_SYMBOL_DIR}/Transistor_FET.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="+3.3V" class="Default">
+      <node ref="C201" pin="2" pintype="passive"/>
+      <node ref="C202" pin="1" pintype="passive"/>
+      <node ref="C203" pin="1" pintype="passive"/>
+      <node ref="C204" pin="1" pintype="passive"/>
+      <node ref="C205" pin="1" pintype="passive"/>
+      <node ref="IC201" pin="8" pinfunction="VCC_8" pintype="passive"/>
+      <node ref="IC202" pin="12" pinfunction="AP_CS_12" pintype="input"/>
+      <node ref="IC202" pin="5" pinfunction="VDDIO_5" pintype="power_in"/>
+      <node ref="IC202" pin="8" pinfunction="VDD_8" pintype="power_in"/>
+      <node ref="J102" pin="1" pinfunction="3V3_1" pintype="power_out"/>
+      <node ref="J102" pin="17" pinfunction="3V3_17" pintype="passive"/>
+      <node ref="J204" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="J205" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="R105" pin="2" pintype="passive"/>
+      <node ref="R106" pin="1" pintype="passive"/>
+      <node ref="R203" pin="1" pintype="passive"/>
+      <node ref="TP104" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="2" name="+5V" class="Default">
+      <node ref="C301" pin="1" pintype="passive"/>
+      <node ref="C302" pin="1" pintype="passive"/>
+      <node ref="C303" pin="1" pintype="passive"/>
+      <node ref="C304" pin="1" pintype="passive"/>
+      <node ref="D301" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D302" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D305" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D306" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="FB101" pin="1" pintype="passive"/>
+      <node ref="J102" pin="2" pinfunction="5V_2" pintype="power_out"/>
+      <node ref="J102" pin="4" pinfunction="5V_4" pintype="passive"/>
+      <node ref="J203" pin="6" pinfunction="Pin_6_6" pintype="passive"/>
+      <node ref="K301" pin="5" pintype="passive"/>
+      <node ref="K302" pin="5" pintype="passive"/>
+      <node ref="K303" pin="5" pintype="passive"/>
+      <node ref="K304" pin="5" pintype="passive"/>
+      <node ref="R301" pin="1" pintype="passive"/>
+      <node ref="R302" pin="1" pintype="passive"/>
+      <node ref="R307" pin="1" pintype="passive"/>
+      <node ref="R308" pin="1" pintype="passive"/>
+      <node ref="TP103" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="3" name="+BAT" class="Default">
+      <node ref="D103" pin="1" pinfunction="A1_1" pintype="passive"/>
+      <node ref="F101" pin="2" pintype="passive"/>
+      <node ref="FL101" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="4" name="-BAT" class="Default">
+      <node ref="D103" pin="2" pinfunction="A2_2" pintype="passive"/>
+      <node ref="FL101" pin="4" pinfunction="4_4" pintype="passive"/>
+      <node ref="J101" pin="2" pinfunction="Pin_2_2" pintype="power_out"/>
+    </net>
+    <net code="5" name="/GPIO12" class="Default">
+      <node ref="IC201" pin="4" pinfunction="D_4" pintype="passive"/>
+      <node ref="J102" pin="32" pinfunction="GPIO12/PWM0_32" pintype="bidirectional"/>
+    </net>
+    <net code="6" name="/GPIO13" class="Default">
+      <node ref="IC201" pin="1" pinfunction="R_1" pintype="passive"/>
+      <node ref="J102" pin="33" pinfunction="GPIO13/PWM1_33" pintype="bidirectional"/>
+    </net>
+    <net code="7" name="/GPIO15" class="Default">
+      <node ref="IC201" pin="2" pinfunction="~{RE}_2" pintype="passive"/>
+      <node ref="IC201" pin="3" pinfunction="DE_3" pintype="passive"/>
+      <node ref="J102" pin="10" pinfunction="GPIO15/UART_RXD_10" pintype="bidirectional"/>
+      <node ref="R201" pin="2" pintype="passive"/>
+    </net>
+    <net code="8" name="/GPIO16" class="Default">
+      <node ref="J102" pin="36" pinfunction="GPIO16/SPI1_~{CE2}_36" pintype="bidirectional"/>
+      <node ref="J203" pin="10" pinfunction="Pin_10_10" pintype="passive"/>
+      <node ref="R105" pin="1" pintype="passive"/>
+    </net>
+    <net code="9" name="/GPIO17" class="Default">
+      <node ref="J102" pin="11" pinfunction="GPIO17/SPI1_~{CE1}_11" pintype="bidirectional"/>
+      <node ref="R303" pin="1" pintype="passive"/>
+    </net>
+    <net code="10" name="/GPIO19" class="Default">
+      <node ref="J102" pin="35" pinfunction="GPIO19/SPI1_MISO/PCM_FS_35" pintype="bidirectional"/>
+      <node ref="R107" pin="1" pintype="passive"/>
+    </net>
+    <net code="11" name="/GPIO20" class="Default">
+      <node ref="J102" pin="38" pinfunction="GPIO20/SPI1_MOSI/PCM_DIN/PWM1_38" pintype="bidirectional"/>
+      <node ref="R108" pin="1" pintype="passive"/>
+    </net>
+    <net code="12" name="/GPIO21" class="Default">
+      <node ref="J102" pin="40" pinfunction="GPIO21/SPI1_SCLK/PCM_DOUT_40" pintype="bidirectional"/>
+      <node ref="R109" pin="1" pintype="passive"/>
+    </net>
+    <net code="13" name="/GPIO22" class="Default">
+      <node ref="J102" pin="15" pinfunction="GPIO22/SDIO_CLK_15" pintype="bidirectional"/>
+      <node ref="R304" pin="1" pintype="passive"/>
+    </net>
+    <net code="14" name="/GPIO23" class="Default">
+      <node ref="J102" pin="16" pinfunction="GPIO23/SDIO_CMD_16" pintype="bidirectional"/>
+      <node ref="R309" pin="1" pintype="passive"/>
+    </net>
+    <net code="15" name="/GPIO24" class="Default">
+      <node ref="J102" pin="18" pinfunction="GPIO24/SDIO_DAT0_18" pintype="bidirectional"/>
+      <node ref="R310" pin="1" pintype="passive"/>
+    </net>
+    <net code="16" name="/GPIO26" class="Default">
+      <node ref="IC202" pin="4" pinfunction="INT1_/_INT_4" pintype="output"/>
+      <node ref="J102" pin="37" pinfunction="GPIO26/SDIO_DAT2_37" pintype="bidirectional"/>
+    </net>
+    <net code="17" name="/GPIO27" class="Default">
+      <node ref="J102" pin="13" pinfunction="GPIO27/SDIO_DAT3_13" pintype="bidirectional"/>
+      <node ref="R204" pin="1" pintype="passive"/>
+    </net>
+    <net code="18" name="/Peripherie/RS485_A" class="Default">
+      <node ref="D201" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="IC201" pin="6" pinfunction="A_6" pintype="passive"/>
+      <node ref="J202" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="J203" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="R202" pin="2" pintype="passive"/>
+    </net>
+    <net code="19" name="/Peripherie/RS485_B" class="Default">
+      <node ref="D201" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="IC201" pin="7" pinfunction="B_7" pintype="passive"/>
+      <node ref="J201" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="J202" pin="3" pinfunction="Pin_3_3" pintype="passive"/>
+      <node ref="J203" pin="4" pinfunction="Pin_4_4" pintype="passive"/>
+    </net>
+    <net code="20" name="/SCL" class="Default">
+      <node ref="IC202" pin="13" pinfunction="AP_SCL_/_AP_SCLK_13" pintype="input"/>
+      <node ref="J102" pin="5" pinfunction="SCL_I2C1/GPIO03_5" pintype="bidirectional"/>
+      <node ref="J203" pin="7" pinfunction="Pin_7_7" pintype="passive"/>
+      <node ref="J204" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+    </net>
+    <net code="21" name="/SDA" class="Default">
+      <node ref="IC202" pin="14" pinfunction="AP_SDA_/_AP_SDIO_/_AP_SDI_14" pintype="bidirectional"/>
+      <node ref="J102" pin="3" pinfunction="SDA_I2C1/GPIO02_3" pintype="bidirectional"/>
+      <node ref="J203" pin="8" pinfunction="Pin_8_8" pintype="passive"/>
+      <node ref="J204" pin="3" pinfunction="Pin_3_3" pintype="passive"/>
+    </net>
+    <net code="22" name="GND" class="Default">
+      <node ref="C101" pin="2" pintype="passive"/>
+      <node ref="C102" pin="2" pintype="passive"/>
+      <node ref="C104" pin="2" pintype="passive"/>
+      <node ref="C105" pin="2" pintype="passive"/>
+      <node ref="C106" pin="2" pintype="passive"/>
+      <node ref="C108" pin="2" pintype="passive"/>
+      <node ref="C109" pin="2" pintype="passive"/>
+      <node ref="C110" pin="2" pintype="passive"/>
+      <node ref="C111" pin="2" pintype="passive"/>
+      <node ref="C112" pin="2" pintype="passive"/>
+      <node ref="C113" pin="2" pintype="passive"/>
+      <node ref="C201" pin="1" pintype="passive"/>
+      <node ref="C202" pin="2" pintype="passive"/>
+      <node ref="C203" pin="2" pintype="passive"/>
+      <node ref="C204" pin="2" pintype="passive"/>
+      <node ref="C205" pin="2" pintype="passive"/>
+      <node ref="C301" pin="2" pintype="passive"/>
+      <node ref="C302" pin="2" pintype="passive"/>
+      <node ref="C303" pin="2" pintype="passive"/>
+      <node ref="C304" pin="2" pintype="passive"/>
+      <node ref="D102" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D104" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D105" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D106" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D107" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D201" pin="3" pinfunction="3_3" pintype="passive"/>
+      <node ref="FL101" pin="3" pinfunction="3_3" pintype="passive"/>
+      <node ref="IC201" pin="5" pinfunction="GND_5" pintype="passive"/>
+      <node ref="IC202" pin="1" pinfunction="AP_SDO_/_AP_AD0_1" pintype="input"/>
+      <node ref="IC202" pin="10" pinfunction="RESV_3_10" pintype="passive"/>
+      <node ref="IC202" pin="11" pinfunction="RESV_4_11" pintype="passive"/>
+      <node ref="IC202" pin="6" pinfunction="GND_6" pintype="power_in"/>
+      <node ref="IC202" pin="7" pinfunction="FSYNC_7" pintype="input"/>
+      <node ref="J102" pin="14" pinfunction="GND_14" pintype="passive"/>
+      <node ref="J102" pin="20" pinfunction="GND_20" pintype="passive"/>
+      <node ref="J102" pin="25" pinfunction="GND_25" pintype="passive"/>
+      <node ref="J102" pin="30" pinfunction="GND_30" pintype="passive"/>
+      <node ref="J102" pin="34" pinfunction="GND_34" pintype="passive"/>
+      <node ref="J102" pin="39" pinfunction="GND_39" pintype="passive"/>
+      <node ref="J102" pin="6" pinfunction="GND_6" pintype="power_out"/>
+      <node ref="J102" pin="9" pinfunction="GND_9" pintype="passive"/>
+      <node ref="J202" pin="4" pinfunction="Pin_4_4" pintype="passive"/>
+      <node ref="J203" pin="3" pinfunction="Pin_3_3" pintype="passive"/>
+      <node ref="J203" pin="9" pinfunction="Pin_9_9" pintype="passive"/>
+      <node ref="J204" pin="4" pinfunction="Pin_4_4" pintype="passive"/>
+      <node ref="J205" pin="3" pinfunction="Pin_3_3" pintype="passive"/>
+      <node ref="Q301" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="Q302" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="Q303" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="Q304" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="R101" pin="2" pintype="passive"/>
+      <node ref="R104" pin="2" pintype="passive"/>
+      <node ref="R201" pin="1" pintype="passive"/>
+      <node ref="R305" pin="1" pintype="passive"/>
+      <node ref="R306" pin="1" pintype="passive"/>
+      <node ref="R311" pin="1" pintype="passive"/>
+      <node ref="R312" pin="1" pintype="passive"/>
+      <node ref="TP102" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U101" pin="7" pinfunction="GND_7" pintype="power_in"/>
+      <node ref="U101" pin="9" pinfunction="EP_9" pintype="power_in"/>
+    </net>
+    <net code="23" name="Net-(C107-Pad1)" class="Default">
+      <node ref="C107" pin="1" pintype="passive"/>
+      <node ref="C108" pin="1" pintype="passive"/>
+      <node ref="C109" pin="1" pintype="passive"/>
+      <node ref="C110" pin="1" pintype="passive"/>
+      <node ref="FB101" pin="2" pintype="passive"/>
+      <node ref="L101" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R102" pin="1" pintype="passive"/>
+    </net>
+    <net code="24" name="Net-(C113-Pad1)" class="Default">
+      <node ref="C113" pin="1" pintype="passive"/>
+      <node ref="R103" pin="2" pintype="passive"/>
+    </net>
+    <net code="25" name="Net-(D101-A)" class="Default">
+      <node ref="D101" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="Q101" pin="1" pinfunction="G_1" pintype="input"/>
+      <node ref="R101" pin="1" pintype="passive"/>
+    </net>
+    <net code="26" name="Net-(D104-A)" class="Default">
+      <node ref="D104" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="R106" pin="2" pintype="passive"/>
+    </net>
+    <net code="27" name="Net-(D105-A)" class="Default">
+      <node ref="D105" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="R107" pin="2" pintype="passive"/>
+    </net>
+    <net code="28" name="Net-(D106-A)" class="Default">
+      <node ref="D106" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="R108" pin="2" pintype="passive"/>
+    </net>
+    <net code="29" name="Net-(D107-A)" class="Default">
+      <node ref="D107" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="R109" pin="2" pintype="passive"/>
+    </net>
+    <net code="30" name="Net-(D301-A)" class="Default">
+      <node ref="D301" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D303" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="K301" pin="2" pintype="passive"/>
+      <node ref="Q301" pin="3" pinfunction="D_3" pintype="passive"/>
+    </net>
+    <net code="31" name="Net-(D302-A)" class="Default">
+      <node ref="D302" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D304" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="K302" pin="2" pintype="passive"/>
+      <node ref="Q302" pin="3" pinfunction="D_3" pintype="passive"/>
+    </net>
+    <net code="32" name="Net-(D303-A)" class="Default">
+      <node ref="D303" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="R301" pin="2" pintype="passive"/>
+    </net>
+    <net code="33" name="Net-(D304-A)" class="Default">
+      <node ref="D304" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="R302" pin="2" pintype="passive"/>
+    </net>
+    <net code="34" name="Net-(D305-A)" class="Default">
+      <node ref="D305" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D307" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="K303" pin="2" pintype="passive"/>
+      <node ref="Q303" pin="3" pinfunction="D_3" pintype="passive"/>
+    </net>
+    <net code="35" name="Net-(D306-A)" class="Default">
+      <node ref="D306" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D308" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="K304" pin="2" pintype="passive"/>
+      <node ref="Q304" pin="3" pinfunction="D_3" pintype="passive"/>
+    </net>
+    <net code="36" name="Net-(D307-A)" class="Default">
+      <node ref="D307" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="R307" pin="2" pintype="passive"/>
+    </net>
+    <net code="37" name="Net-(D308-A)" class="Default">
+      <node ref="D308" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="R308" pin="2" pintype="passive"/>
+    </net>
+    <net code="38" name="Net-(J101-Pin_1)" class="Default">
+      <node ref="F101" pin="1" pintype="passive"/>
+      <node ref="J101" pin="1" pinfunction="Pin_1_1" pintype="power_out"/>
+    </net>
+    <net code="39" name="Net-(J201-Pin_1)" class="Default">
+      <node ref="J201" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="R202" pin="1" pintype="passive"/>
+    </net>
+    <net code="40" name="Net-(J202-Pin_1)" class="Default">
+      <node ref="F202" pin="2" pintype="passive"/>
+      <node ref="J202" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+    </net>
+    <net code="41" name="Net-(J203-Pin_2)" class="Default">
+      <node ref="F201" pin="2" pintype="passive"/>
+      <node ref="J203" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+    </net>
+    <net code="42" name="Net-(J205-Pin_2)" class="Default">
+      <node ref="J205" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="R203" pin="2" pintype="passive"/>
+      <node ref="R204" pin="2" pintype="passive"/>
+    </net>
+    <net code="43" name="Net-(J301-Pin_1)" class="Default">
+      <node ref="J301" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="K301" pin="3" pintype="passive"/>
+    </net>
+    <net code="44" name="Net-(J301-Pin_2)" class="Default">
+      <node ref="J301" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="K301" pin="1" pintype="passive"/>
+    </net>
+    <net code="45" name="Net-(J302-Pin_1)" class="Default">
+      <node ref="J302" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="K302" pin="3" pintype="passive"/>
+    </net>
+    <net code="46" name="Net-(J302-Pin_2)" class="Default">
+      <node ref="J302" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="K302" pin="1" pintype="passive"/>
+    </net>
+    <net code="47" name="Net-(J302-Pin_3)" class="Default">
+      <node ref="J302" pin="3" pinfunction="Pin_3_3" pintype="passive"/>
+      <node ref="K302" pin="4" pintype="passive"/>
+    </net>
+    <net code="48" name="Net-(J303-Pin_1)" class="Default">
+      <node ref="J303" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="K303" pin="3" pintype="passive"/>
+    </net>
+    <net code="49" name="Net-(J303-Pin_2)" class="Default">
+      <node ref="J303" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="K303" pin="1" pintype="passive"/>
+    </net>
+    <net code="50" name="Net-(J303-Pin_3)" class="Default">
+      <node ref="J303" pin="3" pinfunction="Pin_3_3" pintype="passive"/>
+      <node ref="K303" pin="4" pintype="passive"/>
+    </net>
+    <net code="51" name="Net-(J304-Pin_1)" class="Default">
+      <node ref="J304" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="K304" pin="3" pintype="passive"/>
+    </net>
+    <net code="52" name="Net-(J304-Pin_2)" class="Default">
+      <node ref="J304" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="K304" pin="1" pintype="passive"/>
+    </net>
+    <net code="53" name="Net-(J304-Pin_3)" class="Default">
+      <node ref="J304" pin="3" pinfunction="Pin_3_3" pintype="passive"/>
+      <node ref="K304" pin="4" pintype="passive"/>
+    </net>
+    <net code="54" name="Net-(Q101-D)" class="Default">
+      <node ref="C101" pin="1" pintype="passive"/>
+      <node ref="FL101" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="Q101" pin="2" pinfunction="D_2" pintype="passive"/>
+    </net>
+    <net code="55" name="Net-(Q301-G)" class="Default">
+      <node ref="Q301" pin="1" pinfunction="G_1" pintype="input"/>
+      <node ref="R303" pin="2" pintype="passive"/>
+      <node ref="R305" pin="2" pintype="passive"/>
+    </net>
+    <net code="56" name="Net-(Q302-G)" class="Default">
+      <node ref="Q302" pin="1" pinfunction="G_1" pintype="input"/>
+      <node ref="R304" pin="2" pintype="passive"/>
+      <node ref="R306" pin="2" pintype="passive"/>
+    </net>
+    <net code="57" name="Net-(Q303-G)" class="Default">
+      <node ref="Q303" pin="1" pinfunction="G_1" pintype="input"/>
+      <node ref="R309" pin="2" pintype="passive"/>
+      <node ref="R311" pin="2" pintype="passive"/>
+    </net>
+    <net code="58" name="Net-(Q304-G)" class="Default">
+      <node ref="Q304" pin="1" pinfunction="G_1" pintype="input"/>
+      <node ref="R310" pin="2" pintype="passive"/>
+      <node ref="R312" pin="2" pintype="passive"/>
+    </net>
+    <net code="59" name="Net-(R102-Pad2)" class="Default">
+      <node ref="R102" pin="2" pintype="passive"/>
+      <node ref="R110" pin="1" pintype="passive"/>
+    </net>
+    <net code="60" name="Net-(U101-BST)" class="Default">
+      <node ref="C103" pin="1" pintype="passive"/>
+      <node ref="U101" pin="1" pinfunction="BST_1" pintype="passive"/>
+    </net>
+    <net code="61" name="Net-(U101-COMP)" class="Default">
+      <node ref="C112" pin="1" pintype="passive"/>
+      <node ref="R103" pin="1" pintype="passive"/>
+      <node ref="U101" pin="6" pinfunction="COMP_6" pintype="passive"/>
+    </net>
+    <net code="62" name="Net-(U101-FB)" class="Default">
+      <node ref="C107" pin="2" pintype="passive"/>
+      <node ref="R104" pin="1" pintype="passive"/>
+      <node ref="R110" pin="2" pintype="passive"/>
+      <node ref="U101" pin="5" pinfunction="FB_5" pintype="input"/>
+    </net>
+    <net code="63" name="Net-(U101-SS)" class="Default">
+      <node ref="C111" pin="1" pintype="passive"/>
+      <node ref="U101" pin="4" pinfunction="SS_4" pintype="passive"/>
+    </net>
+    <net code="64" name="Net-(U101-SW)" class="Default">
+      <node ref="C103" pin="2" pintype="passive"/>
+      <node ref="L101" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U101" pin="8" pinfunction="SW_8" pintype="power_out"/>
+    </net>
+    <net code="65" name="VPP" class="Default">
+      <node ref="C102" pin="1" pintype="passive"/>
+      <node ref="C104" pin="1" pintype="passive"/>
+      <node ref="C105" pin="1" pintype="passive"/>
+      <node ref="C106" pin="1" pintype="passive"/>
+      <node ref="D101" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D102" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="F201" pin="1" pintype="passive"/>
+      <node ref="F202" pin="1" pintype="passive"/>
+      <node ref="Q101" pin="3" pinfunction="S_3" pintype="passive"/>
+      <node ref="TP101" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U101" pin="2" pinfunction="VIN_2" pintype="power_in"/>
+      <node ref="U101" pin="3" pinfunction="EN_3" pintype="input"/>
+    </net>
+    <net code="66" name="unconnected-(IC202-INT2-Pad9)" class="Default">
+      <node ref="IC202" pin="9" pinfunction="INT2_9" pintype="output+no_connect"/>
+    </net>
+    <net code="67" name="unconnected-(IC202-RESV_1-Pad2)" class="Default">
+      <node ref="IC202" pin="2" pinfunction="RESV_1_2" pintype="passive+no_connect"/>
+    </net>
+    <net code="68" name="unconnected-(IC202-RESV_2-Pad3)" class="Default">
+      <node ref="IC202" pin="3" pinfunction="RESV_2_3" pintype="passive+no_connect"/>
+    </net>
+    <net code="69" name="unconnected-(J102-GPCLK0/GPIO04-Pad7)" class="Default">
+      <node ref="J102" pin="7" pinfunction="GPCLK0/GPIO04_7" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="70" name="unconnected-(J102-GPCLK1/GPIO05-Pad29)" class="Default">
+      <node ref="J102" pin="29" pinfunction="GPCLK1/GPIO05_29" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="71" name="unconnected-(J102-GPCLK2/GPIO06-Pad31)" class="Default">
+      <node ref="J102" pin="31" pinfunction="GPCLK2/GPIO06_31" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="72" name="unconnected-(J102-GPIO14/UART_TXD-Pad8)" class="Default">
+      <node ref="J102" pin="8" pinfunction="GPIO14/UART_TXD_8" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="73" name="unconnected-(J102-GPIO18/SPI1_~{CE0}/PCM_CLK/PWM0-Pad12)" class="Default">
+      <node ref="J102" pin="12" pinfunction="GPIO18/SPI1_~{CE0}/PCM_CLK/PWM0_12" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="74" name="unconnected-(J102-GPIO25/SDIO_DAT1-Pad22)" class="Default">
+      <node ref="J102" pin="22" pinfunction="GPIO25/SDIO_DAT1_22" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="75" name="unconnected-(J102-ID_SC_I2C0/GPIO01-Pad28)" class="Default">
+      <node ref="J102" pin="28" pinfunction="ID_SC_I2C0/GPIO01_28" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="76" name="unconnected-(J102-ID_SD_I2C0/GPIO00-Pad27)" class="Default">
+      <node ref="J102" pin="27" pinfunction="ID_SD_I2C0/GPIO00_27" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="77" name="unconnected-(J102-MISO_SPI0/GPIO09-Pad21)" class="Default">
+      <node ref="J102" pin="21" pinfunction="MISO_SPI0/GPIO09_21" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="78" name="unconnected-(J102-MOSI_SPI0/GPIO10-Pad19)" class="Default">
+      <node ref="J102" pin="19" pinfunction="MOSI_SPI0/GPIO10_19" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="79" name="unconnected-(J102-SCLK_SPI0/GPIO11-Pad23)" class="Default">
+      <node ref="J102" pin="23" pinfunction="SCLK_SPI0/GPIO11_23" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="80" name="unconnected-(J102-~{CE0}_SPI0/GPIO08-Pad24)" class="Default">
+      <node ref="J102" pin="24" pinfunction="~{CE0}_SPI0/GPIO08_24" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="81" name="unconnected-(J102-~{CE1}_SPI0/GPIO07-Pad26)" class="Default">
+      <node ref="J102" pin="26" pinfunction="~{CE1}_SPI0/GPIO07_26" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="82" name="unconnected-(J203-Pin_5-Pad5)" class="Default">
+      <node ref="J203" pin="5" pinfunction="Pin_5_5" pintype="passive+no_connect"/>
+    </net>
+    <net code="83" name="unconnected-(K301-Pad4)" class="Default">
+      <node ref="K301" pin="4" pintype="passive+no_connect"/>
+    </net>
+  </nets>
+</export>

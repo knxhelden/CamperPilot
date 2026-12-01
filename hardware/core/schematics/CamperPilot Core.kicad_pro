@@ -638,6 +638,12 @@
           "label": "Datasheet",
           "name": "Datasheet",
           "show": true
+        },
+        {
+          "group_by": false,
+          "label": "LCSC",
+          "name": "LCSC",
+          "show": false
         }
       ],
       "filter_string": "",
@@ -696,7 +702,7 @@
         "uuid": "61c43c18-720a-4ca1-821c-7025a697bbcb"
       }
     ],
-    "used_designators": "",
+    "used_designators": "U101,R111-112",
     "variants": []
   },
   "sheets": [

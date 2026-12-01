@@ -11,7 +11,7 @@
 		(company "KNX Helden - Timm Bremus")
 	)
 	(lib_symbols
-		(symbol "CamperPilot:AP64501QSP-13"
+		(symbol "CamperPilot:AP64500SP-13"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -27,7 +27,7 @@
 					)
 				)
 			)
-			(property "Value" "AP64501QSP-13"
+			(property "Value" "AP64500SP-13"
 				(at 0 8.89 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -37,7 +37,7 @@
 					)
 				)
 			)
-			(property "Footprint" "CamperPilot:AP64501QSP-13"
+			(property "Footprint" "Package_SO:Diodes_SO-8EP"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -70,7 +70,7 @@
 					)
 				)
 			)
-			(symbol "AP64501QSP-13_0_1"
+			(symbol "AP64500SP-13_0_1"
 				(rectangle
 					(start -7.62 7.62)
 					(end 7.62 -16.51)
@@ -83,7 +83,7 @@
 					)
 				)
 			)
-			(symbol "AP64501QSP-13_1_1"
+			(symbol "AP64500SP-13_1_1"
 				(pin passive line
 					(at 12.7 5.08 180)
 					(length 5.08)
@@ -141,7 +141,7 @@
 				(pin passive line
 					(at -12.7 -5.08 0)
 					(length 5.08)
-					(name "SS"
+					(name "RT/CLK"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4611,6 +4611,12 @@
 		(uuid "06735b74-d62e-4f9e-84af-1957507638ba")
 	)
 	(junction
+		(at 66.04 116.84)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "09d06f7f-bc8b-4cdf-8907-1ec6ecd7562a")
+	)
+	(junction
 		(at 124.46 115.57)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4647,16 +4653,16 @@
 		(uuid "3980866d-372c-4e46-b834-55dd4bf35bfa")
 	)
 	(junction
+		(at 50.8 116.84)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3acc4b41-53ae-4fcc-bfd3-a7f7622c4db5")
+	)
+	(junction
 		(at 19.05 83.82)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "47559a09-f851-4bb2-b1b7-29148d9a7842")
-	)
-	(junction
-		(at 66.04 115.57)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "484d6cc7-8f5d-4e39-ba73-e30fecfbcb25")
 	)
 	(junction
 		(at 31.75 106.68)
@@ -4705,12 +4711,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "891c9b6c-7ef4-480d-9bcc-e1094695ed48")
-	)
-	(junction
-		(at 50.8 115.57)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8c1310f3-a33a-4611-8341-8e9c0e36ec4e")
 	)
 	(junction
 		(at 111.76 95.25)
@@ -5076,16 +5076,6 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 114.3) (xy 66.04 115.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "23f5fc06-85a4-46a5-b7ac-7be71f0ccce1")
-	)
-	(wire
-		(pts
 			(xy 85.09 85.09) (xy 91.44 85.09)
 		)
 		(stroke
@@ -5096,7 +5086,7 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 115.57) (xy 71.12 115.57)
+			(xy 66.04 116.84) (xy 71.12 116.84)
 		)
 		(stroke
 			(width 0)
@@ -5166,7 +5156,7 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 115.57) (xy 66.04 115.57)
+			(xy 50.8 116.84) (xy 66.04 116.84)
 		)
 		(stroke
 			(width 0)
@@ -5223,6 +5213,16 @@
 			(type default)
 		)
 		(uuid "34bb21c6-1023-42c0-b8ac-799adece22a8")
+	)
+	(wire
+		(pts
+			(xy 50.8 106.68) (xy 50.8 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "35ee4eed-4373-4d30-b5c2-18459228edac")
 	)
 	(wire
 		(pts
@@ -5866,16 +5866,6 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 110.49) (xy 50.8 115.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "87e485a9-345c-4e2d-b82a-cc5873ee9e38")
-	)
-	(wire
-		(pts
 			(xy 97.79 60.96) (xy 100.33 60.96)
 		)
 		(stroke
@@ -6126,7 +6116,7 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 97.79) (xy 50.8 102.87)
+			(xy 50.8 97.79) (xy 50.8 99.06)
 		)
 		(stroke
 			(width 0)
@@ -6376,6 +6366,16 @@
 	)
 	(wire
 		(pts
+			(xy 50.8 116.84) (xy 50.8 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dcadf51a-7123-40dd-a135-695cc00fe51e")
+	)
+	(wire
+		(pts
 			(xy 85.09 102.87) (xy 97.79 102.87)
 		)
 		(stroke
@@ -6406,7 +6406,7 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 114.3) (xy 71.12 115.57)
+			(xy 71.12 114.3) (xy 71.12 116.84)
 		)
 		(stroke
 			(width 0)
@@ -6523,6 +6523,16 @@
 			(type default)
 		)
 		(uuid "f4352456-ead5-4e3d-8c54-bbf877b337d3")
+	)
+	(wire
+		(pts
+			(xy 66.04 114.3) (xy 66.04 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f4d43beb-6e8a-4d5f-896b-3d5a84217e0a")
 	)
 	(wire
 		(pts
@@ -6947,7 +6957,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "TPSMC18CA-VR"
+		(property "Value" "1.5SMC18CA"
 			(at 46.99 52.0699 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6969,7 +6979,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.littelfuse.com/assetdocs/tvs-diode-tpsmc-vr-datasheet?assetguid=F50658D8-3FD5-48E5-A565-847AAFB70550"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5279845.pdf"
 			(at 44.45 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -6991,7 +7001,7 @@
 				)
 			)
 		)
-		(property "Artikelnummer" "TPSMC18CA-VR"
+		(property "Artikelnummer" "1.5SMC18CA"
 			(at 44.45 50.8 90)
 			(hide yes)
 			(show_name no)
@@ -7002,8 +7012,19 @@
 				)
 			)
 		)
-		(property "Hersteller" "Littelfuse"
+		(property "Hersteller" "SETsafe"
 			(at 44.45 50.8 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5279845"
+			(at 46.99 49.5299 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7035,9 +7056,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "08bbb42a-074c-41eb-8c56-eb4656809ed9")
 		(property "Reference" "J101"
@@ -7138,7 +7159,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0eabc2f6-23f0-4f66-9fed-695f70bee67c")
@@ -7426,6 +7447,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C136227"
+			(at 160.274 87.122 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "b2730dc1-54fc-41a8-9a83-baa44d63011f")
 		)
@@ -7528,6 +7560,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C6183711"
+			(at 97.79 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "4dbed37c-c155-4493-be84-96f731872ae1")
 		)
@@ -7552,9 +7595,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "144bc473-539b-43e3-bf38-7a246b26da2b")
 		(property "Reference" "TP101"
@@ -7787,9 +7830,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2178a718-918d-4a1c-9321-e1d9a49ae941")
@@ -7941,6 +7984,17 @@
 		)
 		(property "Hersteller" "R+O"
 			(at 107.95 45.72 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C19077410"
+			(at 110.49 44.4499 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8129,6 +8183,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C91597"
+			(at 69.596 45.974 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "77205ade-35d1-4763-ae80-a43e31e6b2ee")
 		)
@@ -8239,6 +8304,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C17530"
+			(at 127 109.2199 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "8dd18dba-4e0b-4b3c-8aae-0e09a61a4554")
 		)
@@ -8260,9 +8336,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "2af98726-b5af-437f-9d88-c67a9b732428")
 		(property "Reference" "TP103"
@@ -8337,9 +8413,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "316a2ebc-cc67-4e95-a6f8-d9e600f57915")
 		(property "Reference" "D105"
@@ -8572,9 +8648,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "3d03540d-ddbd-475c-9d9d-70ba15f9dac5")
 		(property "Reference" "D107"
@@ -8651,9 +8727,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "3da95e5a-4518-42f5-b252-4e3de033b979")
@@ -8729,7 +8805,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 50.8 116.84 0)
+		(at 50.8 118.11 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8740,7 +8816,7 @@
 		(fields_autoplaced yes)
 		(uuid "56456768-e356-4355-a9ed-767d8d53cf76")
 		(property "Reference" "#PWR0113"
-			(at 50.8 123.19 0)
+			(at 50.8 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8751,7 +8827,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 50.8 121.92 0)
+			(at 50.8 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8761,7 +8837,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 50.8 116.84 0)
+			(at 50.8 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8772,7 +8848,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 50.8 116.84 0)
+			(at 50.8 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8783,7 +8859,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 50.8 116.84 0)
+			(at 50.8 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8891,7 +8967,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5c2aec5f-211a-4fe2-8d47-177a3031b80f")
@@ -9117,6 +9193,17 @@
 		)
 		(property "Hersteller" "FH"
 			(at 85.09 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1609"
+			(at 88.9 121.9199 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9386,6 +9473,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C17737"
+			(at 127 100.3299 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "df81e4ef-11cf-4e6a-a2ac-9071cc8bc1da")
 		)
@@ -9402,109 +9500,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 50.8 106.68 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "7b1347f4-8cee-4f4c-8848-76a368d3626e")
-		(property "Reference" "C111"
-			(at 51.308 104.394 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10nF"
-			(at 49.53 108.204 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 51.7652 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C1710.pdf"
-			(at 50.8 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 50.8 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Artikelnummer" "CL21B103KBANNNC"
-			(at 50.8 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Hersteller" "Samsung Electro-Mechanics"
-			(at 50.8 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4f5f95d2-d9d1-496d-b338-3e90b9ab6358")
-		)
-		(pin "2"
-			(uuid "2112c6d5-daea-4e18-bb25-b4d43289e017")
-		)
-		(instances
-			(project "CamperPilot Core"
-				(path "/61c43c18-720a-4ca1-821c-7025a697bbcb"
-					(reference "C111")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Mechanical:MountingHole")
 		(at 146.05 171.45 0)
 		(unit 1)
@@ -9512,7 +9507,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7d03a416-5185-4334-b590-fba9024584f7")
@@ -9588,7 +9583,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "828d9841-bdf3-4399-9aaf-10369863d0b3")
@@ -9824,6 +9819,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C17414"
+			(at 127 119.3799 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "3a4db8c7-9038-4655-87f9-cb93085fdb85")
 		)
@@ -9919,6 +9925,17 @@
 		)
 		(property "Hersteller" "UNI-ROYAL"
 			(at 97.79 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17520"
+			(at 100.33 54.6099 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10107,7 +10124,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8d0f33e5-ee69-4430-8d28-088c2f164b1d")
@@ -10263,6 +10280,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C13585"
+			(at 19.558 91.694 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "bf05c8ca-e7fc-4699-9d04-eacbbb3a8d94")
 		)
@@ -10362,9 +10390,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "94bedd20-de4d-49d6-93ce-412de83ab534")
 		(property "Reference" "TP104"
@@ -10456,7 +10484,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "CUHZ30V,H3F"
+		(property "Value" "BZT52C30"
 			(at 125.73 46.9899 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10467,7 +10495,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "KNX_Helden:D_Toshiba_US2H_CUHZ30V"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 123.19 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -10478,7 +10506,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C6493455.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5805691.pdf"
 			(at 123.19 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -10500,7 +10528,7 @@
 				)
 			)
 		)
-		(property "Artikelnummer" "CUHZ30V,H3F"
+		(property "Artikelnummer" "BZT52C30"
 			(at 123.19 45.72 90)
 			(hide yes)
 			(show_name no)
@@ -10511,8 +10539,19 @@
 				)
 			)
 		)
-		(property "Hersteller" "Toshiba"
+		(property "Hersteller" "XZT"
 			(at 123.19 45.72 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5805691"
+			(at 125.73 44.4499 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10701,6 +10740,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C17414"
+			(at 266.7 128.524 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "857383b6-775d-4f3c-b569-dc67712639e3")
 		)
@@ -10804,6 +10854,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C12891"
+			(at 139.192 99.314 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "574ef05c-872c-4a94-9be9-95ad00fd6998")
 		)
@@ -10896,6 +10957,17 @@
 		)
 		(property "Hersteller" "UNI-ROYAL"
 			(at 62.23 186.69 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17710"
+			(at 62.23 183.896 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11164,6 +11236,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C13585"
+			(at 85.598 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "e5410ea4-3cde-4f42-99ec-7f729f309f5c")
 		)
@@ -11336,129 +11419,6 @@
 		)
 	)
 	(symbol
-		(lib_id "CamperPilot:AP64501QSP-13")
-		(at 68.58 92.71 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b70ba02b-dd6e-49d0-8ea0-eb8d2e174e2a")
-		(property "Reference" "U101"
-			(at 68.58 80.01 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "AP64501QSP-13"
-			(at 68.58 82.55 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "CamperPilot:AP64501QSP-13"
-			(at 68.58 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C5248549.pdf"
-			(at 68.58 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Diodes Incorporated automotive 3.8-40V, 5A synchronous buck regulator, 570kHz, programmable soft-start, SO-8EP. Exposed pad 9 must connect to GND."
-			(at 68.58 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Artikelnummer" "AP64501QSP-13"
-			(at 68.58 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Hersteller" "DIODES"
-			(at 68.58 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "9c676635-645a-467c-b523-10a294dc76c2")
-		)
-		(pin "4"
-			(uuid "91a4ab3a-c094-42dc-a13b-e44792cf256d")
-		)
-		(pin "6"
-			(uuid "cac9893d-a7d5-4853-8a1f-b667ac7592fb")
-		)
-		(pin "8"
-			(uuid "1720f27e-84e1-4447-81db-cdffd5915f88")
-		)
-		(pin "1"
-			(uuid "044b7660-28be-4599-9770-b038baf62dcc")
-		)
-		(pin "2"
-			(uuid "b1949049-5b27-4e7e-b765-d8ade13768ec")
-		)
-		(pin "5"
-			(uuid "6fcadc92-c33d-4780-93e5-d83ac0903496")
-		)
-		(pin "7"
-			(uuid "16af4d06-45db-40d0-b01a-5c0366898be1")
-		)
-		(pin "9"
-			(uuid "f4760a90-fd3f-4bc5-a427-def85769d3a7")
-		)
-		(instances
-			(project "CamperPilot Core"
-				(path "/61c43c18-720a-4ca1-821c-7025a697bbcb"
-					(reference "U101")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 27.94 137.16 90)
 		(unit 1)
@@ -11479,7 +11439,7 @@
 				)
 			)
 		)
-		(property "Value" "470Ω"
+		(property "Value" "470"
 			(at 27.94 139.954 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11535,6 +11495,17 @@
 		)
 		(property "Hersteller" "UNI-ROYAL"
 			(at 27.94 137.16 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17710"
+			(at 27.94 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11647,6 +11618,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C12891"
+			(at 163.322 99.314 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "6fa0e5ab-afec-49ac-8bb7-e543daeb9eb0")
 		)
@@ -11668,9 +11650,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "b9aad5f4-e22a-4716-92f5-af8a62ad4d63")
 		(property "Reference" "TP102"
@@ -11830,6 +11812,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C1562"
+			(at 101.6 114.2999 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "ee487f10-fba7-4b2d-9f60-397540c6365e")
 		)
@@ -11851,9 +11844,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cbd38fb4-9847-4003-bce6-13da8819e379")
@@ -11934,6 +11927,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C178702"
+			(at 146.05 48.6409 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "fca2da4c-9df4-47cb-8830-003a54b7978a")
 		)
@@ -11944,6 +11948,233 @@
 			(project "CamperPilot Core"
 				(path "/61c43c18-720a-4ca1-821c-7025a697bbcb"
 					(reference "C102")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 50.8 111.76 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d1d557ac-bcc1-4c60-9f53-c5673727a988")
+		(property "Reference" "R112"
+			(at 53.34 110.4899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "24k"
+			(at 53.34 113.0299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 49.022 111.76 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C17575.pdf"
+			(at 50.8 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 50.8 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Artikelnummer" "0805W8F2402T5E"
+			(at 50.8 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Hersteller" "UNI-ROYAL"
+			(at 50.8 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "6440b319-7019-41af-aa07-7eab2e9c9a62")
+		)
+		(pin "1"
+			(uuid "955d8442-455b-4bfb-8fc9-8620a6ce572a")
+		)
+		(instances
+			(project "CamperPilot Core"
+				(path "/61c43c18-720a-4ca1-821c-7025a697bbcb"
+					(reference "R112")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CamperPilot:AP64500SP-13")
+		(at 68.58 92.71 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d73f97cd-e364-4aa9-beac-849ad25b1950")
+		(property "Reference" "U101"
+			(at 68.58 80.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "AP64500SP-13"
+			(at 68.58 82.55 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_SO:Diodes_SO-8EP"
+			(at 68.58 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C2070920.pdf"
+			(at 68.58 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 68.58 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Artikelnummer" "AP64500SP-13"
+			(at 68.58 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Hersteller" "DIODES"
+			(at 68.58 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1a842776-c9d3-457e-b703-e08f11b09745")
+		)
+		(pin "4"
+			(uuid "a1deb79b-6fac-4e13-b3f3-252e1515a181")
+		)
+		(pin "3"
+			(uuid "654efbb6-7f87-498d-bf9d-cf5e82ce3345")
+		)
+		(pin "2"
+			(uuid "9bbfb7f4-d85c-41b8-bf43-cdf9d38bfbaa")
+		)
+		(pin "6"
+			(uuid "5189d76e-aeab-450d-9e80-bef188417d99")
+		)
+		(pin "9"
+			(uuid "53ff876b-40a7-4e00-a753-caa68bb137ad")
+		)
+		(pin "5"
+			(uuid "6b55914f-564d-477d-83e1-85720af3f094")
+		)
+		(pin "8"
+			(uuid "ecd90294-eabc-4dd7-a362-b4791de89f62")
+		)
+		(pin "7"
+			(uuid "3a3d348a-e4a8-4142-9c16-f18290026066")
+		)
+		(instances
+			(project "CamperPilot Core"
+				(path "/61c43c18-720a-4ca1-821c-7025a697bbcb"
+					(reference "U101")
 					(unit 1)
 				)
 			)
@@ -12028,6 +12259,17 @@
 		)
 		(property "Hersteller" "YAGEO"
 			(at 44.45 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C49678"
+			(at 44.704 91.694 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12138,6 +12380,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C17710"
+			(at 38.1 168.656 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "9257e19b-204c-410d-b129-9a70678a79cd")
 		)
@@ -12159,9 +12412,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "dc63c73f-5de9-4712-bef7-f68a9d4df1dd")
 		(property "Reference" "D104"
@@ -12321,6 +12574,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C49678"
+			(at 95.25 88.8999 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "554b7962-4938-4f92-8605-4db04f56463f")
 		)
@@ -12420,9 +12684,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "e59690d9-8232-48af-9a10-64b172e7446c")
 		(property "Reference" "D106"
@@ -12579,6 +12843,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C17710"
+			(at 83.82 168.656 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "8a23c085-7f2f-44da-aa06-ee0edbc24f1f")
 		)
@@ -12673,6 +12948,17 @@
 		)
 		(property "Hersteller" "Samsung Electro-Mechanics"
 			(at 31.75 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C13585"
+			(at 32.004 91.694 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12785,6 +13071,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C12891"
+			(at 151.892 99.314 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "b9011225-997c-4d92-a3ad-13cc92afc7c4")
 		)
@@ -12795,6 +13092,110 @@
 			(project "CamperPilot Core"
 				(path "/61c43c18-720a-4ca1-821c-7025a697bbcb"
 					(reference "C109")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 50.8 102.87 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ed2d7e42-df89-4dd0-b9f8-e5c2d7caec10")
+		(property "Reference" "R111"
+			(at 53.34 101.5999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "150k"
+			(at 53.34 104.1399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 49.022 102.87 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C17470.pdf"
+			(at 50.8 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 50.8 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Artikelnummer" "0805W8F1503T5E"
+			(at 50.8 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Hersteller" "UNI-ROYAL"
+			(at 50.8 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d923c98d-bca6-4031-8fef-0e319e6ca715")
+		)
+		(pin "2"
+			(uuid "68414472-748f-48c3-b60f-fd126f0a33c4")
+		)
+		(instances
+			(project "CamperPilot Core"
+				(path "/61c43c18-720a-4ca1-821c-7025a697bbcb"
+					(reference "R111")
 					(unit 1)
 				)
 			)
@@ -13043,6 +13444,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C845077"
+			(at 105.41 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "fedb8c66-27c5-4c31-b0fa-4bc17b235bd4")
 		)
@@ -13138,6 +13550,17 @@
 		)
 		(property "Hersteller" "UNI-ROYAL"
 			(at 85.09 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17475"
+			(at 87.63 110.4899 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

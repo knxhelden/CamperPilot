@@ -4557,6 +4557,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C404012"
+			(at 167.64 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9c16f9f4-d113-4cf4-8153-06654b2d00e3")
 		)
@@ -4737,9 +4748,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "13b2dcad-86db-45ee-aab1-9899ca2c9608")
 		(property "Reference" "J204"
@@ -4895,6 +4906,17 @@
 		)
 		(property "Artikelnummer" "0805W8F1002T5E"
 			(at 179.07 63.5 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17414"
+			(at 174.752 62.484 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5320,6 +5342,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C23630"
+			(at 113.03 101.5999 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "43c04cd9-a968-470e-85a6-d81c395b9eb8")
 		)
@@ -5341,9 +5374,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3ad6a9d5-4500-4de0-89fa-815aebb99adf")
@@ -5413,6 +5446,17 @@
 		)
 		(property "Hersteller" "LXWCONN"
 			(at 246.38 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C53202172"
+			(at 247.65 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5777,6 +5821,17 @@
 		)
 		(property "Hersteller" "TDK InvenSense"
 			(at 41.91 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C3288646"
+			(at 71.9933 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6159,6 +6214,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C49678"
+			(at 25.908 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "38aae95f-bbe1-4a99-8d7e-78076e4b751c")
 		)
@@ -6336,9 +6402,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "75ba7a66-a9ea-4ec8-8a1e-24cf495ccb31")
@@ -6410,6 +6476,17 @@
 		)
 		(property "Hersteller" "LXWCONN"
 			(at 237.49 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C53055672"
+			(at 238.76 54.6099 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6597,7 +6674,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "94405d11-f895-4f6a-9198-8d6fef0f9551")
 		(property "Reference" "J205"
@@ -6784,6 +6861,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C2671345"
+			(at 201.93 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7342c0cc-009d-4b70-a413-c3be9537b77b")
 		)
@@ -6825,7 +6913,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a5e70cc9-a818-4ab5-a34e-54bb907d15c0")
@@ -7169,6 +7257,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C17557"
+			(at 45.72 164.084 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "92be7a00-4033-4b62-930e-54e5723a0629")
 		)
@@ -7263,6 +7362,17 @@
 		)
 		(property "Hersteller" "UNI-ROYAL"
 			(at 53.34 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17673"
+			(at 54.864 156.464 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7367,6 +7477,17 @@
 		)
 		(property "Hersteller" "YAGEO"
 			(at 92.71 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C49678"
+			(at 96.52 101.5999 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7546,6 +7667,17 @@
 		)
 		(property "Artikelnummer" "CC0805KRX7R9BB104"
 			(at 223.52 38.1 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C49678"
+			(at 223.52 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7736,6 +7868,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C57112"
+			(at 58.42 113.0299 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "b744bf07-837c-4774-a1cf-95e9680df8b3")
 		)
@@ -7834,9 +7977,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "db7f6054-345d-45c1-a2e5-53a872029764")
 		(property "Reference" "F202"
@@ -8076,6 +8219,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C17437"
+			(at 233.68 62.2299 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "389843be-30cf-4f25-8e5e-377fdb7b554a")
 		)
@@ -8097,9 +8251,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "f56882f3-06f2-4a27-a852-b0b0a72c9eec")
 		(property "Reference" "F201"

@@ -1,0 +1,272 @@
+NET DIFFERENCES [('unconnected-(J102-SCLK_SPI0{slash}GPIO11-Pad23)', [], [('J102', '23')]), ('unconnected-(J102-MISO_SPI0{slash}GPIO09-Pad21)', [], [('J102', '21')]), ('unconnected-(J102-GPCLK0/GPIO04-Pad7)', [('J102', '7')], []), ('unconnected-(J102-ID_SC_I2C0/GPIO01-Pad28)', [('J102', '28')], []), ('unconnected-(J102-ID_SC_I2C0{slash}GPIO01-Pad28)', [], [('J102', '28')]), ('unconnected-(J102-ID_SD_I2C0/GPIO00-Pad27)', [('J102', '27')], []), ('unconnected-(J102-GPCLK2/GPIO06-Pad31)', [('J102', '31')], []), ('unconnected-(J102-MOSI_SPI0/GPIO10-Pad19)', [('J102', '19')], []), ('unconnected-(J102-GPIO25/SDIO_DAT1-Pad22)', [('J102', '22')], []), ('unconnected-(J102-GPIO18/SPI1_~{CE0}/PCM_CLK/PWM0-Pad12)', [('J102', '12')], []), ('unconnected-(J102-~{CE0}_SPI0/GPIO08-Pad24)', [('J102', '24')], []), ('unconnected-(J102-GPCLK1{slash}GPIO05-Pad29)', [], [('J102', '29')]), ('unconnected-(J102-GPCLK0{slash}GPIO04-Pad7)', [], [('J102', '7')]), ('unconnected-(J102-ID_SD_I2C0{slash}GPIO00-Pad27)', [], [('J102', '27')]), ('unconnected-(J102-~{CE0}_SPI0{slash}GPIO08-Pad24)', [], [('J102', '24')]), ('unconnected-(J102-GPCLK1/GPIO05-Pad29)', [('J102', '29')], []), ('unconnected-(J102-GPIO18{slash}SPI1_~{CE0}{slash}PCM_CLK{slash}PWM0-Pad12)', [], [('J102', '12')]), ('unconnected-(J102-GPIO25{slash}SDIO_DAT1-Pad22)', [], [('J102', '22')]), ('unconnected-(J102-MISO_SPI0/GPIO09-Pad21)', [('J102', '21')], []), ('unconnected-(J102-GPIO14{slash}UART_TXD-Pad8)', [], [('J102', '8')]), ('unconnected-(J102-GPIO14/UART_TXD-Pad8)', [('J102', '8')], []), ('unconnected-(J102-GPCLK2{slash}GPIO06-Pad31)', [], [('J102', '31')]), ('unconnected-(J102-~{CE1}_SPI0{slash}GPIO07-Pad26)', [], [('J102', '26')]), ('unconnected-(J102-~{CE1}_SPI0/GPIO07-Pad26)', [('J102', '26')], []), ('unconnected-(J102-SCLK_SPI0/GPIO11-Pad23)', [('J102', '23')], []), ('unconnected-(J102-MOSI_SPI0{slash}GPIO10-Pad19)', [], [('J102', '19')])]
+REF DIFFERENCES [] ['G***']
+CPL CHANGES (raw footprint origin; THT centroid offsets may be intentional)
+C101 (0.0, 0.0) angle 90.0 90.0 package C_1206_3216Metric C_1206_3216Metric
+C102 (1.75, 0.0) angle 180.0 180.0 package CP_Radial_D8.0mm_P3.50mm CP_Radial_D8.0mm_P3.50mm
+C103 (0.0, 0.0) angle 90.0 90.0 package C_0805_2012Metric C_0805_2012Metric
+C104 (0.0, 0.0) angle 180.0 180.0 package C_1206_3216Metric C_1206_3216Metric
+C105 (0.0, 0.0) angle 180.0 180.0 package C_1206_3216Metric C_1206_3216Metric
+C106 (0.0, 0.0) angle 180.0 180.0 package C_0805_2012Metric C_0805_2012Metric
+C108 (0.0, 2.159) angle 0.0 0.0 package C_1206_3216Metric C_1206_3216Metric
+C109 (0.0, 0.0) angle 90.0 90.0 package C_1206_3216Metric C_1206_3216Metric
+C110 (0.0, 0.0) angle 90.0 90.0 package C_1206_3216Metric C_1206_3216Metric
+C112 (0.0, 0.0) angle 0.0 0.0 package C_0402_1005Metric C_0402_1005Metric
+C113 (0.0, 0.0) angle 0.0 0.0 package C_0603_1608Metric C_0603_1608Metric
+C201 (0.0, 0.0) angle -90.0 -90.0 package C_0805_2012Metric C_0805_2012Metric
+C202 (0.0, 0.0) angle -90.0 -90.0 package C_0805_2012Metric C_0805_2012Metric
+C203 (0.0, 0.0) angle -90.0 -90.0 package C_0603_1608Metric C_0603_1608Metric
+C204 (0.0, 0.0) angle -90.0 -90.0 package C_0603_1608Metric C_0603_1608Metric
+C205 (0.0, 0.0) angle -90.0 -90.0 package C_0805_2012Metric C_0805_2012Metric
+C301 (0.0, 0.0) angle 180.0 180.0 package C_0805_2012Metric C_0805_2012Metric
+C302 (0.0, 0.0) angle 180.0 180.0 package C_0805_2012Metric C_0805_2012Metric
+C303 (0.0, 0.0) angle 180.0 180.0 package C_0805_2012Metric C_0805_2012Metric
+C304 (0.0, 0.0) angle 180.0 180.0 package C_0805_2012Metric C_0805_2012Metric
+D101 (0.0, 0.0) angle 0.0 0.0 package D_SOD-123F D_SOD-123
+D102 (0.0, 0.0) angle 0.0 0.0 package D_Toshiba_US2H_CUHZ30V D_Toshiba_US2H_CUHZ30V
+D103 (0.0, 0.0) angle 0.0 0.0 package D_SMC D_SMC
+D104 (-1.27, 0.0) angle 0.0 0.0 package LED_D3.0mm LED_D3.0mm
+D105 (-1.27, 0.0) angle 0.0 0.0 package LED_D3.0mm LED_D3.0mm
+D106 (-1.27, 0.0) angle 0.0 0.0 package LED_D3.0mm LED_D3.0mm
+D107 (-1.27, 0.0) angle 0.0 0.0 package LED_D3.0mm LED_D3.0mm
+D201 (0.0, 0.0) angle 90.0 90.0 package SOT95P230X117-3N SOT-23
+D301 (0.0, 0.0) angle 0.0 0.0 package D_SOD-123 D_SOD-123
+D302 (0.0, 0.0) angle 0.0 0.0 package D_SOD-123 D_SOD-123
+D303 (1.27, 0.0) angle 180.0 180.0 package LED_D3.0mm LED_D3.0mm
+D304 (1.27, 0.0) angle 180.0 180.0 package LED_D3.0mm LED_D3.0mm
+D305 (0.0, 0.0) angle 0.0 0.0 package D_SOD-123 D_SOD-123
+D306 (0.0, 0.0) angle 0.0 0.0 package D_SOD-123 D_SOD-123
+D307 (1.27, 0.0) angle 180.0 180.0 package LED_D3.0mm LED_D3.0mm
+D308 (1.27, 0.0) angle 180.0 180.0 package LED_D3.0mm LED_D3.0mm
+F101 (0.0, -11.3) angle 90.0 90.0 package Fuseholder_Cylinder-5x20mm_Stelvio-Kontek_PTF78_Horizontal_Open Fuseholder_Cylinder-5x20mm_Stelvio-Kontek_PTF78_Horizontal_Open
+F201 (0.0, -11.3) angle 90.0 90.0 package Fuseholder_Cylinder-5x20mm_Stelvio-Kontek_PTF78_Horizontal_Open Fuseholder_Cylinder-5x20mm_Stelvio-Kontek_PTF78_Horizontal_Open
+F202 (0.0, -11.3) angle 90.0 90.0 package Fuseholder_Cylinder-5x20mm_Stelvio-Kontek_PTF78_Horizontal_Open Fuseholder_Cylinder-5x20mm_Stelvio-Kontek_PTF78_Horizontal_Open
+FB101 (0.0, 0.0) angle -90.0 -90.0 package L_0805_2012Metric L_0805_2012Metric
+FL101 (0.0, 0.0) angle 90.0 90.0 package L_CommonModeChoke_Murata_DLW5BTMxxxSQ2x_5x5mm L_CommonModeChoke_Murata_DLW5BTMxxxSQ2x_5x5mm
+H101 (0.0, 0.0) angle 0.0 0.0 package MountingHole_3.2mm_M3 MountingHole_3.2mm_M3
+H102 (0.0, 0.0) angle 0.0 0.0 package MountingHole_3.2mm_M3 MountingHole_3.2mm_M3
+H103 (0.0, 0.0) angle 0.0 0.0 package MountingHole_3.2mm_M3 MountingHole_3.2mm_M3
+H104 (0.0, 0.0) angle 0.0 0.0 package MountingHole_3.2mm_M3 MountingHole_3.2mm_M3
+IC201 (0.0, 0.0) angle 90.0 90.0 package SOIC127P600X175-8N SOIC-8_3.9x4.9mm_P1.27mm
+IC202 (0.0, 0.0) angle 0.0 0.0 package ICM42670P LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y
+J101 (-2.54, 0.0) angle 0.0 0.0 package PhoenixContact_MSTBA_2,5_2-G-5,08_1x02_P5.08mm_Horizontal PhoenixContact_MSTBA_2,5_2-G-5,08_1x02_P5.08mm_Horizontal
+J102 (28.0, 32.5) angle -90.0 -90.0 package Raspberry Pi 4 Raspberry Pi 4
+J201 (0.0, -1.27) angle 180.0 180.0 package PinHeader_1x02_P2.54mm_Vertical PinHeader_1x02_P2.54mm_Vertical
+J202 (7.5, 0.0) angle 180.0 180.0 package PhoenixContact_MSTBA_2,5_4-G_1x04_P5.00mm_Horizontal PhoenixContact_MSTBA_2,5_4-G_1x04_P5.00mm_Horizontal
+J203 (-1.27, -5.08) angle 180.0 180.0 package PinHeader_2x05_P2.54mm_Vertical PinSocket_2x05_P2.54mm_Vertical
+J204 (3.75, 0.0) angle 180.0 180.0 package JST_XH_S4B-XH-A-1_1x04_P2.50mm_Horizontal JST_XH_S4B-XH-A-1_1x04_P2.50mm_Horizontal
+J205 (-5.08, 0.0) angle 0.0 0.0 package PhoenixContact_MSTBA_2,5_3-G-5,08_1x03_P5.08mm_Horizontal PhoenixContact_MSTBA_2,5_3-G-5,08_1x03_P5.08mm_Horizontal
+J301 (2.54, 0.0) angle 180.0 180.0 package PhoenixContact_MSTBA_2,5_2-G-5,08_1x02_P5.08mm_Horizontal PhoenixContact_MSTBA_2,5_2-G-5,08_1x02_P5.08mm_Horizontal
+J302 (5.08, 0.0) angle 180.0 180.0 package PhoenixContact_MSTBA_2,5_3-G-5,08_1x03_P5.08mm_Horizontal PhoenixContact_MSTBA_2,5_3-G-5,08_1x03_P5.08mm_Horizontal
+J303 (5.08, 0.0) angle 180.0 180.0 package PhoenixContact_MSTBA_2,5_3-G-5,08_1x03_P5.08mm_Horizontal PhoenixContact_MSTBA_2,5_3-G-5,08_1x03_P5.08mm_Horizontal
+J304 (5.08, 0.0) angle 180.0 180.0 package PhoenixContact_MSTBA_2,5_3-G-5,08_1x03_P5.08mm_Horizontal PhoenixContact_MSTBA_2,5_3-G-5,08_1x03_P5.08mm_Horizontal
+K301 (0.0, -7.1) angle 180.0 180.0 package Relay_SPDT_Omron-G5LE-1 Relay_SPDT_Omron-G5LE-1
+K302 (0.0, -7.1) angle 180.0 180.0 package Relay_SPDT_Omron-G5LE-1 Relay_SPDT_Omron-G5LE-1
+K303 (0.0, -7.1) angle 180.0 180.0 package Relay_SPDT_Omron-G5LE-1 Relay_SPDT_Omron-G5LE-1
+K304 (0.0, -7.1) angle 180.0 180.0 package Relay_SPDT_Omron-G5LE-1 Relay_SPDT_Omron-G5LE-1
+L101 (0.0, 0.0) angle 90.0 90.0 package WE-LHMI_104048 INDPM108102X400N
+Q101 (0.0, -0.84) angle -90.0 -90.0 package TO-252-2 TO-252-2
+Q301 (0.0, 0.0) angle 270.0 0.0 package SOT-23 SOT-23
+Q302 (0.0, 0.0) angle 270.0 0.0 package SOT-23 SOT-23
+Q303 (0.0, 0.0) angle 270.0 0.0 package SOT-23 SOT-23
+Q304 (0.0, 0.0) angle 270.0 0.0 package SOT-23 SOT-23
+R101 (0.0, 0.0) angle 90.0 90.0 package R_0805_2012Metric R_0805_2012Metric
+R102 (0.0, 0.0) angle 0.0 0.0 package R_0805_2012Metric R_0805_2012Metric
+R103 (0.0, 0.0) angle 0.0 0.0 package R_0805_2012Metric R_0805_2012Metric
+R104 (0.0, 0.0) angle 0.0 0.0 package R_0805_2012Metric R_0805_2012Metric
+R105 (0.0, 0.0) angle -90.0 -90.0 package R_0805_2012Metric R_0805_2012Metric
+R106 (0.0, 0.0) angle -90.0 -90.0 package R_0805_2012Metric R_0805_2012Metric
+R107 (0.0, 0.0) angle 90.0 90.0 package R_0805_2012Metric R_0805_2012Metric
+R108 (0.0, 0.0) angle 90.0 90.0 package R_0805_2012Metric R_0805_2012Metric
+R109 (0.0, 0.0) angle 90.0 90.0 package R_0805_2012Metric R_0805_2012Metric
+R201 (0.0, 0.0) angle 90.0 90.0 package R_0805_2012Metric R_0805_2012Metric
+R202 (0.0, 0.0) angle 0.0 0.0 package R_0805_2012Metric R_0805_2012Metric
+R203 (0.0, 0.0) angle 0.0 0.0 package R_0805_2012Metric R_0805_2012Metric
+R204 (0.0, 0.0) angle 180.0 180.0 package R_0805_2012Metric R_0805_2012Metric
+R301 (0.0, 0.0) angle 0.0 0.0 package R_0805_2012Metric R_0805_2012Metric
+R302 (0.0, 0.0) angle 0.0 0.0 package R_0805_2012Metric R_0805_2012Metric
+R303 (0.0, 0.0) angle 180.0 180.0 package R_0805_2012Metric R_0805_2012Metric
+R304 (0.0, 0.0) angle 180.0 180.0 package R_0805_2012Metric R_0805_2012Metric
+R305 (0.0, 0.0) angle 0.0 0.0 package R_0805_2012Metric R_0805_2012Metric
+R306 (0.0, 0.0) angle 0.0 0.0 package R_0805_2012Metric R_0805_2012Metric
+R307 (0.0, 0.0) angle 0.0 0.0 package R_0805_2012Metric R_0805_2012Metric
+R308 (0.0, 0.0) angle 0.0 0.0 package R_0805_2012Metric R_0805_2012Metric
+R309 (0.0, 0.0) angle 180.0 180.0 package R_0805_2012Metric R_0805_2012Metric
+R310 (0.0, 0.0) angle 180.0 180.0 package R_0805_2012Metric R_0805_2012Metric
+R311 (0.0, 0.0) angle 0.0 0.0 package R_0805_2012Metric R_0805_2012Metric
+R312 (0.0, 0.0) angle 0.0 0.0 package R_0805_2012Metric R_0805_2012Metric
+TP101 (0.0, 0.0) angle 0.0 0.0 package TestPoint_Pad_2.0x2.0mm TestPoint_Pad_2.0x2.0mm
+TP102 (0.0, 0.0) angle 0.0 0.0 package TestPoint_Pad_2.0x2.0mm TestPoint_Pad_2.0x2.0mm
+TP103 (0.0, 0.0) angle 0.0 0.0 package TestPoint_Pad_2.0x2.0mm TestPoint_Pad_2.0x2.0mm
+TP104 (0.0, 0.0) angle 0.0 0.0 package TestPoint_Pad_2.0x2.0mm TestPoint_Pad_2.0x2.0mm
+U101 (0.0, 0.0) angle 90.0 90.0 package AP64501QSP-13 AP64501QSP-13
+COMPONENTS AND NETS
+C101 10uF Capacitor_SMD:C_1206_3216Metric PCB VALUE 10µF/50V [('GND', ['2']), ('Net-(Q101-D)', ['1'])]
+C102 100uF Capacitor_THT:CP_Radial_D8.0mm_P3.50mm PCB VALUE 100µF [('GND', ['2']), ('VPP', ['1'])]
+C103 100nF Capacitor_SMD:C_0805_2012Metric PCB VALUE 100nF [('Net-(U101-BST)', ['1']), ('Net-(U101-SW)', ['2'])]
+C104 10uF Capacitor_SMD:C_1206_3216Metric PCB VALUE 10µF/50V [('GND', ['2']), ('VPP', ['1'])]
+C105 10uF Capacitor_SMD:C_1206_3216Metric PCB VALUE 10µF/50V [('GND', ['2']), ('VPP', ['1'])]
+C106 100nF Capacitor_SMD:C_0805_2012Metric PCB VALUE 100nF [('GND', ['2']), ('VPP', ['1'])]
+C107 C Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder PCB VALUE C [('Net-(C107-Pad1)', ['1']), ('Net-(U101-FB)', ['2'])]
+C108 22uF Capacitor_SMD:C_1206_3216Metric PCB VALUE 22µF [('GND', ['2']), ('Net-(C107-Pad1)', ['1'])]
+C109 22uF Capacitor_SMD:C_1206_3216Metric PCB VALUE 22µF [('GND', ['2']), ('Net-(C107-Pad1)', ['1'])]
+C110 22uF Capacitor_SMD:C_1206_3216Metric PCB VALUE 22µF [('GND', ['2']), ('Net-(C107-Pad1)', ['1'])]
+C111 10nF Capacitor_SMD:C_0805_2012Metric PCB VALUE 10nF [('GND', ['2']), ('Net-(U101-SS)', ['1'])]
+C112 33pF Capacitor_SMD:C_0402_1005Metric PCB VALUE 33pF [('GND', ['2']), ('Net-(U101-COMP)', ['1'])]
+C113 2.7nF Capacitor_SMD:C_0603_1608Metric PCB VALUE 2.7nF [('GND', ['2']), ('Net-(C113-Pad1)', ['1'])]
+D101 BZT52C12 Diode_SMD:D_SOD-123 PCB VALUE BZT52C12 [('Net-(D101-A)', ['2']), ('VPP', ['1'])]
+D102 CUHZ30V,H3F KNX_Helden:D_Toshiba_US2H_CUHZ30V PCB VALUE CUHZ30V,H3F [('GND', ['2']), ('VPP', ['1'])]
+D103 TPSMC18CA-VR Diode_SMD:D_SMC PCB VALUE TPSMC18CA-VR [('+BAT', ['1']), ('-BAT', ['2'])]
+D104 POWER LED_THT:LED_D3.0mm PCB VALUE POWER [('GND', ['1']), ('Net-(D104-A)', ['2'])]
+D105 RUN LED_THT:LED_D3.0mm PCB VALUE RUN [('GND', ['1']), ('Net-(D105-A)', ['2'])]
+D106 ALARM LED_THT:LED_D3.0mm PCB VALUE ALARM [('GND', ['1']), ('Net-(D106-A)', ['2'])]
+D107 ERROR LED_THT:LED_D3.0mm PCB VALUE ERROR [('GND', ['1']), ('Net-(D107-A)', ['2'])]
+F101 3A Fuse:Fuseholder_Cylinder-5x20mm_Stelvio-Kontek_PTF78_Horizontal_Open PCB VALUE 3A [('+BAT', ['2']), ('Net-(J101-Pin_1)', ['1'])]
+FB101 MPZ2012S300AT000 Inductor_SMD:L_0805_2012Metric PCB VALUE MPZ2012S300AT000 [('+5V', ['1']), ('Net-(C107-Pad1)', ['2'])]
+FL101 DLW5BTM501SQ2L Inductor_SMD:L_CommonModeChoke_Murata_DLW5BTMxxxSQ2x_5x5mm PCB VALUE DLW5BTM501SQ2L [('+BAT', ['1']), ('-BAT', ['4']), ('GND', ['3']), ('Net-(Q101-D)', ['2'])]
+H101 M3 MountingHole:MountingHole_3.2mm_M3 PCB VALUE M3 []
+H102 M3 MountingHole:MountingHole_3.2mm_M3 PCB VALUE M3 []
+H103 M3 MountingHole:MountingHole_3.2mm_M3 PCB VALUE M3 []
+H104 M3 MountingHole:MountingHole_3.2mm_M3 PCB VALUE M3 []
+J101 Battery Connector_Phoenix_MSTB:PhoenixContact_MSTBA_2,5_2-G-5,08_1x02_P5.08mm_Horizontal PCB VALUE Battery [('-BAT', ['2']), ('Net-(J101-Pin_1)', ['1'])]
+J102 Raspberry Pi 4 Model B KNX_Helden:Raspberry Pi 4 PCB VALUE Raspberry Pi 4 Model B [('+3.3V', ['1', '17']), ('+5V', ['2', '4']), ('/GPIO12', ['32']), ('/GPIO13', ['33']), ('/GPIO15', ['10']), ('/GPIO16', ['36']), ('/GPIO17', ['11']), ('/GPIO19', ['35']), ('/GPIO20', ['38']), ('/GPIO21', ['40']), ('/GPIO22', ['15']), ('/GPIO23', ['16']), ('/GPIO24', ['18']), ('/GPIO26', ['37']), ('/GPIO27', ['13']), ('/SCL', ['5']), ('/SDA', ['3']), ('GND', ['14', '20', '25', '30', '34', '39', '6', '9']), ('unconnected-(J102-GPCLK0/GPIO04-Pad7)', ['7']), ('unconnected-(J102-GPCLK1/GPIO05-Pad29)', ['29']), ('unconnected-(J102-GPCLK2/GPIO06-Pad31)', ['31']), ('unconnected-(J102-GPIO14/UART_TXD-Pad8)', ['8']), ('unconnected-(J102-GPIO18/SPI1_~{CE0}/PCM_CLK/PWM0-Pad12)', ['12']), ('unconnected-(J102-GPIO25/SDIO_DAT1-Pad22)', ['22']), ('unconnected-(J102-ID_SC_I2C0/GPIO01-Pad28)', ['28']), ('unconnected-(J102-ID_SD_I2C0/GPIO00-Pad27)', ['27']), ('unconnected-(J102-MISO_SPI0/GPIO09-Pad21)', ['21']), ('unconnected-(J102-MOSI_SPI0/GPIO10-Pad19)', ['19']), ('unconnected-(J102-SCLK_SPI0/GPIO11-Pad23)', ['23']), ('unconnected-(J102-~{CE0}_SPI0/GPIO08-Pad24)', ['24']), ('unconnected-(J102-~{CE1}_SPI0/GPIO07-Pad26)', ['26'])]
+L101 4,7uH CamperPilot:INDPM108102X400N PCB VALUE 4,7µH [('Net-(C107-Pad1)', ['2']), ('Net-(U101-SW)', ['1'])]
+Q101 DMP4051LK3Q-13 Package_TO_SOT_SMD:TO-252-2 PCB VALUE DMP4051LK3Q-13 [('Net-(D101-A)', ['1']), ('Net-(Q101-D)', ['2']), ('VPP', ['3'])]
+R101 2.2k Resistor_SMD:R_0805_2012Metric PCB VALUE 2,2kΩ [('GND', ['2']), ('Net-(D101-A)', ['1'])]
+R102 51k Resistor_SMD:R_0805_2012Metric PCB VALUE 51k [('Net-(C107-Pad1)', ['1']), ('Net-(R102-Pad2)', ['2'])]
+R103 15k Resistor_SMD:R_0805_2012Metric PCB VALUE 15kΩ [('Net-(C113-Pad1)', ['2']), ('Net-(U101-COMP)', ['1'])]
+R104 10k Resistor_SMD:R_0805_2012Metric PCB VALUE 10kΩ [('GND', ['2']), ('Net-(U101-FB)', ['1'])]
+R105 10k Resistor_SMD:R_0805_2012Metric PCB VALUE 10kΩ [('+3.3V', ['2']), ('/GPIO16', ['1'])]
+R106 470Ω Resistor_SMD:R_0805_2012Metric PCB VALUE 470Ω [('+3.3V', ['1']), ('Net-(D104-A)', ['2'])]
+R107 470 Resistor_SMD:R_0805_2012Metric PCB VALUE 470Ω [('/GPIO19', ['1']), ('Net-(D105-A)', ['2'])]
+R108 470 Resistor_SMD:R_0805_2012Metric PCB VALUE 470Ω [('/GPIO20', ['1']), ('Net-(D106-A)', ['2'])]
+R109 470 Resistor_SMD:R_0805_2012Metric PCB VALUE 470Ω [('/GPIO21', ['1']), ('Net-(D107-A)', ['2'])]
+R110 2.7k Resistor_SMD:R_0805_2012Metric PCB VALUE 2.7k [('Net-(R102-Pad2)', ['1']), ('Net-(U101-FB)', ['2'])]
+TP101 VPP TestPoint:TestPoint_Pad_2.0x2.0mm PCB VALUE VPP [('VPP', ['1'])]
+TP102 GND TestPoint:TestPoint_Pad_2.0x2.0mm PCB VALUE GND [('GND', ['1'])]
+TP103 +5V TestPoint:TestPoint_Pad_2.0x2.0mm PCB VALUE +5V [('+5V', ['1'])]
+TP104 +3.3V TestPoint:TestPoint_Pad_2.0x2.0mm PCB VALUE +3.3V [('+3.3V', ['1'])]
+U101 AP64501QSP-13 CamperPilot:AP64501QSP-13 PCB VALUE AP64501QSP-13 [('GND', ['7', '9']), ('Net-(U101-BST)', ['1']), ('Net-(U101-COMP)', ['6']), ('Net-(U101-FB)', ['5']), ('Net-(U101-SS)', ['4']), ('Net-(U101-SW)', ['8']), ('VPP', ['2', '3'])]
+C201 100nF Capacitor_SMD:C_0805_2012Metric PCB VALUE 100nF [('+3.3V', ['2']), ('GND', ['1'])]
+C202 100nF Capacitor_SMD:C_0805_2012Metric PCB VALUE 100nF [('+3.3V', ['1']), ('GND', ['2'])]
+C203 2.2uF Capacitor_SMD:C_0603_1608Metric PCB VALUE 2.2uF [('+3.3V', ['1']), ('GND', ['2'])]
+C204 10nF Capacitor_SMD:C_0603_1608Metric PCB VALUE 10nF [('+3.3V', ['1']), ('GND', ['2'])]
+C205 100nF Capacitor_SMD:C_0805_2012Metric PCB VALUE 100nF [('+3.3V', ['1']), ('GND', ['2'])]
+D201 CDSOT23-SM712 Package_TO_SOT_SMD:SOT-23 PCB VALUE CDSOT23-SM712 [('/Peripherie/RS485_A', ['2']), ('/Peripherie/RS485_B', ['1']), ('GND', ['3'])]
+F201 500mA Fuse:Fuseholder_Cylinder-5x20mm_Stelvio-Kontek_PTF78_Horizontal_Open PCB VALUE 500mA [('Net-(J203-Pin_2)', ['2']), ('VPP', ['1'])]
+F202 500mA Fuse:Fuseholder_Cylinder-5x20mm_Stelvio-Kontek_PTF78_Horizontal_Open PCB VALUE 500mA [('Net-(J202-Pin_1)', ['2']), ('VPP', ['1'])]
+IC201 THVD1410DR Package_SO:SOIC-8_3.9x4.9mm_P1.27mm PCB VALUE THVD1410DR [('+3.3V', ['8']), ('/GPIO12', ['4']), ('/GPIO13', ['1']), ('/GPIO15', ['2', '3']), ('/Peripherie/RS485_A', ['6']), ('/Peripherie/RS485_B', ['7']), ('GND', ['5'])]
+IC202 ICM-42670-P Package_LGA:LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y PCB VALUE ICM-42670-P [('+3.3V', ['12', '5', '8']), ('/GPIO26', ['4']), ('/SCL', ['13']), ('/SDA', ['14']), ('GND', ['1', '10', '11', '6', '7']), ('unconnected-(IC202-INT2-Pad9)', ['9']), ('unconnected-(IC202-RESV_1-Pad2)', ['2']), ('unconnected-(IC202-RESV_2-Pad3)', ['3'])]
+J201 Endpoint Jumper Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical PCB VALUE Endpoint Jumper [('/Peripherie/RS485_B', ['2']), ('Net-(J201-Pin_1)', ['1'])]
+J202 External Connector Connector_Phoenix_MSTB:PhoenixContact_MSTBA_2,5_4-G_1x04_P5.00mm_Horizontal PCB VALUE External Connector [('/Peripherie/RS485_A', ['2']), ('/Peripherie/RS485_B', ['3']), ('GND', ['4']), ('Net-(J202-Pin_1)', ['1'])]
+J203 Internal Connector Connector_PinSocket_2.54mm:PinSocket_2x05_P2.54mm_Vertical PCB VALUE Internal Connector [('+5V', ['6']), ('/GPIO16', ['10']), ('/Peripherie/RS485_A', ['1']), ('/Peripherie/RS485_B', ['4']), ('/SCL', ['7']), ('/SDA', ['8']), ('GND', ['3', '9']), ('Net-(J203-Pin_2)', ['2']), ('unconnected-(J203-Pin_5-Pad5)', ['5'])]
+J204 I2C Extension Connector_JST:JST_XH_S4B-XH-A-1_1x04_P2.50mm_Horizontal PCB VALUE I2C Extension [('+3.3V', ['1']), ('/SCL', ['2']), ('/SDA', ['3']), ('GND', ['4'])]
+J205 AM2301 Connector_Phoenix_MSTB:PhoenixContact_MSTBA_2,5_3-G-5,08_1x03_P5.08mm_Horizontal PCB VALUE AM2301 [('+3.3V', ['1']), ('GND', ['3']), ('Net-(J205-Pin_2)', ['2'])]
+R201 10k Resistor_SMD:R_0805_2012Metric PCB VALUE 10kΩ [('/GPIO15', ['2']), ('GND', ['1'])]
+R202 120 Resistor_SMD:R_0805_2012Metric PCB VALUE 120Ω [('/Peripherie/RS485_A', ['2']), ('Net-(J201-Pin_1)', ['1'])]
+R203 4.7k Resistor_SMD:R_0805_2012Metric PCB VALUE 4,7kΩ [('+3.3V', ['1']), ('Net-(J205-Pin_2)', ['2'])]
+R204 220 Resistor_SMD:R_0805_2012Metric PCB VALUE 220Ω [('/GPIO27', ['1']), ('Net-(J205-Pin_2)', ['2'])]
+C301 1uF Capacitor_SMD:C_0805_2012Metric PCB VALUE 1µF [('+5V', ['1']), ('GND', ['2'])]
+C302 1uF Capacitor_SMD:C_0805_2012Metric PCB VALUE 1µF [('+5V', ['1']), ('GND', ['2'])]
+C303 1uF Capacitor_SMD:C_0805_2012Metric PCB VALUE 1µF [('+5V', ['1']), ('GND', ['2'])]
+C304 1uF Capacitor_SMD:C_0805_2012Metric PCB VALUE 1µF [('+5V', ['1']), ('GND', ['2'])]
+D301 1N4148W Diode_SMD:D_SOD-123 PCB VALUE 1N4148W [('+5V', ['1']), ('Net-(D301-A)', ['2'])]
+D302 1N4148W Diode_SMD:D_SOD-123 PCB VALUE 1N4148W [('+5V', ['1']), ('Net-(D302-A)', ['2'])]
+D303 Green LED LED_THT:LED_D3.0mm PCB VALUE Green LED [('Net-(D301-A)', ['1']), ('Net-(D303-A)', ['2'])]
+D304 Green LED LED_THT:LED_D3.0mm PCB VALUE Green LED [('Net-(D302-A)', ['1']), ('Net-(D304-A)', ['2'])]
+D305 1N4148W Diode_SMD:D_SOD-123 PCB VALUE 1N4148W [('+5V', ['1']), ('Net-(D305-A)', ['2'])]
+D306 1N4148W Diode_SMD:D_SOD-123 PCB VALUE 1N4148W [('+5V', ['1']), ('Net-(D306-A)', ['2'])]
+D307 Green LED LED_THT:LED_D3.0mm PCB VALUE Green LED [('Net-(D305-A)', ['1']), ('Net-(D307-A)', ['2'])]
+D308 Green LED LED_THT:LED_D3.0mm PCB VALUE Green LED [('Net-(D306-A)', ['1']), ('Net-(D308-A)', ['2'])]
+J301 Sirene Connector_Phoenix_MSTB:PhoenixContact_MSTBA_2,5_2-G-5,08_1x02_P5.08mm_Horizontal PCB VALUE Sirene [('Net-(J301-Pin_1)', ['1']), ('Net-(J301-Pin_2)', ['2'])]
+J302 Consumer 1 Connector_Phoenix_MSTB:PhoenixContact_MSTBA_2,5_3-G-5,08_1x03_P5.08mm_Horizontal PCB VALUE Consumer 1 [('Net-(J302-Pin_1)', ['1']), ('Net-(J302-Pin_2)', ['2']), ('Net-(J302-Pin_3)', ['3'])]
+J303 Consumer 2 Connector_Phoenix_MSTB:PhoenixContact_MSTBA_2,5_3-G-5,08_1x03_P5.08mm_Horizontal PCB VALUE Consumer 2 [('Net-(J303-Pin_1)', ['1']), ('Net-(J303-Pin_2)', ['2']), ('Net-(J303-Pin_3)', ['3'])]
+J304 Consumer 3 Connector_Phoenix_MSTB:PhoenixContact_MSTBA_2,5_3-G-5,08_1x03_P5.08mm_Horizontal PCB VALUE Consumer 3 [('Net-(J304-Pin_1)', ['1']), ('Net-(J304-Pin_2)', ['2']), ('Net-(J304-Pin_3)', ['3'])]
+K301 G5LE-14-DC5 Relay_THT:Relay_SPDT_Omron-G5LE-1 PCB VALUE G5LE-14-DC5 [('+5V', ['5']), ('Net-(D301-A)', ['2']), ('Net-(J301-Pin_1)', ['3']), ('Net-(J301-Pin_2)', ['1']), ('unconnected-(K301-Pad4)', ['4'])]
+K302 G5LE-14-DC5 Relay_THT:Relay_SPDT_Omron-G5LE-1 PCB VALUE G5LE-14-DC5 [('+5V', ['5']), ('Net-(D302-A)', ['2']), ('Net-(J302-Pin_1)', ['3']), ('Net-(J302-Pin_2)', ['1']), ('Net-(J302-Pin_3)', ['4'])]
+K303 G5LE-14-DC5 Relay_THT:Relay_SPDT_Omron-G5LE-1 PCB VALUE G5LE-14-DC5 [('+5V', ['5']), ('Net-(D305-A)', ['2']), ('Net-(J303-Pin_1)', ['3']), ('Net-(J303-Pin_2)', ['1']), ('Net-(J303-Pin_3)', ['4'])]
+K304 G5LE-14-DC5 Relay_THT:Relay_SPDT_Omron-G5LE-1 PCB VALUE G5LE-14-DC5 [('+5V', ['5']), ('Net-(D306-A)', ['2']), ('Net-(J304-Pin_1)', ['3']), ('Net-(J304-Pin_2)', ['1']), ('Net-(J304-Pin_3)', ['4'])]
+Q301 AO3400A Package_TO_SOT_SMD:SOT-23 PCB VALUE AO3400A [('GND', ['2']), ('Net-(D301-A)', ['3']), ('Net-(Q301-G)', ['1'])]
+Q302 AO3400A Package_TO_SOT_SMD:SOT-23 PCB VALUE AO3400A [('GND', ['2']), ('Net-(D302-A)', ['3']), ('Net-(Q302-G)', ['1'])]
+Q303 AO3400A Package_TO_SOT_SMD:SOT-23 PCB VALUE AO3400A [('GND', ['2']), ('Net-(D305-A)', ['3']), ('Net-(Q303-G)', ['1'])]
+Q304 AO3400A Package_TO_SOT_SMD:SOT-23 PCB VALUE AO3400A [('GND', ['2']), ('Net-(D306-A)', ['3']), ('Net-(Q304-G)', ['1'])]
+R301 1k Resistor_SMD:R_0805_2012Metric PCB VALUE 1kΩ [('+5V', ['1']), ('Net-(D303-A)', ['2'])]
+R302 1k Resistor_SMD:R_0805_2012Metric PCB VALUE 1kΩ [('+5V', ['1']), ('Net-(D304-A)', ['2'])]
+R303 470 Resistor_SMD:R_0805_2012Metric PCB VALUE 470Ω [('/GPIO17', ['1']), ('Net-(Q301-G)', ['2'])]
+R304 470 Resistor_SMD:R_0805_2012Metric PCB VALUE 470Ω [('/GPIO22', ['1']), ('Net-(Q302-G)', ['2'])]
+R305 10k Resistor_SMD:R_0805_2012Metric PCB VALUE 10kΩ [('GND', ['1']), ('Net-(Q301-G)', ['2'])]
+R306 10k Resistor_SMD:R_0805_2012Metric PCB VALUE 10kΩ [('GND', ['1']), ('Net-(Q302-G)', ['2'])]
+R307 1k Resistor_SMD:R_0805_2012Metric PCB VALUE 1kΩ [('+5V', ['1']), ('Net-(D307-A)', ['2'])]
+R308 1k Resistor_SMD:R_0805_2012Metric PCB VALUE 1kΩ [('+5V', ['1']), ('Net-(D308-A)', ['2'])]
+R309 470 Resistor_SMD:R_0805_2012Metric PCB VALUE 470Ω [('/GPIO23', ['1']), ('Net-(Q303-G)', ['2'])]
+R310 470 Resistor_SMD:R_0805_2012Metric PCB VALUE 470Ω [('/GPIO24', ['1']), ('Net-(Q304-G)', ['2'])]
+R311 10k Resistor_SMD:R_0805_2012Metric PCB VALUE 10kΩ [('GND', ['1']), ('Net-(Q303-G)', ['2'])]
+R312 10k Resistor_SMD:R_0805_2012Metric PCB VALUE 10kΩ [('GND', ['1']), ('Net-(Q304-G)', ['2'])]
+TRACK WIDTHS
+Net-(J301-Pin_2) {3.0: 5}
+Net-(D301-A) {0.4: 13}
+Net-(J301-Pin_1) {3.0: 3}
++5V {1.5: 28, 0.4: 32}
+GND {0.6: 1, 0.4: 2, 0.3: 8}
+Net-(Q301-G) {0.4: 4}
+/GPIO17 {0.4: 8}
++3.3V {0.4: 42, 0.3: 14}
+Net-(J205-Pin_2) {0.4: 8}
+Net-(U101-SW) {1.5: 6}
+Net-(C107-Pad1) {1.5: 8, 0.4: 3}
+Net-(U101-COMP) {0.4: 6}
+VPP {1.5: 31}
+/GPIO23 {0.4: 6}
+Net-(Q303-G) {0.4: 4}
+Net-(D303-A) {0.4: 6}
+Net-(Q302-G) {0.4: 4}
+Net-(D302-A) {0.4: 9}
+/GPIO22 {0.4: 5}
+Net-(R102-Pad2) {0.4: 2}
+/GPIO19 {0.4: 4}
+Net-(D105-A) {0.4: 2}
+Net-(D304-A) {0.4: 1}
+Net-(D307-A) {0.4: 1}
+Net-(J202-Pin_1) {1.5: 3}
+Net-(J304-Pin_1) {3.0: 3}
+Net-(J304-Pin_2) {3.0: 3}
+Net-(J304-Pin_3) {3.0: 3}
+/GPIO16 {0.4: 9}
+Net-(C113-Pad1) {0.4: 1}
+Net-(D101-A) {0.4: 5}
++BAT {1.5: 5}
+Net-(Q101-D) {1.5: 5}
+-BAT {1.5: 7}
+Net-(J302-Pin_2) {3.0: 3}
+Net-(J302-Pin_1) {3.0: 3}
+Net-(J302-Pin_3) {3.0: 3}
+Net-(J203-Pin_2) {1.5: 5}
+/GPIO26 {0.3: 8}
+/SCL {0.4: 20, 0.3: 2}
+/SDA {0.4: 27, 0.3: 5}
+Net-(J101-Pin_1) {1.5: 3}
+Net-(U101-FB) {0.4: 9}
+Net-(U101-BST) {1.5: 3}
+/GPIO27 {0.4: 9}
+Net-(D305-A) {0.4: 8}
+/GPIO24 {0.4: 4}
+Net-(Q304-G) {0.4: 4}
+Net-(D104-A) {0.4: 2}
+/GPIO21 {0.4: 3}
+Net-(D107-A) {0.4: 2}
+Net-(D306-A) {0.4: 8}
+Net-(J303-Pin_1) {3.0: 3}
+Net-(J303-Pin_2) {3.0: 3}
+Net-(J303-Pin_3) {3.0: 3}
+/Peripherie/RS485_A {0.4: 17}
+/Peripherie/RS485_B {0.4: 17}
+Net-(J201-Pin_1) {0.4: 2}
+Net-(U101-SS) {0.4: 2}
+Net-(D308-A) {0.4: 1}
+/GPIO20 {0.4: 6}
+Net-(D106-A) {0.4: 2}
+/GPIO15 {0.4: 14}
+/GPIO12 {0.4: 7}
+/GPIO13 {0.4: 8}
+BOM LCSC missing 48 of 64
+BOM populated refs 46
+ZIP [('CamperPilot Core-CuBottom.gbr', (2026, 11, 26, 18, 11, 54)), ('CamperPilot Core-CuTop.gbr', (2026, 11, 26, 18, 11, 54)), ('CamperPilot Core-EdgeCuts.gbr', (2026, 11, 26, 18, 11, 54)), ('CamperPilot Core-MaskBottom.gbr', (2026, 11, 26, 18, 11, 54)), ('CamperPilot Core-MaskTop.gbr', (2026, 11, 26, 18, 11, 54)), ('CamperPilot Core-NPTH-drl_map.pdf', (2026, 11, 26, 18, 11, 54)), ('CamperPilot Core-NPTH.drl', (2026, 11, 26, 18, 11, 54)), ('CamperPilot Core-PasteBottom.gbr', (2026, 11, 26, 18, 11, 54)), ('CamperPilot Core-PasteTop.gbr', (2026, 11, 26, 18, 11, 54)), ('CamperPilot Core-PTH-drl_map.pdf', (2026, 11, 26, 18, 11, 54)), ('CamperPilot Core-PTH.drl', (2026, 11, 26, 18, 11, 54)), ('CamperPilot Core-SilkBottom.gbr', (2026, 11, 26, 18, 11, 54)), ('CamperPilot Core-SilkTop.gbr', (2026, 11, 26, 18, 11, 54))]

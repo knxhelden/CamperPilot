@@ -1,6 +1,6 @@
 {
   "board": {
-    "active_layer": 0,
+    "active_layer": 5,
     "active_layer_preset": "",
     "auto_track_width": true,
     "hidden_netclasses": [],
@@ -34,6 +34,7 @@
       "footprint_text",
       "footprint_anchors",
       "ratsnest",
+      "grid",
       "footprints_front",
       "footprints_back",
       "footprint_values",
@@ -76,8 +77,6 @@
       false,
       false,
       false,
-      false,
-      false,
       false
     ],
     "col_order": [
@@ -90,23 +89,19 @@
       6,
       7,
       8,
-      9,
-      10,
-      11
+      9
     ],
     "col_widths": [
-      130,
-      118,
-      84,
+      162,
+      147,
+      91,
       72,
-      73,
+      91,
       100,
-      73,
+      91,
       76,
-      73,
-      73,
-      73,
-      73
+      91,
+      91
     ],
     "custom_group_rules": [],
     "expanded_rows": [],
