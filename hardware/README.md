@@ -4,6 +4,23 @@ CamperPilot consists of a central Core and distributed wireless Nodes.
 
 ## Core
 
+### Project files
+
+- [`core/schematics/`](core/schematics/): KiCad project and manufacturing exports.
+- [`core/reviews/pcb/`](core/reviews/pcb/): PCB review reports, netlist snapshots, images and helper scripts.
+- [`core/reviews/production-review/`](core/reviews/production-review/): production review snapshots, board renders and component reference material.
+- [`core/reviews/independent-review/`](core/reviews/independent-review/): additional schematic, BOM, placement and manufacturing-export checks (formerly `outputs/production-review/`).
+
+Review files document earlier design states; filenames such as `final` or `latest`
+do not establish that a report matches the current board or the submitted order.
+The Python helper requires KiCad's `pcbnew` module and compares the current board
+with the saved netlist. Both helpers resolve their review files relative to the
+script location; generated images stay in the review folder.
+The other review scripts also resolve project inputs relative to their location.
+`independent-review/shopping.py` additionally requires the assembly-order spreadsheet
+at its configured local Downloads path. Saved reports are historical snapshots;
+moving these folders does not rerun or certify the hardware checks.
+
 - Raspberry Pi running openHAB.
 - Central configuration, automation and visualization.
 - BLE communication with Nodes.
