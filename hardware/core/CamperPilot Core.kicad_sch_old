@@ -11738,6 +11738,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C17575"
+			(at 53.34 110.4899 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Artikelnummer" "0805W8F2402T5E"
 			(at 50.8 111.76 0)
 			(hide yes)
@@ -11831,6 +11842,17 @@
 		)
 		(property "Description" ""
 			(at 68.58 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2070920"
+			(at 68.58 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12873,6 +12895,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 50.8 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17470"
+			(at 53.34 101.5999 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
