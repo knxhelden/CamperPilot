@@ -4647,12 +4647,6 @@
 		(uuid "27d79045-e6e9-4cee-9910-c0d717d62b0a")
 	)
 	(junction
-		(at 259.08 123.19)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3980866d-372c-4e46-b834-55dd4bf35bfa")
-	)
-	(junction
 		(at 50.8 116.84)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4813,6 +4807,10 @@
 	(no_connect
 		(at 252.73 81.28)
 		(uuid "55b75dd1-8c54-4c95-a972-d3ab4da2b99d")
+	)
+	(no_connect
+		(at 186.69 55.88)
+		(uuid "7332f362-4bbf-4eae-ba6e-f51ed0de708e")
 	)
 	(no_connect
 		(at 252.73 73.66)
@@ -5166,16 +5164,6 @@
 	)
 	(wire
 		(pts
-			(xy 270.51 130.81) (xy 275.59 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2e603ffe-8bdc-42f9-9926-38645ce2cf62")
-	)
-	(wire
-		(pts
 			(xy 82.55 40.64) (xy 82.55 44.45)
 		)
 		(stroke
@@ -5353,16 +5341,6 @@
 			(type default)
 		)
 		(uuid "4556b918-1958-47c2-b587-04684c80fb7f")
-	)
-	(wire
-		(pts
-			(xy 259.08 130.81) (xy 262.89 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "46510321-256a-4d68-adc1-41e799f2ed5e")
 	)
 	(wire
 		(pts
@@ -5573,16 +5551,6 @@
 			(type default)
 		)
 		(uuid "64c38517-c0ee-4a73-a546-5cdd52063a10")
-	)
-	(wire
-		(pts
-			(xy 256.54 123.19) (xy 259.08 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "65bb61d2-814f-4f69-b71d-689075e29f92")
 	)
 	(wire
 		(pts
@@ -5843,16 +5811,6 @@
 			(type default)
 		)
 		(uuid "84831d4a-7947-4fa9-b27b-fcf0f42449f2")
-	)
-	(wire
-		(pts
-			(xy 259.08 123.19) (xy 259.08 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "86dda4d1-b333-4822-a66e-028d8ba66131")
 	)
 	(wire
 		(pts
@@ -6466,16 +6424,6 @@
 	)
 	(wire
 		(pts
-			(xy 175.26 55.88) (xy 186.69 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "eb1289b8-99e0-4a24-96e6-f2db4158d2ea")
-	)
-	(wire
-		(pts
 			(xy 142.24 55.88) (xy 142.24 57.15)
 		)
 		(stroke
@@ -6503,16 +6451,6 @@
 			(type default)
 		)
 		(uuid "ee79a1d8-5333-44d4-8578-f607f733143f")
-	)
-	(wire
-		(pts
-			(xy 275.59 130.81) (xy 275.59 124.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f16ca330-c5ec-4119-bc7f-f04989fa2f15")
 	)
 	(wire
 		(pts
@@ -6553,16 +6491,6 @@
 			(type default)
 		)
 		(uuid "f530a7cb-08a6-471b-8175-c41721c3aa0b")
-	)
-	(wire
-		(pts
-			(xy 259.08 123.19) (xy 269.24 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f5d0ef33-c722-45a4-8fc3-22a807899e12")
 	)
 	(wire
 		(pts
@@ -6653,16 +6581,6 @@
 			(justify right bottom)
 		)
 		(uuid "045b320b-f438-4ef6-a686-1b31954c319b")
-	)
-	(label "GPIO16"
-		(at 269.24 123.19 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "065b3fdc-debe-4655-a272-b82540ea5362")
 	)
 	(label "GPIO24"
 		(at 175.26 78.74 0)
@@ -6873,16 +6791,6 @@
 			(justify left bottom)
 		)
 		(uuid "d34baa47-b293-4970-addb-c8543bd5f7e0")
-	)
-	(label "GPIO16"
-		(at 175.26 55.88 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "d3cb4e96-ec42-4df0-b2aa-85c5fc143f00")
 	)
 	(label "GPIO13"
 		(at 269.24 115.57 180)
@@ -10039,84 +9947,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3.3V")
-		(at 275.59 124.46 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "8d037386-0d4e-4fcd-8b6b-cc1485f070ef")
-		(property "Reference" "#PWR0115"
-			(at 275.59 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 275.59 119.38 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 275.59 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 275.59 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 275.59 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "553e2f7f-6704-4c1d-a5ee-f6effd6f9cd4")
-		)
-		(instances
-			(project "CamperPilot Core"
-				(path "/61c43c18-720a-4ca1-821c-7025a697bbcb"
-					(reference "#PWR0115")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Mechanical:MountingHole")
 		(at 157.48 171.45 0)
 		(unit 1)
@@ -10649,118 +10479,6 @@
 			(project "CamperPilot Core"
 				(path "/61c43c18-720a-4ca1-821c-7025a697bbcb"
 					(reference "#PWR0119")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 266.7 130.81 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a83c8b22-4dba-4133-90e7-d7a213ffa85d")
-		(property "Reference" "R105"
-			(at 266.7 128.524 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10k"
-			(at 266.7 133.35 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 266.7 132.588 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C17414.pdf"
-			(at 266.7 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 266.7 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Hersteller" "UNI-ROYAL"
-			(at 266.7 130.81 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Artikelnummer" "0805W8F1002T5E"
-			(at 266.7 130.81 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C17414"
-			(at 266.7 128.524 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "857383b6-775d-4f3c-b569-dc67712639e3")
-		)
-		(pin "1"
-			(uuid "db0322a3-8bb4-4573-95f0-836ac4501156")
-		)
-		(instances
-			(project "CamperPilot Core"
-				(path "/61c43c18-720a-4ca1-821c-7025a697bbcb"
-					(reference "R105")
 					(unit 1)
 				)
 			)
@@ -13851,16 +13569,6 @@
 		(pin "UART5_RTS" input
 			(at 256.54 119.38 0)
 			(uuid "bf699f2c-ecce-4fce-aaf1-92d118b9f2ba")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "BUS_INT" output
-			(at 256.54 123.19 0)
-			(uuid "16f448cc-a286-430e-98ce-12f2d45fc1e3")
 			(effects
 				(font
 					(size 1.27 1.27)
