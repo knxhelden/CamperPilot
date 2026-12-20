@@ -33988,7 +33988,7 @@
 			(justify bottom)
 		)
 	)
-	(gr_text "HW REV 1.0"
+	(gr_text "HW REV 1.1"
 		(at 177.8 119.888 90)
 		(layer "F.SilkS")
 		(uuid "8e9ca299-5f13-4ffa-9d74-309766d21ccd")
