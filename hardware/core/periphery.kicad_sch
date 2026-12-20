@@ -5845,7 +5845,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_Phoenix_MSTB:PhoenixContact_MSTBA_2,5_3-G-5,08_1x03_P5.08mm_Horizontal"
+		(property "Footprint" "Connector_JST:JST_XH_S3B-XH-A-1_1x03_P2.50mm_Horizontal"
 			(at 69.85 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -5856,7 +5856,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.mouser.de/datasheet/3/507/9/phoenix_contact_1757255_en.pdf"
+		(property "Datasheet" "https://www.jst-mfg.com/product/pdf/eng/eXH.pdf"
 			(at 69.85 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -5878,7 +5878,7 @@
 				)
 			)
 		)
-		(property "Artikelnummer" "1757255"
+		(property "Artikelnummer" "S3B-XH-A-1"
 			(at 69.85 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -5889,7 +5889,7 @@
 				)
 			)
 		)
-		(property "Hersteller" "Phoenix Contact"
+		(property "Hersteller" "JST"
 			(at 69.85 166.37 0)
 			(hide yes)
 			(show_name no)
