@@ -5204,16 +5204,6 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 106.68) (xy 50.8 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "35ee4eed-4373-4d30-b5c2-18459228edac")
-	)
-	(wire
-		(pts
 			(xy 77.47 186.69) (xy 83.82 186.69)
 		)
 		(stroke
@@ -5734,7 +5724,7 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 115.57) (xy 50.8 116.84)
+			(xy 50.8 106.68) (xy 50.8 116.84)
 		)
 		(stroke
 			(width 0)
@@ -7403,7 +7393,7 @@
 				)
 			)
 		)
-		(property "Value" "DMP4051LK3Q-13"
+		(property "Value" "DMP4015SK3Q-13"
 			(at 97.79 36.83 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7424,7 +7414,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://4donline.ihs.com/images/VipMasterIC/IC/DIOD/DIOD-S-A0007713693/DIOD-S-A0007713693-1.pdf?hkey=CECEF36DEECDED6468708AAF2E19C0C6"
+		(property "Datasheet" "https://www.diodes.com/datasheet/download/DMP4015SK3Q.pdf"
 			(at 97.79 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -7446,7 +7436,7 @@
 				)
 			)
 		)
-		(property "Artikelnummer" "DMP4051LK3Q-13"
+		(property "Artikelnummer" "DMP4015SK3Q-13"
 			(at 97.79 43.18 90)
 			(hide yes)
 			(show_name no)
@@ -7468,7 +7458,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C6183711"
+		(property "LCSC" "C461089"
 			(at 97.79 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -11672,121 +11662,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 50.8 111.76 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d1d557ac-bcc1-4c60-9f53-c5673727a988")
-		(property "Reference" "R112"
-			(at 53.34 110.4899 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "24k"
-			(at 53.34 113.0299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 49.022 111.76 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C17575.pdf"
-			(at 50.8 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 50.8 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C17575"
-			(at 53.34 110.4899 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Artikelnummer" "0805W8F2402T5E"
-			(at 50.8 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Hersteller" "UNI-ROYAL"
-			(at 50.8 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "6440b319-7019-41af-aa07-7eab2e9c9a62")
-		)
-		(pin "1"
-			(uuid "955d8442-455b-4bfb-8fc9-8620a6ce572a")
-		)
-		(instances
-			(project "CamperPilot Core"
-				(path "/61c43c18-720a-4ca1-821c-7025a697bbcb"
-					(reference "R112")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "CamperPilot:AP64500SP-13")
 		(at 68.58 92.71 0)
 		(unit 1)
@@ -12860,7 +12735,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "150k"
+		(property "Value" "174k"
 			(at 53.34 104.1399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12882,7 +12757,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C17470.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5159712.pdf"
 			(at 50.8 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -12904,7 +12779,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C17470"
+		(property "LCSC" "C5159712"
 			(at 53.34 101.5999 0)
 			(hide yes)
 			(show_name no)
@@ -12915,7 +12790,7 @@
 				)
 			)
 		)
-		(property "Artikelnummer" "0805W8F1503T5E"
+		(property "Artikelnummer" "FRC0805F1743TS"
 			(at 50.8 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -12926,7 +12801,7 @@
 				)
 			)
 		)
-		(property "Hersteller" "UNI-ROYAL"
+		(property "Hersteller" "FOJAN"
 			(at 50.8 102.87 0)
 			(hide yes)
 			(show_name no)
